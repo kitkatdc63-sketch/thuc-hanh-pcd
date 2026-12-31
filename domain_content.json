@@ -57,9 +57,7 @@
         "name": "Tổ chức và hoạt động khoa Dược bệnh viện",
         "keywords": [
           "22/2011",
-          "khoa dược",
-          "dự trù",
-          "cung ứng"
+          "khoa dược"
         ],
         "items": [
           {
@@ -78,9 +76,7 @@
         "keywords": [
           "21/2013",
           "hội đồng thuốc",
-          "adr",
-          "phác đồ",
-          "danh mục"
+          "adr"
         ],
         "items": [
           {
@@ -99,8 +95,7 @@
         "keywords": [
           "23/2011",
           "giường bệnh",
-          "nội trú",
-          "y lệnh"
+          "nội trú"
         ],
         "items": [
           {
@@ -118,12 +113,11 @@
         "name": "Đơn thuốc và kê đơn thuốc hóa dược, sinh phẩm ngoại trú",
         "keywords": [
           "26/2025",
-          "đơn thuốc",
+          "đơn thuốc “n”",
+          "đơn thuốc “h”",
           "phụ lục i",
           "phụ lục ii",
           "phụ lục iii",
-          "đơn \"n\"",
-          "đơn \"h\"",
           "52/2017"
         ],
         "items": [
@@ -148,8 +142,7 @@
         "keywords": [
           "44/2018",
           "cổ truyền",
-          "dược liệu",
-          "phối hợp"
+          "dược liệu"
         ],
         "items": [
           {
@@ -161,16 +154,16 @@
       },
       {
         "id": "tt_20_2017",
-        "docCode": "20/2017 (SĐ 27/2024)",
+        "docCode": "20/2017/TT-BYT (SĐ 27/2024/TT-BYT)",
         "chapterId": 4,
         "badge": "TT 20/2017",
         "name": "Danh mục, dự trù, bảo quản, cấp phát, sổ và báo cáo KSĐB",
         "keywords": [
           "20/2017",
           "27/2024",
-          "ksđb",
-          "kiểm soát đặc biệt",
-          "ngưỡng"
+          "48 giờ",
+          "có khóa",
+          "ngưỡng phối hợp"
         ],
         "items": [
           {
@@ -188,8 +181,8 @@
         "name": "Khung nền tảng Luật Dược sửa đổi & Nghị định hướng dẫn",
         "keywords": [
           "44/2024",
-          "163/2025",
           "105/2016",
+          "163/2025",
           "54/2017"
         ],
         "items": [
@@ -208,7 +201,7 @@
       {
         "id": "nd_57_2022",
         "docCode": "NĐ 57/2022 (SĐ 90/2024)",
-        "chapterId": 6,
+        "chapterId": 7,
         "badge": "NĐ 57/2022",
         "name": "Danh mục chất ma túy và tiền chất",
         "keywords": [
@@ -226,8 +219,8 @@
         ]
       }
     ],
-    "quota150Rules": {
-      "formulaText": "Lượng cần mua = Nhu cầu dự kiến trong kỳ + Tồn kho an toàn (nếu có căn cứ) − Tồn kho sử dụng được − Hàng đã đặt/chắc chắn giao",
+    "purchaseCalcRules": {
+      "formulaText": "Lượng cần mua = Nhu cầu dự kiến trong kỳ + Tồn kho an toàn (nếu có căn cứ) − Tồn kho sử dụng được − Lượng hàng đã đặt/chắc chắn được giao trong kỳ",
       "mode": "basic_purchase",
       "presets": [
         {
@@ -342,7 +335,7 @@
       "chapterId": 5,
       "category": "ch5",
       "categoryName": "Mục 5: Sửa đơn ngoại trú",
-      "title": "Checklist 6 nhóm kiểm tra & 4 bước phản hồi lỗi",
+      "title": "Checklist 6 nhóm kiểm tra & 4 nội dung ghi nhận lỗi",
       "tags": [
         "đơn thuốc",
         "sửa đơn",
@@ -373,7 +366,9 @@
         "Thuốc thông thường → Phụ lục I TT26/2025/TT-BYT.",
         "Thuốc gây nghiện → Đơn thuốc “N” – Phụ lục II TT26/2025/TT-BYT.",
         "Thuốc hướng thần & tiền chất → Đơn thuốc “H” – Phụ lục III TT26/2025/TT-BYT.",
-        "Tra đúng phụ lục TT20/2017 (SĐ 27/2024) và kiểm tra ngưỡng thuốc phối hợp; không dựa biệt dược."
+        "Tra đúng phụ lục TT20/2017 (SĐ 27/2024) và kiểm tra ngưỡng thuốc phối hợp; không dựa biệt dược.",
+        "Phân biệt bẫy: PL I/II/III TT20/2017 (SĐ 27/2024) là danh mục hoạt chất (GN/HTT/TC); PL I/II/III TT26/2025 là mẫu đơn (thường/“N”/“H”).",
+        "Bảo quản riêng, có khóa & kiểm soát quyền tiếp cận; nhầm lẫn/thất thoát báo cáo đột xuất bằng văn bản trong vòng 48 giờ."
       ],
       "note": "Giới hạn ngày dùng/số liên phụ thuộc từng tình huống cụ thể trong TT26/2025; không áp 1 con số cho mọi ca."
     },
@@ -392,10 +387,11 @@
         "vbhn"
       ],
       "points": [
-        "TT22/2011 (Khoa Dược) • TT21/2013 (HĐT&ĐT) • TT23/2011 (SDT nội trú).",
-        "TT26/2025 (HL 01/07/2025, thay TT52/2017) • TT44/2018 (HL 01/03/2019) • TT20/2017 SĐ 27/2024 (HL 30/01/2025).",
-        "Luật 44/2024 & NĐ163/2025: cùng hiệu lực 01/07/2025.",
-        "VBHN tổng hợp để đọc (không phải VBQPPL mới); công văn không thay luật/thông tư."
+        "TT22/2011 (Khoa Dược) • TT21/2013 (Hội đồng thuốc và điều trị) • TT23/2011 (SDT nội trú có giường bệnh).",
+        "TT26/2025 (BH 30/06/2025, HL 01/07/2025, thay TT52/2017 & VB SĐ tương ứng) • TT44/2018 (BH 28/12/2018, HL 01/03/2019; áp dụng đến hết 31/12/2025).",
+        "TT20/2017 (BH 10/05/2017), sửa đổi bởi TT27/2024 (BH 01/11/2024, HL 30/01/2025).",
+        "Luật Dược 105/2016/QH13 (SĐ bởi Luật 44/2024/QH15, HL 01/07/2025) • NĐ163/2025 (thay khung NĐ54/2017 trong các nội dung tương ứng, HL 01/07/2025) • NĐ57/2022 (BH 25/08/2022, SĐ bởi NĐ90/2024, HL 17/07/2024).",
+        "VBHN chỉ tổng hợp để đọc (không phải VBQPPL mới); văn bản sửa đổi mới là nguồn quy phạm làm thay đổi nội dung; công văn không thay được luật/thông tư."
       ],
       "note": "Mẹo nhớ nhanh: 22 = Khoa Dược, 21 = HĐT&ĐT, 23 = Sử dụng thuốc nội trú."
     }

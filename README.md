@@ -4,7 +4,7 @@
 
 ## Cấu trúc thư mục
 - `index.html` — Web app đơn file hoàn chỉnh (tự sinh bởi `build_thpcd_web.py`).
-- `questions_bank.json` — Ngân hàng câu hỏi **Bài 3 chuẩn `Tai_lieu_on_thi_Phap_che_Duoc.docx` (58 câu, 7 mục: `5-8-9-7-10-8-11`, đủ 6 dạng câu hỏi, đề chuẩn 40 câu / 45 phút, mốc `≤ 31/12/2025`)**.
+- `questions_bank.json` — Ngân hàng câu hỏi **Bài 3 chuẩn `Tai_lieu_on_thi_Phap_che_Duoc.docx` (66 câu đã kiểm tra phản biện độc lập, 7 mục: `5-8-11-7-11-11-13`, đủ 6 dạng câu hỏi, đề chuẩn 45 câu / 45 phút, mốc `≤ 31/12/2025`)**.
 - `questions_bank_core45.json` — Bản sao lưu gọn **45 câu** trước đó.
 - `questions_bank_full.json` — Bản sao lưu đầy đủ **91 câu** ban đầu.
 - `domain_content.json` — Thông tin môn học, 5 cấp bậc, 8 văn bản tra cứu (`Phím W`), máy tính dự trù lượng cần mua Mục 3, sổ tay 7 mục (`Phím H`).

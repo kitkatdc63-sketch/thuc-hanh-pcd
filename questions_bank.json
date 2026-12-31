@@ -1,10 +1,10 @@
 {
   "subjectCode": "thpcd",
-  "version": 3,
-  "edition": "bai3-docx-58",
+  "version": 4,
+  "edition": "bai3-docx-66-audited",
   "sourceDocument": "Tai_lieu_on_thi_Phap_che_Duoc.docx (Google Drive — Bài 3, tr. 22–36)",
   "legalCutoff": "2025-12-31",
-  "note": "Bộ 58 câu hỏi bám sát 100% Bài 3 (7 mục + Ghi nhớ nhanh) trong Tai_lieu_on_thi_Phap_che_Duoc.docx.",
+  "note": "Bộ 66 câu hỏi đã kiểm tra phản biện độc lập theo Tai_lieu_on_thi_Phap_che_Duoc.docx (7 mục Bài 3 + Cập nhật pháp lý chung + Tổng ôn nhanh + bẫy liên kết TT20/2017 từ Bài 2).",
   "chapters": [
     {
       "id": 1,
@@ -24,8 +24,8 @@
       "id": 3,
       "short": "Mục 3: Công thức dự trù",
       "name": "Mục 3: Công thức dự trù cơ bản & Bài tập tính toán",
-      "examQuota": 6,
-      "count": 9
+      "examQuota": 7,
+      "count": 11
     },
     {
       "id": 4,
@@ -39,21 +39,21 @@
       "short": "Mục 5: Sửa đơn ngoại trú",
       "name": "Mục 5: Kiểm tra và sửa đơn thuốc ngoại trú",
       "examQuota": 7,
-      "count": 10
+      "count": 11
     },
     {
       "id": 6,
       "short": "Mục 6: Đơn N/H & KSĐB",
       "name": "Mục 6: Đơn thuốc gây nghiện, hướng thần, tiền chất",
-      "examQuota": 5,
-      "count": 8
+      "examQuota": 7,
+      "count": 11
     },
     {
       "id": 7,
       "short": "Mục 7: Văn bản & Ghi nhớ",
       "name": "Mục 7: Văn bản cần nhớ, Cập nhật pháp lý & Ghi nhớ nhanh",
-      "examQuota": 10,
-      "count": 11
+      "examQuota": 12,
+      "count": 13
     }
   ],
   "questions": [
@@ -68,11 +68,11 @@
       "prompt": "Theo mục tiêu của Bài 3 trong tài liệu thực hành 2024 (trang 22–36), sinh viên cần hoàn thành hai kỹ năng thực hành chính nào?",
       "options": [
         "Thiết kế nhãn thuốc, nguyên liệu làm thuốc và xây dựng hồ sơ đăng ký lưu hành theo cấu trúc ACTD",
-        "Hoàn thiện bản dự trù thuốc gây nghiện, thuốc hướng thần theo mẫu quy định; nhận xét và chỉnh sửa đơn thuốc ngoại trú",
+        "Lập hồ sơ thông tin sản phẩm mỹ phẩm (PIF) và kiểm tra nhãn thực phẩm bảo vệ sức khỏe",
         "Giải mã mã ATC 5 bậc và tính toán phân tích ABC – VEN cho toàn bệnh viện",
-        "Lập hồ sơ thông tin sản phẩm mỹ phẩm (PIF) và kiểm tra nhãn thực phẩm bảo vệ sức khỏe"
+        "Hoàn thiện bản dự trù thuốc gây nghiện, thuốc hướng thần theo mẫu quy định; nhận xét và chỉnh sửa đơn thuốc ngoại trú"
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": "Tài liệu ghi rõ Mục tiêu Bài 3: Hoàn thiện bản dự trù thuốc gây nghiện, thuốc hướng thần theo mẫu quy định; nhận xét và chỉnh sửa đơn thuốc trên cơ sở tuân thủ quy định kê đơn ngoại trú."
     },
     {
@@ -86,11 +86,11 @@
       "prompt": "Trong 3 mảng lý thuyết yêu cầu ở Mục 1 Bài 3, mảng “Quy định quản lý thuốc gây nghiện và thuốc hướng thần” hiện được tài liệu lưu ý cần cập nhật thêm nhóm đối tượng nào?",
       "options": [
         "Thuốc cổ truyền và vị thuốc y học cổ truyền dùng ngoài",
-        "Thực phẩm bảo vệ sức khỏe có nguồn gốc thảo dược",
         "Tiền chất dùng làm thuốc khi thuộc phạm vi kiểm soát",
+        "Thực phẩm bảo vệ sức khỏe có nguồn gốc thảo dược",
         "Mỹ phẩm có công dụng làm sạch tiếp xúc với da"
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": "Mục 1 Bài 3 lưu ý: Quy định quản lý thuốc gây nghiện và thuốc hướng thần (hiện cần cập nhật thêm tiền chất dùng làm thuốc khi thuộc phạm vi kiểm soát)."
     },
     {
@@ -170,7 +170,7 @@
         "Đã nắm vững nội dung",
         "Cần ôn lại thêm"
       ],
-      "explanation": "Vì nhiều văn bản nền của Bài 3 đã được sửa đổi/thay thế tại mốc 31/12/2025 (ví dụ: TT26/2025 thay TT52/2017 từ 01/07/2025; TT27/2024 sửa đổi TT20/2017 từ 30/01/2025; NĐ163/2025 thay khung NĐ54/2017; Luật 44/2024 sửa Luật Dược). Vì vậy phải kiểm tra đủ 4 yếu tố:\n1. Ngày có hiệu lực;\n2. Văn bản sửa đổi / bãi bỏ / thay thế;\n3. Điều khoản chuyển tiếp;\n4. Văn bản chuyên ngành điều chỉnh đúng vấn đề.\n(Lưu ý: Văn bản hợp nhất chỉ giúp đọc liền mạch, không phải là một VBQPPL mới.)"
+      "explanation": "Vì nhiều văn bản nền của Bài 3 đã được sửa đổi/thay thế tại mốc 31/12/2025 (ví dụ: TT26/2025 thay TT52/2017 từ 01/07/2025; TT27/2024 sửa đổi TT20/2017 từ 30/01/2025; NĐ163/2025 thay khung NĐ54/2017 trong các nội dung tương ứng; Luật 44/2024 sửa Luật Dược 105/2016/QH13). Vì vậy phải kiểm tra đủ 4 yếu tố:\n1. Ngày có hiệu lực;\n2. Văn bản sửa đổi / bãi bỏ / thay thế;\n3. Điều khoản chuyển tiếp;\n4. Văn bản chuyên ngành điều chỉnh đúng vấn đề.\n(Lưu ý: Văn bản hợp nhất chỉ giúp đọc liền mạch, không phải là một VBQPPL mới.)"
     },
     {
       "id": 6,
@@ -184,32 +184,32 @@
       "items": [
         {
           "id": "a",
-          "text": "Bước 1: Xác định nhu cầu (mô hình bệnh tật, số lượt BN, phác đồ, danh mục duyệt, sử dụng kỳ trước…)",
+          "text": "Xác định nhu cầu (mô hình bệnh tật, số lượt BN, phác đồ, danh mục duyệt, sử dụng kỳ trước, thay đổi điều trị, kế hoạch chuyên môn)",
           "step": 1
         },
         {
           "id": "b",
-          "text": "Bước 2: Thu thập dữ liệu (tồn đầu/cuối, nhập/xuất, hàng đã đặt chắc chắn nhận, thuốc hỏng/hết hạn/biệt trữ, thời gian cung ứng)",
+          "text": "Thu thập dữ liệu (tồn đầu/cuối, nhập/xuất, hàng đã đặt chắc chắn nhận, thuốc hỏng/hết hạn/biệt trữ, thời gian cung ứng)",
           "step": 2
         },
         {
           "id": "c",
-          "text": "Bước 3: Tính nhu cầu kỳ kế hoạch và lượng mua; cân nhắc tồn kho an toàn",
+          "text": "Tính nhu cầu kỳ kế hoạch và lượng mua; cân nhắc tồn kho an toàn phù hợp thời gian cung ứng và mức độ thiết yếu",
           "step": 3
         },
         {
           "id": "d",
-          "text": "Bước 4: Lập bảng dự trù theo mẫu phù hợp loại thuốc và loại hình cơ sở (thuốc KSĐB theo mẫu/tuyến duyệt hiện hành)",
+          "text": "Lập bảng dự trù theo mẫu phù hợp loại thuốc và loại hình cơ sở (thuốc KSĐB theo mẫu/tuyến báo cáo/phê duyệt hiện hành)",
           "step": 4
         },
         {
           "id": "e",
-          "text": "Bước 5: Rà soát, phê duyệt, lựa chọn nhà cung cấp/đấu thầu; tiếp nhận và đối chiếu số lượng/chất lượng/chứng từ",
+          "text": "Rà soát, phê duyệt, lựa chọn nhà cung cấp/đấu thầu; tiếp nhận và đối chiếu số lượng/chất lượng/chứng từ",
           "step": 5
         },
         {
           "id": "f",
-          "text": "Bước 6: Cập nhật sổ/hệ thống nhập–xuất–tồn, theo dõi sử dụng, đánh giá chênh lệch để điều chỉnh dự trù kỳ sau",
+          "text": "Cập nhật sổ/hệ thống nhập–xuất–tồn, theo dõi sử dụng, đánh giá chênh lệch để điều chỉnh dự trù kỳ sau",
           "step": 6
         }
       ],
@@ -227,10 +227,10 @@
       "options": [
         "Mô hình bệnh tật và số lượt người bệnh",
         "Phác đồ và danh mục thuốc được duyệt",
-        "Chi phí quảng cáo truyền thông thương hiệu của nhà sản xuất",
-        "Mức sử dụng kỳ trước, thay đổi điều trị và kế hoạch chuyên môn"
+        "Mức sử dụng kỳ trước, thay đổi điều trị và kế hoạch chuyên môn",
+        "Chi phí quảng cáo truyền thông thương hiệu của nhà sản xuất"
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": "Bước 1 căn cứ vào: mô hình bệnh tật, số lượt người bệnh, phác đồ, danh mục thuốc được duyệt, mức sử dụng kỳ trước, thay đổi điều trị và kế hoạch chuyên môn."
     },
     {
@@ -244,11 +244,11 @@
       "prompt": "Ở Bước 2 (Thu thập dữ liệu), ngoài tồn đầu kỳ, nhập, xuất và tồn cuối kỳ, vì sao phải thu thập thêm “thuốc hỏng / hết hạn / biệt trữ”?",
       "options": [
         "Để miễn bước rà soát và phê duyệt bảng dự trù",
-        "Để cộng thêm vào tổng nhu cầu tiêu thụ của kỳ báo cáo tiếp theo",
+        "Để tách riêng phần thuốc không sử dụng được, tránh tính nhầm vào tồn kho dùng được khi lập dự trù",
         "Để thay thế cho số liệu hàng đã đặt và chắc chắn nhận",
-        "Để tách riêng phần thuốc không sử dụng được, tránh tính nhầm vào tồn kho dùng được khi lập dự trù"
+        "Để cộng thêm vào tổng nhu cầu tiêu thụ của kỳ báo cáo tiếp theo"
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": "Bước 2 phải thu thập cả thuốc hỏng/hết hạn/biệt trữ, hàng đã đặt chắc chắn nhận và thời gian cung ứng để xác định chính xác tồn kho thực tế sử dụng được."
     },
     {
@@ -280,11 +280,11 @@
       "prompt": "Theo Bước 4 (Lập bảng dự trù), đối với thuốc kiểm soát đặc biệt phải tuân thủ điều kiện nào?",
       "options": [
         "Dùng chung biểu mẫu dự trù thuốc thông thường và không cần phê duyệt",
-        "Chỉ cần lập bảng viết tay nội bộ và lưu tại quầy cấp phát",
         "Phải theo mẫu, tuyến báo cáo và phê duyệt hiện hành",
+        "Chỉ cần lập bảng viết tay nội bộ và lưu tại quầy cấp phát",
         "Bỏ qua bước lựa chọn nhà cung cấp và đối chiếu chứng từ"
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": "Bước 4: Lập bảng dự trù theo mẫu phù hợp loại thuốc và loại hình cơ sở; thuốc kiểm soát đặc biệt phải theo mẫu, tuyến báo cáo và phê duyệt hiện hành."
     },
     {
@@ -299,10 +299,10 @@
       "options": [
         "Nhóm tuổi – cân nặng – chức năng gan thận",
         "Tên thương mại – giá bán lẻ – mẫu tờ rơi quảng cáo",
-        "Mã ATC – nhóm VEN – tỷ lệ ABC",
-        "Số lượng – chất lượng – chứng từ"
+        "Số lượng – chất lượng – chứng từ",
+        "Mã ATC – nhóm VEN – tỷ lệ ABC"
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": "Bước 5 ghi rõ: tiếp nhận và đối chiếu số lượng/chất lượng/chứng từ."
     },
     {
@@ -322,6 +322,9 @@
         [
           "nhập–xuất–tồn",
           "nhập-xuất-tồn",
+          "nhập – xuất – tồn",
+          "nhập - xuất - tồn",
+          "nhập, xuất, tồn",
           "nhập xuất tồn",
           "xnt"
         ],
@@ -330,7 +333,7 @@
           "sự chênh lệch"
         ]
       ],
-      "rawAnswer": "{nhập–xuất–tồn / chênh lệch}",
+      "rawAnswer": "{nhập–xuất–tồn ; chênh lệch}",
       "hint": "Nhập 2 cụm từ ngăn cách bằng dấu ; hoặc /",
       "explanation": "Bước 6: Cập nhật sổ/hệ thống nhập–xuất–tồn, theo dõi sử dụng, đánh giá chênh lệch để điều chỉnh dự trù kỳ sau."
     },
@@ -392,17 +395,28 @@
         ],
         [
           "tồn kho sử dụng được",
-          "tồn dùng được"
+          "tồn dùng được",
+          "tồn kho dùng được"
         ],
         [
           "lượng hàng đã đặt/chắc chắn được giao trong kỳ",
+          "lượng hàng đã đặt / chắc chắn được giao trong kỳ",
+          "lượng hàng đã đặt và chắc chắn được giao trong kỳ",
+          "lượng hàng đã đặt hoặc chắc chắn được giao trong kỳ",
+          "hàng đã đặt/chắc chắn được giao trong kỳ",
           "hàng đã đặt/chắc chắn được giao",
+          "hàng đã đặt / chắc chắn được giao",
+          "hàng đã đặt và chắc chắn được giao",
+          "hàng đang đặt/được giao",
+          "hàng đang đặt / được giao",
+          "lượng hàng chắc chắn được giao trong kỳ",
+          "lượng hàng đã đặt chắc chắn nhận",
           "hàng chắc chắn được giao",
-          "hàng chắc chắn về",
-          "hàng đã đặt chắc chắn nhận"
+          "hàng chắc chắn nhận",
+          "hàng chắc chắn về"
         ]
       ],
-      "rawAnswer": "{tồn kho an toàn / tồn kho sử dụng được / lượng hàng đã đặt/chắc chắn được giao trong kỳ}",
+      "rawAnswer": "{tồn kho an toàn ; tồn kho sử dụng được ; lượng hàng đã đặt/chắc chắn được giao trong kỳ}",
       "hint": "Nhập 3 cụm từ ngăn cách bằng dấu ; (vì cụm thứ 3 có dấu /)",
       "explanation": "Công thức gợi nhớ: Lượng cần mua = Nhu cầu dự kiến trong kỳ + Tồn kho an toàn (nếu có căn cứ) − Tồn kho sử dụng được − Lượng hàng đã đặt/chắc chắn được giao trong kỳ."
     },
@@ -416,12 +430,12 @@
       "category": "Bài 3 — Mục 3",
       "prompt": "Trong công thức dự trù cơ bản, vì sao “lượng hàng đã đặt / chắc chắn được giao trong kỳ” lại được mang dấu TRỪ (−)?",
       "options": [
-        "Vì đây là lượng thuốc sẽ về trong kỳ kế hoạch, giúp giảm bớt lượng cần đặt mua thêm để tránh tồn đọng",
+        "Vì nó chỉ áp dụng cho thuốc kê đơn ngoại trú",
         "Vì đây là lượng thuốc đã hỏng/hết hạn phải hủy bỏ",
         "Vì đây là phần tồn kho dự trữ an toàn bắt buộc của mọi loại thuốc",
-        "Vì nó chỉ áp dụng cho thuốc kê đơn ngoại trú"
+        "Vì đây là lượng thuốc sẽ về trong kỳ kế hoạch, giúp giảm bớt lượng cần đặt mua thêm để tránh tồn đọng"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "Hàng đã đặt và chắc chắn giao trong kỳ sẽ bổ sung nguồn cung trong kỳ đó, nên phải trừ đi cùng với tồn kho sử dụng được."
     },
     {
@@ -453,11 +467,11 @@
       "prompt": "Sau khi tính toán ra lượng cần mua theo công thức, số lượng mua THỰC TẾ phải được xử lý như thế nào?",
       "options": [
         "Giữ nguyên cả phần lẻ thập phân khi lập đơn hàng",
-        "Làm tròn theo quy cách đóng gói và quy định mua sắm",
+        "Cộng cố định thêm 20% cho mọi loại thuốc",
         "Luôn làm tròn xuống hàng nghìn để tiết kiệm ngân sách",
-        "Cộng cố định thêm 20% cho mọi loại thuốc"
+        "Làm tròn theo quy cách đóng gói và quy định mua sắm"
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": "Tài liệu quy định: số mua thực tế phải làm tròn theo quy cách đóng gói và quy định mua sắm."
     },
     {
@@ -470,12 +484,12 @@
       "category": "Bài 3 — Mục 3 (Ví dụ gốc)",
       "prompt": "[Ví dụ gốc trong tài liệu] Kỳ trước dùng 12.000 đơn vị; kỳ này số người bệnh tăng 20%, phác đồ không đổi; tồn dùng được 2.000; hàng chắc chắn nhận 1.500; không tính tồn an toàn. Lượng cần mua là:",
       "options": [
-        "8.500 đơn vị",
         "10.900 đơn vị",
+        "8.500 đơn vị",
         "12.400 đơn vị",
         "14.400 đơn vị"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "Nhu cầu dự kiến = 12.000 × 1,2 = 14.400. Lượng cần mua = 14.400 − 2.000 − 1.500 = 10.900 đơn vị."
     },
     {
@@ -530,6 +544,7 @@
         [
           "7500",
           "7.500",
+          "7,500",
           "7 500"
         ]
       ],
@@ -567,7 +582,7 @@
         },
         {
           "id": "d",
-          "text": "Nếu kết quả tính ra là 10.900 đơn vị nhưng quy cách đóng gói khác thì vẫn phải cân nhắc làm tròn theo quy cách đóng gói và quy định mua sắm.",
+          "text": "Nếu kết quả tính ra là 10.900 đơn vị nhưng không chia chẵn theo quy cách đóng gói thì vẫn phải cân nhắc làm tròn theo quy cách đóng gói và quy định mua sắm.",
           "isCorrect": true,
           "note": "Đúng."
         }
@@ -576,6 +591,42 @@
     },
     {
       "id": 23,
+      "chapterName": "Mục 3: Công thức dự trù cơ bản & Bài tập tính toán",
+      "sourcePage": "Bài 3 — Mục 3",
+      "type": "mcq",
+      "chapter": 3,
+      "category": "Bài 3 — Mục 3",
+      "difficulty": "Trung bình",
+      "prompt": "Theo Mục 3 Bài 3, ngoài mức tiêu thụ kỳ trước, “nhu cầu dự kiến” có thể được điều chỉnh theo 5 yếu tố nào sau đây?",
+      "options": [
+        "Số người bệnh, mô hình bệnh tật, phác đồ, thời gian cung ứng và thay đổi hoạt động chuyên môn",
+        "Tên thương mại, màu bao bì, chiết khấu bán lẻ, quảng cáo và số năm lưu hành",
+        "Mã ATC, cấu trúc ACTD, hồ sơ PIF, nhãn mỹ phẩm và chứng nhận TPBVSK",
+        "Chỉ được điều chỉnh theo giá đấu thầu và tỷ lệ thuốc hỏng"
+      ],
+      "correct": 0,
+      "explanation": "Mục 3 ghi rõ: Nhu cầu dự kiến có thể ước tính từ mức tiêu thụ kỳ trước và điều chỉnh theo số người bệnh, mô hình bệnh tật, phác đồ, thời gian cung ứng, thay đổi hoạt động chuyên môn."
+    },
+    {
+      "id": 24,
+      "chapterName": "Mục 3: Công thức dự trù cơ bản & Bài tập tính toán",
+      "sourcePage": "Bài 3 — Mục 2 & Mục 3 (Vận dụng)",
+      "type": "mcq",
+      "chapter": 3,
+      "category": "Bài 3 — Mục 2 & Mục 3 (Vận dụng)",
+      "difficulty": "Khá",
+      "prompt": "[Vận dụng gộp Mục 2–3] Nhu cầu dự kiến là 1.000 viên; không tính tồn an toàn; kho ghi nhận 350 viên nhưng có 100 viên hết hạn/biệt trữ; hàng chắc chắn giao là 0. Nếu thuốc đóng hộp 100 viên/hộp thì số hộp thực tế cần dự trù là:",
+      "options": [
+        "7 hộp (700 viên) — vì tồn dùng được = 350 − 100 = 250; cần mua = 750 viên, làm tròn 7 hộp nếu quy định làm tròn gần nhất",
+        "6 hộp (600 viên) — vì 1.000 − 350 = 650 viên",
+        "8 hộp (800 viên) — vì tồn dùng được = 250; cần mua = 750 viên, làm tròn đủ theo hộp 100 viên để không thiếu thuốc",
+        "10 hộp (1.000 viên) — không trừ tồn kho"
+      ],
+      "correct": 2,
+      "explanation": "Tồn kho sử dụng được = 350 − 100 = 250 viên (loại bỏ thuốc hết hạn/biệt trữ theo Bước 2 Mục 2). Lượng cần mua = 1.000 − 250 = 750 viên → làm tròn theo quy cách hộp 100 viên là 8 hộp (800 viên) để đáp ứng đủ nhu cầu 1.000 viên."
+    },
+    {
+      "id": 25,
       "chapterName": "Mục 4: Trường thông tin nhận diện trên bản dự trù",
       "difficulty": "Trung bình",
       "sourcePage": "Bài 3 — Mục 4",
@@ -608,7 +659,7 @@
       "explanation": "Bảng Mục 4 liệt kê đúng 5 nhóm trường thông tin bắt buộc rà soát khi hoàn thiện hoặc chấm lỗi một bản dự trù."
     },
     {
-      "id": 24,
+      "id": 26,
       "chapterName": "Mục 4: Trường thông tin nhận diện trên bản dự trù",
       "difficulty": "Dễ",
       "sourcePage": "Bài 3 — Mục 4",
@@ -626,7 +677,7 @@
       "explanation": "Nhóm Nhận diện thuốc: Hoạt chất/INN, tên thương mại, nồng độ/hàm lượng, dạng bào chế, đơn vị tính."
     },
     {
-      "id": 25,
+      "id": 27,
       "chapterName": "Mục 4: Trường thông tin nhận diện trên bản dự trù",
       "difficulty": "Dễ",
       "sourcePage": "Bài 3 — Mục 4",
@@ -644,7 +695,7 @@
       "explanation": "Nhóm Tình hình tồn gồm: Tồn đầu kỳ, lượng nhập, tổng lượng có, lượng xuất/sử dụng, tồn cuối kỳ; hàng đang đặt/được giao."
     },
     {
-      "id": 26,
+      "id": 28,
       "chapterName": "Mục 4: Trường thông tin nhận diện trên bản dự trù",
       "difficulty": "Trung bình",
       "sourcePage": "Bài 3 — Mục 4",
@@ -653,16 +704,16 @@
       "category": "Bài 3 — Mục 4",
       "prompt": "Khi kiểm tra bản dự trù có thuốc kiểm soát đặc biệt, chứng từ và sổ theo dõi được đối chiếu theo văn bản nào (nêu trực tiếp trong bảng Mục 4)?",
       "options": [
-        "Thông tư 20/2017/TT-BYT (SĐ 27/2024/TT-BYT)",
-        "Thông tư 21/2013/TT-BYT",
         "Thông tư 44/2018/TT-BYT",
+        "Thông tư 21/2013/TT-BYT",
+        "Thông tư 20/2017/TT-BYT (SĐ 27/2024/TT-BYT)",
         "Thông tư 30/2025/TT-BYT"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Bảng Mục 4 ghi rõ: chứng từ và sổ theo dõi theo TT20/2017/TT-BYT (SĐ 27/2024/TT-BYT)."
     },
     {
-      "id": 27,
+      "id": 29,
       "chapterName": "Mục 4: Trường thông tin nhận diện trên bản dự trù",
       "difficulty": "Dễ",
       "sourcePage": "Bài 3 — Mục 4",
@@ -688,7 +739,7 @@
       "explanation": "Nhóm Nhận diện: Tên cơ sở, khoa/phòng, số/ngày dự trù, kỳ dự trù, người lập và người duyệt."
     },
     {
-      "id": 28,
+      "id": 30,
       "chapterName": "Mục 4: Trường thông tin nhận diện trên bản dự trù",
       "difficulty": "Trung bình",
       "sourcePage": "Bài 3 — Mục 4 (Bẫy kiểm lỗi)",
@@ -725,7 +776,7 @@
       "explanation": "Khi làm bài tập tìm lỗi bản dự trù, cứ soi lần lượt đủ 5 nhóm trong bảng Mục 4 sẽ không bao giờ bỏ sót lỗi!"
     },
     {
-      "id": 29,
+      "id": 31,
       "chapterName": "Mục 4: Trường thông tin nhận diện trên bản dự trù",
       "difficulty": "Thực hành",
       "sourcePage": "Thực hành — Kiểm lỗi bản dự trù (Mục 4)",
@@ -737,10 +788,10 @@
         "Đã nắm vững nội dung",
         "Cần ôn lại thêm"
       ],
-      "explanation": "ĐÁP ÁN RÀ SOÁT ĐỦ 5 NHÓM (Mục 4):\n1. Nhóm Nhận diện: thiếu số dự trù, kỳ dự trù (nếu chưa rõ), người lập và chữ ký người duyệt.\n2. Nhóm Nhận diện thuốc: chỉ ghi 'Morphin ống' là thiếu tên hoạt chất/INN đầy đủ, tên thương mại (nếu có), nồng độ/hàm lượng, dạng bào chế và đơn vị tính chuẩn.\n3. Nhóm Tình hình tồn: thiếu tồn đầu kỳ, lượng nhập, tổng lượng có, lượng xuất/sử dụng và hàng đang đặt/được giao.\n4. Nhóm Nhu cầu: thiếu mức sử dụng dự kiến, lý do/giải trình và căn cứ tồn an toàn (nếu tính).\n5. Nhóm Thuốc KSĐB: thiếu biểu mẫu/kỳ báo cáo đúng quy định, thẩm quyền chữ ký, nơi nhận, giới hạn được duyệt, chứng từ và sổ theo dõi theo TT20/2017/TT-BYT (SĐ 27/2024/TT-BYT)."
+      "explanation": "ĐÁP ÁN RÀ SOÁT ĐỦ 5 NHÓM (Mục 4):\n1. Nhóm Nhận diện: thiếu số dự trù và chữ ký người duyệt; cần kiểm tra thêm khoa/phòng, kỳ dự trù và người lập (nếu chưa ghi rõ).\n2. Nhóm Nhận diện thuốc: chỉ ghi 'Morphin ống' là thiếu tên hoạt chất/INN đầy đủ, tên thương mại (nếu có), nồng độ/hàm lượng, dạng bào chế và đơn vị tính chuẩn.\n3. Nhóm Tình hình tồn: thiếu tồn đầu kỳ, lượng nhập, tổng lượng có, lượng xuất/sử dụng và hàng đang đặt/được giao.\n4. Nhóm Nhu cầu: thiếu mức sử dụng dự kiến, lý do/giải trình và căn cứ tồn an toàn (nếu tính).\n5. Nhóm Thuốc KSĐB: thiếu biểu mẫu/kỳ báo cáo đúng quy định, thẩm quyền chữ ký, nơi nhận, giới hạn được duyệt, chứng từ và sổ theo dõi theo TT20/2017/TT-BYT (SĐ 27/2024/TT-BYT)."
     },
     {
-      "id": 30,
+      "id": 32,
       "chapterName": "Mục 5: Kiểm tra và sửa đơn thuốc ngoại trú",
       "difficulty": "Trung bình",
       "sourcePage": "Bài 3 — Mục 5",
@@ -777,7 +828,7 @@
       "explanation": "6 nhóm rà soát Mục 5 là checklist vàng để chấm mọi bài tập nhận xét & sửa đơn thuốc ngoại trú."
     },
     {
-      "id": 31,
+      "id": 33,
       "chapterName": "Mục 5: Kiểm tra và sửa đơn thuốc ngoại trú",
       "difficulty": "Trung bình",
       "sourcePage": "Bài 3 — Mục 5",
@@ -786,16 +837,16 @@
       "category": "Bài 3 — Mục 5",
       "prompt": "Theo Mục 5, khi được giao kiểm tra một đơn thuốc ngoại trú, KHÔNG chỉ tìm lỗi hình thức mà cần kiểm tra đủ 4 khía cạnh nào?",
       "options": [
-        "Tính hợp pháp của người kê đơn, tính đầy đủ của thông tin, tính hợp lý chuyên môn và mức độ phù hợp quy định riêng của thuốc kiểm soát đặc biệt",
-        "Giá bán lẻ, chiết khấu nhà thuốc, bao bì hộp thuốc và ngày sản xuất",
         "Mã ATC, tỷ trọng chi phí ABC, mức ưu tiên VEN và chứng từ đấu thầu",
+        "Giá bán lẻ, chiết khấu nhà thuốc, bao bì hộp thuốc và ngày sản xuất",
+        "Tính hợp pháp của người kê đơn, tính đầy đủ của thông tin, tính hợp lý chuyên môn và mức độ phù hợp quy định riêng của thuốc kiểm soát đặc biệt",
         "Chứng nhận PIF, phiếu công bố mỹ phẩm, hạn dùng và hướng dẫn bảo quản lạnh"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Đoạn mở đầu Mục 5 nêu đúng 4 trục: tính hợp pháp của người kê đơn, tính đầy đủ của thông tin, tính hợp lý chuyên môn, và mức độ phù hợp với quy định riêng của thuốc kiểm soát đặc biệt."
     },
     {
-      "id": 32,
+      "id": 34,
       "chapterName": "Mục 5: Kiểm tra và sửa đơn thuốc ngoại trú",
       "difficulty": "Dễ",
       "sourcePage": "Bài 3 — Mục 5",
@@ -805,15 +856,15 @@
       "prompt": "Khi kiểm tra đơn thuốc cho trẻ em, việc rà soát “cân nặng khi cần” và “thông tin người đại diện” thuộc nhóm kiểm tra nào?",
       "options": [
         "Thông tin đơn",
-        "Người bệnh",
         "Người kê đơn/cơ sở",
+        "Người bệnh",
         "An toàn hợp lý"
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": "Nhóm Người bệnh: Họ tên, tuổi/ngày sinh, giới tính, địa chỉ liên hệ; cân nặng khi cần; thông tin người đại diện với trẻ em theo mẫu."
     },
     {
-      "id": 33,
+      "id": 35,
       "chapterName": "Mục 5: Kiểm tra và sửa đơn thuốc ngoại trú",
       "difficulty": "Dễ",
       "sourcePage": "Bài 3 — Mục 5",
@@ -823,15 +874,15 @@
       "prompt": "Câu hỏi kiểm tra “giấy phép/chức danh và phạm vi hành nghề phù hợp; chữ ký/xác thực theo quy định” thuộc nhóm nào?",
       "options": [
         "Người bệnh",
-        "Người kê đơn/cơ sở",
+        "Thuốc kiểm soát",
         "Thông tin đơn",
-        "Thuốc kiểm soát"
+        "Người kê đơn/cơ sở"
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": "Nhóm Người kê đơn/cơ sở kiểm tra: Cơ sở KCB; người kê đơn có giấy phép/chức danh và phạm vi hành nghề phù hợp; chữ ký/xác thực theo quy định."
     },
     {
-      "id": 34,
+      "id": 36,
       "chapterName": "Mục 5: Kiểm tra và sửa đơn thuốc ngoại trú",
       "difficulty": "Trung bình",
       "sourcePage": "Bài 3 — Mục 5",
@@ -840,16 +891,16 @@
       "category": "Bài 3 — Mục 5",
       "prompt": "Nội dung kiểm tra nào sau đây thuộc nhóm “An toàn hợp lý” trong đơn thuốc ngoại trú?",
       "options": [
-        "Ngày kê đơn và mã định danh đơn thuốc",
         "Dị ứng, chống chỉ định, tương tác, trùng hoạt chất, liều vượt mức và phù hợp tuổi/cân nặng/chức năng gan thận",
+        "Ngày kê đơn và mã định danh đơn thuốc",
         "Số liên đơn thuốc N/H và giấy cam kết",
         "Số/ngày dự trù và người duyệt bảng dự trù"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "Nhóm An toàn hợp lý kiểm tra: Dị ứng; chống chỉ định; tương tác; trùng hoạt chất; liều vượt mức; không phù hợp tuổi/cân nặng/chức năng gan thận; kháng sinh và thời gian dùng."
     },
     {
-      "id": 35,
+      "id": 37,
       "chapterName": "Mục 5: Kiểm tra và sửa đơn thuốc ngoại trú",
       "difficulty": "Khá",
       "sourcePage": "Bài 3 — Mục 5 (Phân nhóm lỗi)",
@@ -858,16 +909,16 @@
       "category": "Bài 3 — Mục 5 (Phân nhóm lỗi)",
       "prompt": "Trên một đơn thuốc ngoại trú phát hiện 3 lỗi: (1) thiếu chẩn đoán; (2) thiếu đường dùng & thời điểm dùng; (3) kê kháng sinh không phù hợp thời gian dùng. Ba lỗi này lần lượt thuộc các nhóm nào?",
       "options": [
-        "(1) Thuốc kiểm soát — (2) Người bệnh — (3) Thông tin đơn",
+        "(1) Thông tin đơn — (2) Thông tin thuốc — (3) An toàn hợp lý",
         "(1) Người bệnh — (2) Thông tin đơn — (3) Thuốc kiểm soát",
         "(1) Người kê đơn — (2) An toàn hợp lý — (3) Thông tin thuốc",
-        "(1) Thông tin đơn — (2) Thông tin thuốc — (3) An toàn hợp lý"
+        "(1) Thuốc kiểm soát — (2) Người bệnh — (3) Thông tin đơn"
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": "Chẩn đoán thuộc Thông tin đơn; đường dùng/thời điểm dùng thuộc Thông tin thuốc; kháng sinh và thời gian dùng thuộc An toàn hợp lý."
     },
     {
-      "id": 36,
+      "id": 38,
       "chapterName": "Mục 5: Kiểm tra và sửa đơn thuốc ngoại trú",
       "difficulty": "Trung bình",
       "sourcePage": "Bài 3 — Ghi nhớ nhanh (Khi đơn có sai sót)",
@@ -901,7 +952,7 @@
       "explanation": "Bảng Ghi nhớ nhanh: Ghi lỗi, căn cứ, nguy cơ và đề xuất; không tự thay đổi chỉ định chuyên môn khi chưa trao đổi với người kê đơn."
     },
     {
-      "id": 37,
+      "id": 39,
       "chapterName": "Mục 5: Kiểm tra và sửa đơn thuốc ngoại trú",
       "difficulty": "Trung bình",
       "sourcePage": "Bài 3 — Mục 5 & Ghi nhớ nhanh",
@@ -938,14 +989,14 @@
       "explanation": "Nguyên tắc an toàn cốt lõi của Bài 3: nhận diện đa tầng (hình thức + pháp lý + chuyên môn) và phối hợp trao đổi người kê đơn trước khi đổi chỉ định."
     },
     {
-      "id": 38,
+      "id": 40,
       "chapterName": "Mục 5: Kiểm tra và sửa đơn thuốc ngoại trú",
       "difficulty": "Thực hành",
       "sourcePage": "Thực hành — Sửa đơn ngoại trú (Mục 5)",
       "type": "study",
       "chapter": 5,
       "category": "Thực hành — Sửa đơn ngoại trú (Mục 5)",
-      "prompt": "Tình huống thực hành Mục 5 (áp dụng đúng checklist 6 nhóm + 4 mục trả lời):\nMột đơn thuốc ngoại trú ghi:\n• Bệnh nhân: Nguyễn Minh A, 3 tuổi (bỏ trống cân nặng, địa chỉ, thông tin người đại diện).\n• Bỏ trống chẩn đoán và ngày kê đơn.\n• Kê đồng thời 2 thuốc khác tên thương mại nhưng cùng hoạt chất hạ sốt; thiếu đường dùng và thời điểm dùng.\n• Không có chữ ký/xác thực của người kê đơn.\nHãy nhận xét lỗi, căn cứ nhóm kiểm tra, nguy cơ và đề xuất xử lý.",
+      "prompt": "Tình huống thực hành Mục 5 (áp dụng đúng checklist 6 nhóm + 4 mục trả lời):\nMột đơn thuốc ngoại trú ghi:\n• Bệnh nhân: Nguyễn Minh A, 3 tuổi (bỏ trống cân nặng, địa chỉ, thông tin người đại diện).\n• Bỏ trống chẩn đoán và ngày kê đơn.\n• Kê đồng thời 2 thuốc khác tên thương mại nhưng cùng hoạt chất hạ sốt; thiếu đường dùng và thời điểm dùng.\n• Không có chữ ký/xác thực của người kê đơn.\n• (Giả định các thông tin khác trong đơn đều đầy đủ và hợp lệ.)\nHãy nhận xét lỗi, căn cứ nhóm kiểm tra, nguy cơ và đề xuất xử lý.",
       "options": [
         "Đã nắm vững nội dung",
         "Cần ôn lại thêm"
@@ -953,7 +1004,7 @@
       "explanation": "PHÂN TÍCH ĐÚNG 4 MỤC (Lỗi – Căn cứ – Nguy cơ – Đề xuất):\n• Nhóm Người bệnh: thiếu cân nặng (trẻ em), địa chỉ liên hệ và người đại diện → nguy cơ tính sai liều theo cân nặng, khó liên hệ theo dõi.\n• Nhóm Thông tin đơn: thiếu chẩn đoán, ngày kê → không xác định được mục đích chỉ định và mốc thời hạn đơn.\n• Nhóm Thông tin thuốc: thiếu đường dùng, thời điểm dùng → nguy cơ dùng sai cách, giảm hiệu quả hoặc tăng ADR.\n• Nhóm An toàn hợp lý: trùng hoạt chất hạ sốt giữa 2 biệt dược → nguy cơ quá liều/độc tính.\n• Nhóm Người kê đơn/cơ sở: thiếu chữ ký/xác thực → đơn chưa đảm bảo tính hợp pháp.\n• Đề xuất: KHÔNG tự ý thay đổi chỉ định chuyên môn; liên hệ/chuyển người kê đơn xác minh, bổ sung thông tin và cấp lại đơn hợp lệ."
     },
     {
-      "id": 39,
+      "id": 41,
       "chapterName": "Mục 5: Kiểm tra và sửa đơn thuốc ngoại trú",
       "difficulty": "Vấn đáp",
       "sourcePage": "Vấn đáp — Mục 5 & Ghi nhớ nhanh",
@@ -968,7 +1019,25 @@
       "explanation": "Trình bày đúng 4 ý trong bảng Ghi nhớ nhanh:\n1. Lỗi (nêu cụ thể sai/thiếu ở nhóm nào trong 6 nhóm kiểm tra);\n2. Căn cứ (dẫn đúng điều khoản/mẫu quy định hiện hành, ví dụ TT26/2025/TT-BYT);\n3. Nguy cơ (ảnh hưởng an toàn người bệnh/pháp lý);\n4. Đề xuất (trao đổi/chuyển người kê đơn xác minh, bổ sung hoặc chỉnh sửa — tuyệt đối KHÔNG tự thay đổi chỉ định chuyên môn khi chưa trao đổi với người kê đơn)."
     },
     {
-      "id": 40,
+      "id": 42,
+      "chapterName": "Mục 5: Kiểm tra và sửa đơn thuốc ngoại trú",
+      "sourcePage": "Bài 3 — Mục 5 & Tổng ôn nhanh",
+      "type": "mcq",
+      "chapter": 5,
+      "category": "Bài 3 — Mục 5 & Tổng ôn nhanh",
+      "difficulty": "Trung bình",
+      "prompt": "Trong tình huống nào người kiểm tra đơn thuốc PHẢI liên hệ / chuyển người kê đơn để xác minh trước khi cấp phát?",
+      "options": [
+        "Khi đơn đã đầy đủ chữ ký, hợp pháp và hợp lý nhưng hộp thuốc có màu khác đợt trước",
+        "Khi đơn nghi ngờ sai mẫu, thiếu thông tin bắt buộc (ngày kê, chẩn đoán, mã đơn/chữ ký) hoặc có rủi ro an toàn như liều vượt mức, tương tác, trùng hoạt chất",
+        "Chỉ khi người bệnh muốn đổi sang loại thực phẩm bảo vệ sức khỏe khác",
+        "Không bao giờ cần liên hệ vì dược sĩ được tự ý sửa lại chỉ định chuyên môn trên đơn"
+      ],
+      "correct": 1,
+      "explanation": "Đáp ứng checklist Tổng ôn nhanh & Mục 5: khi đơn thiếu thông tin pháp lý, sai mẫu hoặc có nguy cơ an toàn chuyên môn, phải chuyển người kê đơn xác minh — tuyệt đối không tự ý thay đổi chỉ định chuyên môn."
+    },
+    {
+      "id": 43,
       "chapterName": "Mục 6: Đơn thuốc gây nghiện, hướng thần, tiền chất",
       "difficulty": "Dễ",
       "sourcePage": "Bài 3 — Mục 6",
@@ -993,7 +1062,7 @@
       "explanation": "Bảng Mục 6 chuẩn TT26/2025/TT-BYT: PL I (đơn thường), PL II (Đơn \"N\" — gây nghiện), PL III (Đơn \"H\" — hướng thần & tiền chất)."
     },
     {
-      "id": 41,
+      "id": 44,
       "chapterName": "Mục 6: Đơn thuốc gây nghiện, hướng thần, tiền chất",
       "difficulty": "Dễ",
       "sourcePage": "Bài 3 — Mục 6",
@@ -1011,7 +1080,7 @@
       "explanation": "Thuốc gây nghiện sử dụng Đơn thuốc “N” – Phụ lục II TT26/2025/TT-BYT."
     },
     {
-      "id": 42,
+      "id": 45,
       "chapterName": "Mục 6: Đơn thuốc gây nghiện, hướng thần, tiền chất",
       "difficulty": "Dễ",
       "sourcePage": "Bài 3 — Mục 6",
@@ -1029,7 +1098,7 @@
       "explanation": "Thuốc hướng thần và thuốc tiền chất sử dụng Đơn thuốc “H” – Phụ lục III TT26/2025/TT-BYT."
     },
     {
-      "id": 43,
+      "id": 46,
       "chapterName": "Mục 6: Đơn thuốc gây nghiện, hướng thần, tiền chất",
       "difficulty": "Trung bình",
       "sourcePage": "Bài 3 — Mục 5 & Mục 6",
@@ -1038,16 +1107,16 @@
       "category": "Bài 3 — Mục 5 & Mục 6",
       "prompt": "Khi kiểm tra nhóm “Thuốc kiểm soát” trên đơn thuốc (Mục 5), ngoài việc kiểm đúng mẫu đơn N/H, số liên và thời hạn điều trị, còn cần kiểm tra thêm nội dung nào?",
       "options": [
-        "Giá mua vào theo từng bậc thặng số bán lẻ",
+        "Giấy cam kết / danh sách chữ ký khi áp dụng; thông tin người nhận thuốc và lưu trữ",
         "Phiếu công bố sản phẩm mỹ phẩm và hồ sơ PIF",
         "Chứng nhận đăng ký bản công bố TPBVSK",
-        "Giấy cam kết / danh sách chữ ký khi áp dụng; thông tin người nhận thuốc và lưu trữ"
+        "Giá mua vào theo từng bậc thặng số bán lẻ"
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": "Bảng Mục 5 ghi rõ nhóm Thuốc kiểm soát: Mẫu đơn N/H đúng loại; số liên; thời hạn điều trị; giấy cam kết/danh sách chữ ký khi áp dụng; thông tin người nhận thuốc và lưu trữ."
     },
     {
-      "id": 44,
+      "id": 47,
       "chapterName": "Mục 6: Đơn thuốc gây nghiện, hướng thần, tiền chất",
       "difficulty": "Khá",
       "sourcePage": "Bài 3 — Mục 6 (Bẫy thi)",
@@ -1056,16 +1125,16 @@
       "category": "Bài 3 — Mục 6 (Bẫy thi)",
       "prompt": "Vì sao tài liệu ôn thi Mục 6 nhắc: “không áp một con số thời gian cho mọi trường hợp” khi kê đơn thuốc gây nghiện, hướng thần, tiền chất?",
       "options": [
-        "Vì giới hạn ngày dùng, số liên, chế độ kê và nhận thuốc có quy tắc riêng tùy thuốc và tình huống (cấp tính, mạn tính, ung thư/giảm đau, điều trị tại nhà…)",
-        "Vì TT26/2025/TT-BYT cho phép bác sĩ tự chọn số ngày không có giới hạn",
         "Vì thuốc gây nghiện và thuốc thông thường dùng chung một quy định thời gian duy nhất",
+        "Vì TT26/2025/TT-BYT cho phép bác sĩ tự chọn số ngày không có giới hạn",
+        "Vì giới hạn ngày dùng, số liên, chế độ kê và nhận thuốc có quy tắc riêng tùy thuốc và tình huống (cấp tính, mạn tính, ung thư/giảm đau, điều trị tại nhà…)",
         "Vì chỉ cần căn cứ theo tên biệt dược để quyết định số ngày kê"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Mục 6 nhấn mạnh: Khi làm bài tập, tra đúng điều khoản tương ứng trong TT26/2025/TT-BYT; không áp một con số thời gian cho mọi trường hợp."
     },
     {
-      "id": 45,
+      "id": 48,
       "chapterName": "Mục 6: Đơn thuốc gây nghiện, hướng thần, tiền chất",
       "difficulty": "Dễ",
       "sourcePage": "Bài 3 — Mục 6",
@@ -1104,7 +1173,7 @@
       "explanation": "Ghi nhớ nhanh: Gây nghiện → Đơn “N” (PL II); Hướng thần & Tiền chất → Đơn “H” (PL III); Thông thường → PL I."
     },
     {
-      "id": 46,
+      "id": 49,
       "chapterName": "Mục 6: Đơn thuốc gây nghiện, hướng thần, tiền chất",
       "difficulty": "Khá",
       "sourcePage": "Bài 3 — Mục 6 & Tổng ôn nhanh",
@@ -1141,7 +1210,7 @@
       "explanation": "Ôn chắc 3 cặp khái niệm dễ nhầm trong Tổng ôn nhanh để không mất điểm oan ở câu bẫy trắc nghiệm!"
     },
     {
-      "id": 47,
+      "id": 50,
       "chapterName": "Mục 6: Đơn thuốc gây nghiện, hướng thần, tiền chất",
       "difficulty": "Vấn đáp",
       "sourcePage": "Vấn đáp — Mục 6 & Tổng ôn nhanh",
@@ -1156,7 +1225,86 @@
       "explanation": "1. Không dựa vào tên biệt dược: tra đúng phụ lục của TT20/2017/TT-BYT (SĐ 27/2024/TT-BYT) và kiểm tra ngưỡng đối với thuốc phối hợp.\n2. Chọn đúng mẫu TT26/2025/TT-BYT:\n   • Thuốc thông thường → Mẫu thông thường (Phụ lục I)\n   • Thuốc gây nghiện → Đơn thuốc “N” (Phụ lục II)\n   • Thuốc hướng thần, thuốc tiền chất → Đơn thuốc “H” (Phụ lục III)\n3. Tra đúng điều khoản TT26/2025 cho từng tình huống cụ thể (cấp tính, mạn tính, ung thư/giảm đau, điều trị tại nhà…); không áp một con số ngày dùng cho mọi trường hợp.\n4. Kiểm tra thêm số liên, giấy cam kết/danh sách chữ ký khi áp dụng, thông tin người nhận thuốc và lưu trữ."
     },
     {
-      "id": 48,
+      "id": 51,
+      "chapterName": "Mục 6: Đơn thuốc gây nghiện, hướng thần, tiền chất",
+      "sourcePage": "Thực hành — Sửa đơn thuốc KSĐB (Mục 5–6)",
+      "type": "study",
+      "chapter": 6,
+      "category": "Thực hành — Sửa đơn thuốc KSĐB (Mục 5–6)",
+      "difficulty": "Thực hành",
+      "prompt": "Tình huống thực hành Mục 6 (kiểm tra nhóm “Thuốc kiểm soát”): Một người đến quầy lĩnh thuốc gây nghiện theo đơn nhưng:\n• Đơn được kê trên mẫu đơn thông thường (Phụ lục I TT26/2025/TT-BYT).\n• Không ghi rõ số liên, thiếu giấy cam kết/danh sách chữ ký khi áp dụng.\n• Không có thông tin người nhận thuốc và chưa đối chiếu điều khoản thời hạn điều trị theo tình huống cụ thể.\nHãy nhận xét theo đúng bảng Mục 5 & Mục 6 (không tự áp 1 con số ngày dùng chung cho mọi ca).",
+      "options": [
+        "Đã nắm vững nội dung",
+        "Cần ôn lại thêm"
+      ],
+      "explanation": "PHÂN TÍCH THEO ĐÚNG MỤC 5 & MỤC 6:\n1. Sai mẫu đơn: Thuốc gây nghiện bắt buộc kê trên Đơn thuốc “N” – Phụ lục II TT26/2025/TT-BYT (không dùng Phụ lục I).\n2. Thiếu thủ tục kiểm soát: phải kiểm đủ số liên, giấy cam kết/danh sách chữ ký khi áp dụng, thông tin người nhận thuốc và yêu cầu lưu trữ.\n3. Kiểm tra thời hạn điều trị: tra đúng điều khoản tương ứng của TT26/2025/TT-BYT theo đúng nhóm người bệnh/tình huống (cấp tính, mạn tính, ung thư/giảm đau, điều trị tại nhà…) — không áp một con số thời gian cho mọi trường hợp.\n4. Đề xuất: Chưa cấp phát ngay; liên hệ người kê đơn/cơ sở KCB xác minh và kê lại đúng mẫu Đơn “N” hợp lệ."
+    },
+    {
+      "id": 52,
+      "chapterName": "Mục 6: Đơn thuốc gây nghiện, hướng thần, tiền chất",
+      "sourcePage": "Bẫy thi liên kết: TT 20/2017 vs TT 26/2025",
+      "type": "matching",
+      "chapter": 6,
+      "category": "Bẫy thi liên kết: TT 20/2017 vs TT 26/2025",
+      "difficulty": "Khá",
+      "prompt": "[Bẫy thi hay nhầm] Ghép đúng ý nghĩa của Phụ lục I, II, III trong TT 20/2017 (SĐ 27/2024) và trong TT 26/2025/TT-BYT:",
+      "pairs": [
+        {
+          "left": "Phụ lục I — TT 20/2017 (SĐ 27/2024)",
+          "right": "Danh mục dược chất gây nghiện"
+        },
+        {
+          "left": "Phụ lục II — TT 20/2017 (SĐ 27/2024)",
+          "right": "Danh mục dược chất hướng thần"
+        },
+        {
+          "left": "Phụ lục III — TT 20/2017 (SĐ 27/2024)",
+          "right": "Danh mục tiền chất dùng làm thuốc"
+        },
+        {
+          "left": "Phụ lục I — TT 26/2025/TT-BYT",
+          "right": "Mẫu đơn thuốc thông thường"
+        },
+        {
+          "left": "Phụ lục II — TT 26/2025/TT-BYT",
+          "right": "Mẫu Đơn thuốc “N” (gây nghiện)"
+        },
+        {
+          "left": "Phụ lục III — TT 26/2025/TT-BYT",
+          "right": "Mẫu Đơn thuốc “H” (hướng thần, tiền chất)"
+        }
+      ],
+      "explanation": "Bẫy cực hay gặp trong đề: cùng tên Phụ lục I/II/III nhưng TT20/2017 (SĐ 27/2024) là Danh mục hoạt chất KSĐB, còn TT26/2025 là 3 Mẫu đơn thuốc ngoại trú!"
+    },
+    {
+      "id": 53,
+      "chapterName": "Mục 6: Đơn thuốc gây nghiện, hướng thần, tiền chất",
+      "sourcePage": "TT 20/2017 (SĐ 27/2024) — Bảo quản & Báo cáo",
+      "type": "fill_blank",
+      "chapter": 6,
+      "category": "TT 20/2017 (SĐ 27/2024) — Bảo quản & Báo cáo",
+      "difficulty": "Trung bình",
+      "prompt": "Theo TT20/2017/TT-BYT (SĐ 27/2024/TT-BYT): thuốc/nguyên liệu GN, HTT, TC phải bảo quản chế độ riêng, …… và kiểm soát quyền tiếp cận; khi phát hiện nhầm lẫn hoặc thất thoát phải báo cáo đột xuất bằng văn bản trong vòng …… giờ kể từ khi phát hiện.",
+      "blanks": [
+        "có khóa",
+        "48"
+      ],
+      "blankAlts": [
+        [
+          "có khóa",
+          "có khoá"
+        ],
+        [
+          "48",
+          "48 giờ"
+        ]
+      ],
+      "rawAnswer": "{có khóa ; 48}",
+      "hint": "Nhập 2 ý theo thứ tự, ngăn cách bằng dấu ;",
+      "explanation": "Theo Bài 2 trong tài liệu: bảo quản chế độ riêng, có khóa và kiểm soát quyền tiếp cận, sắp xếp tách biệt; khi phát hiện nhầm lẫn/thất thoát phải báo cáo đột xuất bằng văn bản trong vòng 48 giờ kể từ khi phát hiện."
+    },
+    {
+      "id": 54,
       "chapterName": "Mục 7: Văn bản cần nhớ, Cập nhật pháp lý & Ghi nhớ nhanh",
       "difficulty": "Trung bình",
       "sourcePage": "Bài 3 — Mục 7",
@@ -1167,33 +1315,33 @@
       "pairs": [
         {
           "left": "Thông tư 22/2011/TT-BYT",
-          "right": "Tổ chức và hoạt động khoa Dược bệnh viện (cung ứng, mua, cấp phát, bảo quản, kiểm tra CL, DLS)"
+          "right": "Tổ chức và hoạt động khoa Dược bệnh viện: cung ứng, mua, cấp phát, bảo quản, kiểm tra chất lượng, thông tin thuốc, dược lâm sàng"
         },
         {
           "left": "Thông tư 21/2013/TT-BYT",
-          "right": "Tổ chức và hoạt động Hội đồng thuốc và điều trị (danh mục, phác đồ, giám sát SDT, ADR)"
+          "right": "Tổ chức và hoạt động Hội đồng thuốc và điều trị: danh mục, phác đồ, giám sát sử dụng thuốc, ADR và sử dụng thuốc hợp lý"
         },
         {
           "left": "Thông tư 23/2011/TT-BYT",
-          "right": "Hướng dẫn sử dụng thuốc trong cơ sở y tế có giường bệnh (kê đơn, cấp phát, y lệnh nội trú)"
+          "right": "Hướng dẫn sử dụng thuốc trong cơ sở y tế có giường bệnh (kê đơn, cấp phát, thực hiện y lệnh nội trú)"
         },
         {
           "left": "Thông tư 26/2025/TT-BYT",
-          "right": "Kê đơn thuốc hóa dược, sinh phẩm ngoại trú; mẫu thường/N/H (thay TT52/2017 từ 01/07/2025)"
+          "right": "Kê đơn thuốc hóa dược, sinh phẩm ngoại trú; mẫu thường/N/H (thay TT52/2017 và các văn bản sửa đổi tương ứng từ 01/07/2025)"
         },
         {
           "left": "Thông tư 44/2018/TT-BYT",
-          "right": "Kê đơn thuốc cổ truyền, dược liệu và phối hợp với hóa dược (HL 01/03/2019)"
+          "right": "Kê đơn thuốc cổ truyền, thuốc dược liệu và phối hợp với thuốc hóa dược (BH 28/12/2018, HL 01/03/2019; đến hết 31/12/2025)"
         },
         {
-          "left": "TT 20/2017 (SĐ 27/2024)",
-          "right": "Danh mục, dự trù, bảo quản, cấp phát, sổ và báo cáo thuốc/nguyên liệu KSĐB"
+          "left": "TT 20/2017/TT-BYT (SĐ 27/2024)",
+          "right": "Danh mục, dự trù, bảo quản, cấp phát, sổ và báo cáo đối với thuốc/nguyên liệu kiểm soát đặc biệt"
         }
       ],
       "explanation": "Đủ trọn bộ 6 văn bản tại bảng Mục 7 Bài 3 — lưu ý phân biệt rõ TT22/2011 (Khoa Dược), TT21/2013 (HĐT&ĐT) và TT23/2011 (SDT nội trú)."
     },
     {
-      "id": 49,
+      "id": 55,
       "chapterName": "Mục 7: Văn bản cần nhớ, Cập nhật pháp lý & Ghi nhớ nhanh",
       "difficulty": "Khá",
       "sourcePage": "Cập nhật pháp lý chung & Tổng ôn nhanh",
@@ -1211,8 +1359,12 @@
           "right": "Ban hành 29/06/2025 • Hiệu lực 01/07/2025"
         },
         {
-          "left": "Thông tư 27/2024/TT-BYT (SĐ TT20/2017)",
-          "right": "Ban hành 01/11/2024 • Hiệu lực 30/01/2025"
+          "left": "NĐ 57/2022/NĐ-CP (SĐ bởi NĐ 90/2024/NĐ-CP)",
+          "right": "BH 25/08/2022 • SĐ & HL 17/07/2024"
+        },
+        {
+          "left": "TT 20/2017/TT-BYT (SĐ bởi TT 27/2024/TT-BYT)",
+          "right": "BH 10/05/2017 • SĐ 01/11/2024 (HL 30/01/2025)"
         },
         {
           "left": "Thông tư 26/2025/TT-BYT",
@@ -1226,7 +1378,7 @@
       "explanation": "Khớp 100% bảng Cập nhật pháp lý chung & mục Các mốc pháp lý nên nhớ trong Tai_lieu_on_thi_Phap_che_Duoc.docx."
     },
     {
-      "id": 50,
+      "id": 56,
       "chapterName": "Mục 7: Văn bản cần nhớ, Cập nhật pháp lý & Ghi nhớ nhanh",
       "difficulty": "Trung bình",
       "sourcePage": "Bài 3 — Mục 7",
@@ -1236,15 +1388,15 @@
       "prompt": "Văn bản nào quy định tổ chức và hoạt động của Hội đồng thuốc và điều trị (lựa chọn thuốc, xây dựng danh mục, hướng dẫn phác đồ, giám sát sử dụng thuốc, ADR)?",
       "options": [
         "Thông tư 22/2011/TT-BYT",
-        "Thông tư 23/2011/TT-BYT",
         "Thông tư 21/2013/TT-BYT",
+        "Thông tư 23/2011/TT-BYT",
         "Thông tư 20/2017/TT-BYT"
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": "TT 21/2013/TT-BYT quy định tổ chức và hoạt động Hội đồng thuốc và điều trị (phân biệt với TT22/2011 là Khoa Dược và TT23/2011 là sử dụng thuốc nội trú)."
     },
     {
-      "id": 51,
+      "id": 57,
       "chapterName": "Mục 7: Văn bản cần nhớ, Cập nhật pháp lý & Ghi nhớ nhanh",
       "difficulty": "Dễ",
       "sourcePage": "Bài 3 — Mục 7",
@@ -1262,7 +1414,7 @@
       "explanation": "TT 23/2011/TT-BYT hướng dẫn sử dụng thuốc trong các cơ sở y tế có giường bệnh."
     },
     {
-      "id": 52,
+      "id": 58,
       "chapterName": "Mục 7: Văn bản cần nhớ, Cập nhật pháp lý & Ghi nhớ nhanh",
       "difficulty": "Dễ",
       "sourcePage": "Bài 3 — Mục 7 & Cập nhật pháp lý chung",
@@ -1280,7 +1432,7 @@
       "explanation": "TT26/2025/TT-BYT ban hành 30/06/2025, hiệu lực 01/07/2025 (29/06 là NĐ163/2025; 16/05 là TT12/2025; 01/11/2024 là TT27/2024)."
     },
     {
-      "id": 53,
+      "id": 59,
       "chapterName": "Mục 7: Văn bản cần nhớ, Cập nhật pháp lý & Ghi nhớ nhanh",
       "difficulty": "Trung bình",
       "sourcePage": "Tổng ôn nhanh — Cặp khái niệm dễ nhầm",
@@ -1289,16 +1441,16 @@
       "category": "Tổng ôn nhanh — Cặp khái niệm dễ nhầm",
       "prompt": "Phát biểu nào ĐÚNG nhất khi phân biệt “văn bản hợp nhất” với “văn bản sửa đổi” (và “công văn” với “thông tư”) theo tài liệu?",
       "options": [
-        "Văn bản hợp nhất chỉ tổng hợp để đọc liền mạch; văn bản sửa đổi mới là nguồn quy phạm làm thay đổi nội dung",
-        "Công văn có giá trị pháp lý ngang với thông tư và có thể thay thế luật",
-        "Văn bản hợp nhất là một VBQPPL mới thay thế văn bản sửa đổi",
-        "Thông tư là văn bản hành chính không mang tính quy phạm pháp luật"
+        "Văn bản hợp nhất là một VBQPPL mới thay thế văn bản sửa đổi; còn công văn ngang cấp thông tư",
+        "Văn bản hợp nhất tổng hợp để đọc (văn bản sửa đổi mới thay đổi nội dung quy phạm); thông tư là VBQPPL còn công văn thường là văn bản hành chính không thay được luật/thông tư",
+        "Văn bản sửa đổi chỉ dùng để đọc liền mạch; còn công văn có thể thay thế luật",
+        "Thông tư là văn bản hành chính; còn văn bản hợp nhất và công văn đều là nguồn quy phạm mới"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Tổng ôn nhanh: VBHN tổng hợp để đọc (không phải VBQPPL mới); văn bản sửa đổi mới làm thay đổi nội dung quy phạm; công văn thường là văn bản hành chính không thể thay luật/thông tư."
     },
     {
-      "id": 54,
+      "id": 60,
       "chapterName": "Mục 7: Văn bản cần nhớ, Cập nhật pháp lý & Ghi nhớ nhanh",
       "difficulty": "Trung bình",
       "sourcePage": "Cập nhật pháp lý chung",
@@ -1316,7 +1468,7 @@
       "explanation": "Bảng Cập nhật pháp lý chung ghi rõ: NĐ57/2022 (SĐ NĐ90/2024) về danh mục chất ma túy và tiền chất — cần phân biệt với danh mục tiền chất dùng làm thuốc."
     },
     {
-      "id": 55,
+      "id": 61,
       "chapterName": "Mục 7: Văn bản cần nhớ, Cập nhật pháp lý & Ghi nhớ nhanh",
       "difficulty": "Khá",
       "sourcePage": "Bài 3 — Mục 7 & Cập nhật pháp lý chung",
@@ -1331,23 +1483,28 @@
       ],
       "blankAlts": [
         [
-          "28/12/2018"
+          "28/12/2018",
+          "28-12-2018"
         ],
         [
           "01/03/2019",
-          "1/3/2019"
+          "1/3/2019",
+          "01/3/2019",
+          "1/03/2019",
+          "01-03-2019"
         ],
         [
           "30/01/2025",
-          "30/1/2025"
+          "30/1/2025",
+          "30-01-2025"
         ]
       ],
-      "rawAnswer": "{28/12/2018 / 01/03/2019 / 30/01/2025}",
+      "rawAnswer": "{28/12/2018 ; 01/03/2019 ; 30/01/2025}",
       "hint": "Nhập 3 ngày định dạng dd/mm/yyyy, ngăn cách bằng dấu ; (vì đáp án có dấu /)",
       "explanation": "TT44/2018: BH 28/12/2018, HL 01/03/2019 (áp dụng đến hết 31/12/2025). TT27/2024: BH 01/11/2024, HL 30/01/2025."
     },
     {
-      "id": 56,
+      "id": 62,
       "chapterName": "Mục 7: Văn bản cần nhớ, Cập nhật pháp lý & Ghi nhớ nhanh",
       "difficulty": "Dễ",
       "sourcePage": "Cập nhật pháp lý chung",
@@ -1361,7 +1518,10 @@
       "blankAlts": [
         [
           "01/07/2025",
-          "1/7/2025"
+          "1/7/2025",
+          "01/7/2025",
+          "1/07/2025",
+          "01-07-2025"
         ]
       ],
       "rawAnswer": "{01/07/2025}",
@@ -1369,7 +1529,7 @@
       "explanation": "Mốc vàng 01/07/2025: Luật 44/2024/QH15, NĐ163/2025/NĐ-CP, TT12/2025, TT29/2025 và TT26/2025/TT-BYT đồng loạt có hiệu lực."
     },
     {
-      "id": 57,
+      "id": 63,
       "chapterName": "Mục 7: Văn bản cần nhớ, Cập nhật pháp lý & Ghi nhớ nhanh",
       "difficulty": "Trung bình",
       "sourcePage": "Bài 3 — Ghi nhớ nhanh & Cập nhật pháp lý chung",
@@ -1406,7 +1566,7 @@
       "explanation": "Rất hay bị gài đảo cặp TT22/2011 – TT21/2013 – TT23/2011! Nhớ mẹo: 22 = Khoa Dược, 21 = Hội đồng T&ĐT, 23 = Sử dụng thuốc nội trú."
     },
     {
-      "id": 58,
+      "id": 64,
       "chapterName": "Mục 7: Văn bản cần nhớ, Cập nhật pháp lý & Ghi nhớ nhanh",
       "difficulty": "Vấn đáp",
       "sourcePage": "Vấn đáp tổng kết — Ghi nhớ nhanh Bài 3",
@@ -1418,7 +1578,43 @@
         "Đã nắm vững nội dung",
         "Cần ôn lại thêm"
       ],
-      "explanation": "BẢNG GHI NHỚ NHANH (nguyên văn trọng tâm tài liệu):\n1. Dự trù: Dự báo nhu cầu; cộng tồn an toàn khi có căn cứ; trừ tồn dùng được và hàng chắc chắn về; lập đúng mẫu và trình đúng thẩm quyền.\n2. Thuốc kiểm soát đặc biệt: Tra đúng phụ lục TT20/2017/TT-BYT (SĐ 27/2024/TT-BYT); quản lý sổ, chứng từ, bảo quản, báo cáo và mẫu dự trù theo loại thuốc/cơ sở.\n3. Đơn thuốc: Chọn mẫu thông thường/N/H đúng nhóm (TT26/2025/TT-BYT); kiểm tra người kê đơn, người bệnh, thuốc, liều, đường dùng, thời gian và chữ ký.\n4. Khi đơn có sai sót: Ghi lỗi, căn cứ, nguy cơ và đề xuất; không tự thay đổi chỉ định chuyên môn khi chưa trao đổi với người kê đơn."
+      "explanation": "BẢNG GHI NHỚ NHANH KHI LÀM BÀI TẬP:\n1. Dự trù: Dự báo nhu cầu; cộng tồn an toàn khi có căn cứ; trừ tồn dùng được và hàng chắc chắn về; lập đúng mẫu và trình đúng thẩm quyền.\n2. Thuốc kiểm soát đặc biệt: Tra đúng phụ lục TT20/2017/TT-BYT (SĐ 27/2024/TT-BYT); quản lý sổ, chứng từ, bảo quản, báo cáo và mẫu dự trù theo loại thuốc/cơ sở.\n3. Đơn thuốc: Chọn mẫu thông thường/N/H đúng nhóm; kiểm tra người kê đơn, người bệnh, thuốc, liều, đường dùng, thời gian và chữ ký.\n4. Khi đơn có sai sót: Ghi lỗi, căn cứ, nguy cơ và đề xuất; không tự thay đổi chỉ định chuyên môn khi chưa trao đổi với người kê đơn."
+    },
+    {
+      "id": 65,
+      "chapterName": "Mục 7: Văn bản cần nhớ, Cập nhật pháp lý & Ghi nhớ nhanh",
+      "sourcePage": "Bài 3 — Mục 7",
+      "type": "mcq",
+      "chapter": 7,
+      "category": "Bài 3 — Mục 7",
+      "difficulty": "Dễ",
+      "prompt": "Theo Mục 7 Bài 3, Thông tư 22/2011/TT-BYT điều chỉnh nhóm hoạt động nào sau đây tại bệnh viện?",
+      "options": [
+        "Tổ chức và hoạt động của Hội đồng thuốc và điều trị và giám sát ADR",
+        "Tổ chức và hoạt động khoa Dược bệnh viện: lập kế hoạch cung ứng, mua, cấp phát, bảo quản, kiểm tra chất lượng, thông tin thuốc, dược lâm sàng",
+        "Kê đơn thuốc cổ truyền, thuốc dược liệu và kê đơn phối hợp với hóa dược",
+        "Đăng ký lưu hành thuốc và phân loại OTC qua số đăng ký 12 số"
+      ],
+      "correct": 1,
+      "explanation": "TT 22/2011/TT-BYT quy định tổ chức và hoạt động khoa Dược bệnh viện (gồm lập kế hoạch cung ứng; mua, cấp phát, bảo quản; kiểm tra chất lượng; thông tin thuốc, dược lâm sàng và các hoạt động chuyên môn khác của khoa Dược)."
+    },
+    {
+      "id": 66,
+      "chapterName": "Mục 7: Văn bản cần nhớ, Cập nhật pháp lý & Ghi nhớ nhanh",
+      "sourcePage": "Bài 3 — Mục 7 & Cập nhật pháp lý chung",
+      "type": "mcq",
+      "chapter": 7,
+      "category": "Bài 3 — Mục 7 & Cập nhật pháp lý chung",
+      "difficulty": "Trung bình",
+      "prompt": "Phân biệt đúng phạm vi điều chỉnh giữa TT26/2025/TT-BYT và TT44/2018/TT-BYT (cùng trên nền Luật Dược 105/2016/QH13 sửa đổi bởi Luật 44/2024/QH15)?",
+      "options": [
+        "TT26/2025 điều chỉnh kê đơn thuốc hóa dược, sinh phẩm ngoại trú; TT44/2018 điều chỉnh kê đơn thuốc cổ truyền, thuốc dược liệu và kê đơn phối hợp với thuốc hóa dược",
+        "TT26/2025 chỉ áp dụng cho thuốc cổ truyền; TT44/2018 áp dụng cho thuốc hóa dược ngoại trú",
+        "TT44/2018 đã bị TT26/2025 bãi bỏ hoàn toàn từ 01/03/2019",
+        "Cả hai thông tư chỉ áp dụng cho quản lý mỹ phẩm và thực phẩm bảo vệ sức khỏe"
+      ],
+      "correct": 0,
+      "explanation": "TT26/2025/TT-BYT (HL 01/07/2025) điều chỉnh kê đơn thuốc hóa dược, sinh phẩm ngoại trú; TT44/2018/TT-BYT (HL 01/03/2019; áp dụng đến hết 31/12/2025) điều chỉnh kê đơn thuốc cổ truyền, thuốc dược liệu và phối hợp với hóa dược."
     }
   ]
 }

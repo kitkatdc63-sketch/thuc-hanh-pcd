@@ -79,9 +79,9 @@ def build_ranks_js(ranks: list[dict]) -> str:
 
 
 def build_law_reference_modal_js() -> str:
-    return """    // --- 7. THỰC HÀNH PHÁP CHẾ DƯỢC LAW REFERENCE & 150% KSĐB QUOTA CALCULATOR MODAL ---
+    return """    // --- 7. THỰC HÀNH PHÁP CHẾ DƯỢC LAW REFERENCE & BASIC PURCHASE CALCULATOR MODAL ---
     const LawReferenceModal = ({ isOpen, onClose, onFilterQuestions, rawQuestions, chapters }) => {
-      const [activeSection, setActiveSection] = useState('law'); // 'law' | 'quota150'
+      const [activeSection, setActiveSection] = useState('law'); // 'law' | 'calc'
       const [activeDocId, setActiveDocId] = useState(LAW_REFERENCE_GROUPS[0]?.id || 'tt_26_2025');
       const [lawSearch, setLawSearch] = useState('');
       const [chapterFilter, setChapterFilter] = useState('all');
@@ -177,11 +177,11 @@ def build_law_reference_modal_js() -> str:
                 📜 Tra cứu {LAW_REFERENCE_GROUPS.length} Văn bản Pháp luật
               </button>
               <button
-                id="law-ref-tab-quota150"
+                id="law-ref-tab-calc"
                 type="button"
-                onClick={() => { SoundFX.tick(); setActiveSection('quota150'); }}
+                onClick={() => { SoundFX.tick(); setActiveSection('calc'); }}
                 className={`flex-1 py-2 px-3 rounded-xl text-xs font-bold transition-all apple-press ${
-                  activeSection === 'quota150'
+                  activeSection === 'calc'
                     ? 'bg-white dark:bg-[#1C1C1E] text-[#007AFF] shadow-sm'
                     : 'text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white'
                 }`}
@@ -279,11 +279,11 @@ def build_law_reference_modal_js() -> str:
             ) : (
               <div className="mt-4 space-y-4">
                 <div className="p-3.5 rounded-2xl bg-blue-500/[0.07] dark:bg-blue-500/[0.12] border border-blue-500/20 text-xs font-mono text-slate-800 dark:text-slate-100">
-                  {QUOTA_150_RULES.formulaText}
+                  {PURCHASE_CALC_RULES.formulaText}
                 </div>
 
                 <div className="flex flex-wrap gap-1.5">
-                  {(QUOTA_150_RULES.presets || []).map((p, idx) => (
+                  {(PURCHASE_CALC_RULES.presets || []).map((p, idx) => (
                     <button
                       key={idx}
                       type="button"
@@ -329,7 +329,7 @@ def build_law_reference_modal_js() -> str:
 
                 {purchaseCalc ? (
                   <div
-                    id="quota150-result-badge"
+                    id="purchase-calc-result-badge"
                     className={`p-4 rounded-2xl border space-y-2 text-xs ${
                       purchaseCalc.isNegative
                         ? 'bg-amber-500/10 border-amber-500/35 text-amber-950 dark:text-amber-100'
@@ -348,7 +348,7 @@ def build_law_reference_modal_js() -> str:
                       {purchaseCalc.demand} + {purchaseCalc.safety} − {purchaseCalc.usable} − {purchaseCalc.incoming} = {purchaseCalc.result}
                     </div>
                     <p className="text-[11px] opacity-90 leading-relaxed pt-1 border-t border-current/15">
-                      {QUOTA_150_RULES.note}
+                      {PURCHASE_CALC_RULES.note}
                     </p>
                   </div>
                 ) : (
@@ -1254,12 +1254,12 @@ def main() -> None:
         "SK block",
     )
 
-    # 3. BASE_CHAPTER_META, LAW_REFERENCE_GROUPS, QUOTA_150_RULES, HANDBOOK_ITEMS, BASE_RAW_QUESTIONS + merge helpers
+    # 3. BASE_CHAPTER_META, LAW_REFERENCE_GROUPS, PURCHASE_CALC_RULES, HANDBOOK_ITEMS, BASE_RAW_QUESTIONS + merge helpers
     data_block = (
         "    // --- 2. CANONICAL CHAPTER METADATA & THỰC HÀNH PHÁP CHẾ DƯỢC DATA ---\n"
         f"    const BASE_CHAPTER_META = {js_json(chapter_meta, indent=2)};\n\n"
         f"    const LAW_REFERENCE_GROUPS = {js_json(ref_tool['LAW_REFERENCE_GROUPS'], indent=2)};\n\n"
-        f"    const QUOTA_150_RULES = {js_json(ref_tool['quota150Rules'], indent=2)};\n\n"
+        f"    const PURCHASE_CALC_RULES = {js_json(ref_tool['purchaseCalcRules'], indent=2)};\n\n"
         f"    const HANDBOOK_ITEMS = {js_json(handbook_items, indent=2)};\n\n"
         f"    // --- 3. BASE QUESTION BANK ({len(raw_questions)} QUESTIONS — EXTENSIBLE VIA IN-APP MODAL OR questions_bank.json) ---\n"
         f"    const BASE_RAW_QUESTIONS = {js_json(raw_questions)};\n"
