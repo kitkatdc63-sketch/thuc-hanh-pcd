@@ -1,50 +1,51 @@
 {
   "subjectCode": "thpcd",
-  "version": 1,
+  "version": 2,
+  "edition": "core-45",
   "legalCutoff": "2025-12-31",
-  "note": "Ngân hàng câu hỏi Thực hành Pháp chế Dược — Bài 3 (có thể bổ sung chương mới & câu hỏi mới rồi chạy python build_thpcd_web.py).",
+  "note": "Bản trọng tâm 45 câu Thực hành Pháp chế Dược — Bài 3 (đã lọc trùng lặp, giữ đủ 6 phần & 6 dạng câu hỏi). Bản đầy đủ 91 câu được sao lưu tại questions_bank_full.json.",
   "chapters": [
     {
       "id": 1,
       "short": "Phần I: Pháp lý",
       "name": "Phần I: Cơ sở pháp lý cốt lõi (≤ 31/12/2025)",
-      "examQuota": 8,
-      "count": 10
+      "examQuota": 4,
+      "count": 4
     },
     {
       "id": 2,
       "short": "Phần II: Dự trù KSĐB",
       "name": "Phần II: Dự trù & Đơn hàng thuốc KSĐB",
-      "examQuota": 10,
-      "count": 16
+      "examQuota": 7,
+      "count": 7
     },
     {
       "id": 3,
       "short": "Phần III: Kê đơn 26/2025",
       "name": "Phần III: Kê đơn thuốc hóa dược (TT 26/2025)",
-      "examQuota": 12,
-      "count": 24
+      "examQuota": 9,
+      "count": 9
     },
     {
       "id": 4,
       "short": "Phần IV: YHCT 44/2018",
       "name": "Phần IV: Kê đơn YHCT & Kết hợp (TT 44/2018)",
-      "examQuota": 6,
-      "count": 12
+      "examQuota": 4,
+      "count": 4
     },
     {
       "id": 5,
       "short": "Phần V: Nội trú 23/2011",
       "name": "Phần V: Sử dụng thuốc nội trú (TT 23/2011)",
-      "examQuota": 6,
-      "count": 12
+      "examQuota": 5,
+      "count": 5
     },
     {
       "id": 6,
       "short": "Phần VI: Thực hành & Vấn đáp",
       "name": "Phần VI: Sửa đơn, Seminar, Tình huống & Vấn đáp",
-      "examQuota": 8,
-      "count": 17
+      "examQuota": 6,
+      "count": 16
     }
   ],
   "questions": [
@@ -59,69 +60,16 @@
       "prompt": "Thông tư 26/2025/TT-BYT quy định về đơn thuốc và kê đơn thuốc hóa dược, sinh phẩm ngoại trú được ban hành ngày nào và có hiệu lực từ ngày nào?",
       "options": [
         "Ban hành 29/06/2025, hiệu lực 01/07/2025",
-        "Ban hành 16/05/2025, hiệu lực 01/07/2025",
+        "Ban hành 30/06/2025, hiệu lực 01/07/2025",
         "Ban hành 30/06/2025, hiệu lực 15/08/2025",
-        "Ban hành 30/06/2025, hiệu lực 01/07/2025"
+        "Ban hành 16/05/2025, hiệu lực 01/07/2025"
       ],
-      "correct": 3,
-      "explanation": "Thông tư 26/2025/TT-BYT ban hành ngày 30/06/2025 và có hiệu lực từ ngày 01/07/2025. (29/06/2025 là ngày ban hành NĐ 163/2025/NĐ-CP)."
+      "correct": 1,
+      "explanation": "Thông tư 26/2025/TT-BYT ban hành ngày 30/06/2025 và có hiệu lực từ ngày 01/07/2025. (29/06/2025 là ngày ban hành NĐ 163/2025/NĐ-CP).",
+      "origId": 1
     },
     {
       "id": 2,
-      "type": "mcq",
-      "chapter": 1,
-      "chapterName": "Phần I: Cơ sở pháp lý cốt lõi (≤ 31/12/2025)",
-      "category": "TT 26/2025/TT-BYT",
-      "difficulty": "Trung bình",
-      "sourcePage": "TT 26/2025/TT-BYT",
-      "prompt": "Cấu trúc của Thông tư 26/2025/TT-BYT gồm bao nhiêu Điều, bao nhiêu chương và bao nhiêu Phụ lục?",
-      "options": [
-        "14 điều (không chia chương) và 7 phụ lục",
-        "5 chương, 15 điều và 7 phụ lục",
-        "3 chương, 14 điều và 7 phụ lục",
-        "17 điều (không chia chương) và 5 phụ lục"
-      ],
-      "correct": 0,
-      "explanation": "Thông tư 26/2025/TT-BYT gồm đúng 14 Điều (không chia chương) và 7 Phụ lục."
-    },
-    {
-      "id": 3,
-      "type": "mcq",
-      "chapter": 1,
-      "chapterName": "Phần I: Cơ sở pháp lý cốt lõi (≤ 31/12/2025)",
-      "category": "TT 26/2025/TT-BYT",
-      "difficulty": "Trung bình",
-      "sourcePage": "TT 26/2025/TT-BYT",
-      "prompt": "Thông tư 26/2025/TT-BYT thay thế toàn diện nhóm văn bản cũ nào sau đây?",
-      "options": [
-        "Thay thế TT 20/2017, 52/2017 và 23/2011/TT-BYT",
-        "Thay thế TT 52/2017, 18/2018, 27/2021 và 04/2022/TT-BYT",
-        "Chỉ thay thế TT 52/2017/TT-BYT",
-        "Thay thế TT 52/2017, 44/2018 và 04/2022/TT-BYT"
-      ],
-      "correct": 1,
-      "explanation": "TT 26/2025/TT-BYT thay thế toàn diện 4 thông tư: 52/2017, 18/2018, 27/2021 và 04/2022/TT-BYT. (TT 44/2018, 23/2011 vẫn còn hiệu lực)."
-    },
-    {
-      "id": 4,
-      "type": "mcq",
-      "chapter": 1,
-      "chapterName": "Phần I: Cơ sở pháp lý cốt lõi (≤ 31/12/2025)",
-      "category": "TT 44/2018/TT-BYT",
-      "difficulty": "Trung bình",
-      "sourcePage": "TT 44/2018/TT-BYT",
-      "prompt": "Văn bản nào điều chỉnh việc kê đơn thuốc cổ truyền, thuốc dược liệu và kê đơn kết hợp (nội trú, nội trú ban ngày và ngoại trú)?",
-      "options": [
-        "Thông tư 26/2025/TT-BYT",
-        "Thông tư 44/2018/TT-BYT (5 Chương, 15 Điều)",
-        "Thông tư 22/2011/TT-BYT",
-        "Thông tư 23/2011/TT-BYT (3 Chương, 10 Điều)"
-      ],
-      "correct": 1,
-      "explanation": "TT 44/2018/TT-BYT (BH: 28/12/2018, HL: 01/03/2019) gồm 5 Chương, 15 Điều, điều chỉnh cả nội trú, nội trú ban ngày và ngoại trú; danh mục dược liệu độc cập nhật liên quan tại TT 13/2024/TT-BYT."
-    },
-    {
-      "id": 5,
       "type": "mcq",
       "chapter": 1,
       "chapterName": "Phần I: Cơ sở pháp lý cốt lõi (≤ 31/12/2025)",
@@ -130,70 +78,17 @@
       "sourcePage": "Điều 38 NĐ 163/2025/NĐ-CP",
       "prompt": "Nghị định nào thay thế Nghị định 54/2017/NĐ-CP và quy định hồ sơ mua thuốc KSĐB tại Điều 38?",
       "options": [
-        "Nghị định 163/2025/NĐ-CP (BH: 29/06/2025, HL: 01/07/2025)",
         "Nghị định 155/2018/NĐ-CP",
+        "Nghị định 163/2025/NĐ-CP (BH: 29/06/2025, HL: 01/07/2025)",
         "Thông tư 27/2024/TT-BYT",
         "Thông tư 20/2017/TT-BYT"
       ],
-      "correct": 0,
-      "explanation": "NĐ 163/2025/NĐ-CP (BH: 29/06/2025, HL: 01/07/2025) thay thế NĐ 54/2017/NĐ-CP. Thông tư đi kèm là TT 20/2017/TT-BYT sửa đổi bởi TT 27/2024/TT-BYT (BH: 01/11/2024, HL: 30/01/2025)."
+      "correct": 1,
+      "explanation": "NĐ 163/2025/NĐ-CP (BH: 29/06/2025, HL: 01/07/2025) thay thế NĐ 54/2017/NĐ-CP. Thông tư đi kèm là TT 20/2017/TT-BYT sửa đổi bởi TT 27/2024/TT-BYT (BH: 01/11/2024, HL: 30/01/2025).",
+      "origId": 5
     },
     {
-      "id": 6,
-      "type": "mcq",
-      "chapter": 1,
-      "chapterName": "Phần I: Cơ sở pháp lý cốt lõi (≤ 31/12/2025)",
-      "category": "TT 22/2011/TT-BYT",
-      "difficulty": "Trung bình",
-      "sourcePage": "TT 22/2011/TT-BYT",
-      "prompt": "Hai điều nào trong Thông tư 22/2011/TT-BYT (Tổ chức và hoạt động của Khoa Dược bệnh viện) đã bị bãi bỏ theo Thông tư 30/2021/TT-BYT?",
-      "options": [
-        "Điều 10 và Điều 11",
-        "Điều 3 và Điều 4",
-        "Điều 12 và Điều 18",
-        "Điều 6 và Điều 7"
-      ],
-      "correct": 2,
-      "explanation": "TT 22/2011/TT-BYT (BH: 10/06/2011, HL: 25/07/2011) vẫn còn hiệu lực; riêng Điều 12 và Điều 18 đã bị bãi bỏ theo TT 30/2021/TT-BYT."
-    },
-    {
-      "id": 7,
-      "type": "mcq",
-      "chapter": 1,
-      "chapterName": "Phần I: Cơ sở pháp lý cốt lõi (≤ 31/12/2025)",
-      "category": "Điểm đ khoản 1 Điều 47 Luật Dược 105/2016/QH13",
-      "difficulty": "Trung bình",
-      "sourcePage": "Điểm đ khoản 1 Điều 47 Luật Dược 105/2016/QH13",
-      "prompt": "Điều khoản nào của Luật Dược 105/2016/QH13 (sửa đổi bởi 44/2024/QH15) quy định quyền thay thế thuốc trong đơn của người có Bằng dược sỹ tại nhà thuốc?",
-      "options": [
-        "Khoản 5 Điều 76",
-        "Khoản 2 Điều 61",
-        "Điểm đ khoản 1 Điều 42",
-        "Điểm đ khoản 1 Điều 47"
-      ],
-      "correct": 3,
-      "explanation": "Điểm đ khoản 1 Điều 47 Luật Dược quy định quyền của cơ sở bán lẻ là nhà thuốc cho phép người có Bằng dược sỹ thay thế thuốc đã kê trong đơn khi đủ 4 điều kiện."
-    },
-    {
-      "id": 8,
-      "type": "mcq",
-      "chapter": 1,
-      "chapterName": "Phần I: Cơ sở pháp lý cốt lõi (≤ 31/12/2025)",
-      "category": "Điều 11 TT 26/2025/TT-BYT & TT 53/2017/TT-BYT",
-      "difficulty": "Trung bình",
-      "sourcePage": "Điều 11 TT 26/2025/TT-BYT & TT 53/2017/TT-BYT",
-      "prompt": "Điều 11 Thông tư 26/2025/TT-BYT dẫn chiếu thời hạn bảo quản, lưu trữ đơn thuốc và tài liệu sang văn bản nào?",
-      "options": [
-        "Thông tư 53/2017/TT-BYT (BH: 29/12/2017, HL: 01/03/2018)",
-        "Thông tư 22/2011/TT-BYT",
-        "Thông tư 44/2018/TT-BYT",
-        "Thông tư 23/2011/TT-BYT"
-      ],
-      "correct": 0,
-      "explanation": "Điều 11 TT 26/2025/TT-BYT dẫn chiếu trực tiếp sang TT 53/2017/TT-BYT quy định thời hạn bảo quản hồ sơ, tài liệu chuyên môn nghiệp vụ ngành y tế."
-    },
-    {
-      "id": 9,
+      "id": 3,
       "type": "fill_blank",
       "chapter": 1,
       "chapterName": "Phần I: Cơ sở pháp lý cốt lõi (≤ 31/12/2025)",
@@ -224,10 +119,11 @@
       ],
       "rawAnswer": "{3 / 10 / 25/07/2011}",
       "hint": "Nhập theo thứ tự: Số Chương → Số Điều → Ngày hiệu lực (dd/mm/yyyy) (ngăn cách nhiều ô bằng dấu ; )",
-      "explanation": "TT 23/2011/TT-BYT ban hành ngày 10/06/2011, hiệu lực từ ngày 25/07/2011, gồm 3 Chương và 10 Điều kèm hệ thống Phụ lục."
+      "explanation": "TT 23/2011/TT-BYT ban hành ngày 10/06/2011, hiệu lực từ ngày 25/07/2011, gồm 3 Chương và 10 Điều kèm hệ thống Phụ lục.",
+      "origId": 9
     },
     {
-      "id": 10,
+      "id": 4,
       "type": "fill_blank",
       "chapter": 1,
       "chapterName": "Phần I: Cơ sở pháp lý cốt lõi (≤ 31/12/2025)",
@@ -251,64 +147,11 @@
       ],
       "rawAnswer": "{01/11/2024 / 30/01/2025}",
       "hint": "Nhập theo thứ tự: Ngày ban hành → Ngày hiệu lực (ngăn cách nhiều ô bằng dấu ; )",
-      "explanation": "TT 27/2024/TT-BYT ban hành ngày 01/11/2024, có hiệu lực từ ngày 30/01/2025."
+      "explanation": "TT 27/2024/TT-BYT ban hành ngày 01/11/2024, có hiệu lực từ ngày 30/01/2025.",
+      "origId": 10
     },
     {
-      "id": 11,
-      "type": "mcq",
-      "chapter": 2,
-      "chapterName": "Phần II: Dự trù & Đơn hàng thuốc KSĐB",
-      "category": "Điều 6 TT 22/2011/TT-BYT",
-      "difficulty": "Trung bình",
-      "sourcePage": "Điều 6 TT 22/2011/TT-BYT",
-      "prompt": "Theo Điều 6 Thông tư 22/2011/TT-BYT, Khoa Dược bệnh viện gồm bao nhiêu bộ phận chính?",
-      "options": [
-        "7 bộ phận chính",
-        "6 bộ phận chính",
-        "5 bộ phận chính",
-        "4 bộ phận chính"
-      ],
-      "correct": 1,
-      "explanation": "6 bộ phận chính: (1) Nghiệp vụ dược; (2) Kho và cấp phát; (3) Thống kê dược; (4) Dược lâm sàng, thông tin thuốc; (5) Pha chế, kiểm nghiệm, KSCL; (6) Quản lý hoạt động chuyên môn của Nhà thuốc bệnh viện."
-    },
-    {
-      "id": 12,
-      "type": "mcq",
-      "chapter": 2,
-      "chapterName": "Phần II: Dự trù & Đơn hàng thuốc KSĐB",
-      "category": "Điều 6 TT 22/2011/TT-BYT",
-      "difficulty": "Trung bình",
-      "sourcePage": "Điều 6 TT 22/2011/TT-BYT",
-      "prompt": "Bộ phận nào sau đây KHÔNG nằm trong 6 bộ phận chính của Khoa Dược bệnh viện theo Điều 6 TT 22/2011/TT-BYT?",
-      "options": [
-        "Nghiệp vụ dược và Thống kê dược",
-        "Quản lý hoạt động chuyên môn của Nhà thuốc bệnh viện",
-        "Dược lâm sàng, thông tin thuốc",
-        "Phòng Kế hoạch tổng hợp & Tài chính kế toán"
-      ],
-      "correct": 3,
-      "explanation": "Kế hoạch tổng hợp và Tài chính kế toán là phòng chức năng của bệnh viện (có mặt trong HĐT&ĐT), không phải bộ phận của Khoa Dược."
-    },
-    {
-      "id": 13,
-      "type": "mcq",
-      "chapter": 2,
-      "chapterName": "Phần II: Dự trù & Đơn hàng thuốc KSĐB",
-      "category": "TT 22/2011/TT-BYT",
-      "difficulty": "Trung bình",
-      "sourcePage": "TT 22/2011/TT-BYT",
-      "prompt": "Ký hiệu biểu mẫu Dự trù thuốc bệnh viện và Thẻ kho theo Thông tư 22/2011/TT-BYT lần lượt là gì?",
-      "options": [
-        "Mẫu 04D/BV-01 và Mẫu 06D/BV-01",
-        "Mẫu 06D/BV-01 và Mẫu 04D/BV-01",
-        "Mẫu 01D/BV-01 và Mẫu 02D/BV-01",
-        "Mẫu số 12 PL II và Mẫu số 13 PL II"
-      ],
-      "correct": 1,
-      "explanation": "Dự trù thuốc bệnh viện dùng Mẫu 06D/BV-01; Thẻ kho dùng Mẫu 04D/BV-01. (Mẫu 12, 13 PL II thuộc NĐ 163/2025/NĐ-CP dành cho thuốc KSĐB)."
-    },
-    {
-      "id": 14,
+      "id": 5,
       "type": "mcq",
       "chapter": 2,
       "chapterName": "Phần II: Dự trù & Đơn hàng thuốc KSĐB",
@@ -317,16 +160,17 @@
       "sourcePage": "TT 22/2011/TT-BYT (Mẫu 06D/BV-01)",
       "prompt": "Biểu mẫu Dự trù thuốc bệnh viện (Mẫu 06D/BV-01) bắt buộc có 3 chữ ký pháp lý nào theo đúng thứ tự?",
       "options": [
-        "Thủ kho → Kế toán trưởng → Trưởng khoa Dược",
         "Người lập bảng → Trưởng khoa Dược → Giám đốc bệnh viện (ký và đóng dấu)",
+        "Thủ kho → Kế toán trưởng → Trưởng khoa Dược",
         "Bác sĩ điều trị → Trưởng khoa lâm sàng → Trưởng khoa Dược",
         "Người lập bảng → Chủ tịch HĐT&ĐT → Sở Y tế"
       ],
-      "correct": 1,
-      "explanation": "3 chữ ký bắt buộc trên Mẫu 06D/BV-01 là: (1) Người lập bảng → (2) Trưởng khoa Dược → (3) Giám đốc bệnh viện (ký tên và đóng dấu)."
+      "correct": 0,
+      "explanation": "3 chữ ký bắt buộc trên Mẫu 06D/BV-01 là: (1) Người lập bảng → (2) Trưởng khoa Dược → (3) Giám đốc bệnh viện (ký tên và đóng dấu).",
+      "origId": 14
     },
     {
-      "id": 15,
+      "id": 6,
       "type": "mcq",
       "chapter": 2,
       "chapterName": "Phần II: Dự trù & Đơn hàng thuốc KSĐB",
@@ -335,16 +179,17 @@
       "sourcePage": "TT 22/2011/TT-BYT",
       "prompt": "Theo quy định TT 22/2011/TT-BYT, trình độ của thủ kho giữ THUỐC GÂY NGHIỆN tại Khoa Dược bệnh viện là:",
       "options": [
-        "Dược sĩ đại học (hoặc dược sĩ trung học có giấy ủy quyền hợp lệ theo quy định)",
-        "Nhân viên kế toán kho",
         "Tối thiểu Dược sĩ trung học (không cần ủy quyền)",
+        "Nhân viên kế toán kho",
+        "Dược sĩ đại học (hoặc dược sĩ trung học có giấy ủy quyền hợp lệ theo quy định)",
         "Y sĩ hoặc điều dưỡng cao đẳng"
       ],
-      "correct": 0,
-      "explanation": "Thủ kho giữ thuốc gây nghiện phải là Dược sĩ đại học (hoặc DS trung học có giấy ủy quyền hợp lệ); thủ kho giữ các thuốc khác tối thiểu là DS trung học."
+      "correct": 2,
+      "explanation": "Thủ kho giữ thuốc gây nghiện phải là Dược sĩ đại học (hoặc DS trung học có giấy ủy quyền hợp lệ); thủ kho giữ các thuốc khác tối thiểu là DS trung học.",
+      "origId": 15
     },
     {
-      "id": 16,
+      "id": 7,
       "type": "mcq",
       "chapter": 2,
       "chapterName": "Phần II: Dự trù & Đơn hàng thuốc KSĐB",
@@ -354,33 +199,16 @@
       "prompt": "Theo Khoản 1 Điều 38 Nghị định 163/2025/NĐ-CP, 01 bộ hồ sơ đề nghị mua THUỐC gây nghiện, hướng thần, tiền chất gồm:",
       "options": [
         "02 bản chính Đơn hàng mua (Mẫu số 12 PL II) + Thẻ kho (04D/BV-01)",
-        "01 bản chính Đơn hàng mua (Mẫu 12 PL II) + Báo cáo sử dụng (Mẫu 05 PL II)",
+        "03 bản chính Đơn hàng mua (Mẫu số 12 PL II) + Báo cáo xuất – nhập – tồn (Mẫu số 13 PL II)",
         "03 bản chính Dự trù thuốc (06D/BV-01) + Biên bản kiểm kê quý",
-        "03 bản chính Đơn hàng mua (Mẫu số 12 PL II) + Báo cáo xuất – nhập – tồn (Mẫu số 13 PL II)"
+        "01 bản chính Đơn hàng mua (Mẫu 12 PL II) + Báo cáo sử dụng (Mẫu 05 PL II)"
       ],
-      "correct": 3,
-      "explanation": "Hồ sơ mua thuốc GN/HTT/TC/phối hợp chứa TC gồm: 03 bản chính Mẫu 12 PL II + Báo cáo XNT Mẫu 13 PL II + giải trình vượt 150% và tài liệu chứng minh nếu có."
+      "correct": 1,
+      "explanation": "Hồ sơ mua thuốc GN/HTT/TC/phối hợp chứa TC gồm: 03 bản chính Mẫu 12 PL II + Báo cáo XNT Mẫu 13 PL II + giải trình vượt 150% và tài liệu chứng minh nếu có.",
+      "origId": 16
     },
     {
-      "id": 17,
-      "type": "mcq",
-      "chapter": 2,
-      "chapterName": "Phần II: Dự trù & Đơn hàng thuốc KSĐB",
-      "category": "Khoản 1 Điều 38 NĐ 163/2025/NĐ-CP",
-      "difficulty": "Trung bình",
-      "sourcePage": "Khoản 1 Điều 38 NĐ 163/2025/NĐ-CP",
-      "prompt": "Sau khi cơ quan có thẩm quyền phê duyệt 03 bản chính Đơn hàng mua thuốc KSĐB (Mẫu số 12 PL II), 03 bản này được phân bổ lưu giữ như thế nào?",
-      "options": [
-        "01 bản lưu Sở Y tế, 01 bản lưu Bộ Y tế, 01 bản lưu cơ sở mua",
-        "Nộp cả 03 bản cho công an kinh tế",
-        "01 bản lưu cơ quan duyệt, 01 bản lưu cơ sở bán, 01 bản lưu cơ sở mua",
-        "Cơ sở mua giữ 02 bản, cơ sở bán giữ 01 bản"
-      ],
-      "correct": 2,
-      "explanation": "03 bản chính sau duyệt được phân bổ: 1 bản lưu tại cơ quan duyệt, 1 bản lưu tại cơ sở bán, 1 bản lưu tại cơ sở mua."
-    },
-    {
-      "id": 18,
+      "id": 8,
       "type": "mcq",
       "chapter": 2,
       "chapterName": "Phần II: Dự trù & Đơn hàng thuốc KSĐB",
@@ -390,15 +218,16 @@
       "prompt": "Theo Khoản 2 Điều 38 NĐ 163/2025/NĐ-CP, hồ sơ mua NGUYÊN LIỆU GN, HTT, TC KHÁC với hồ sơ mua THUỐC ở điểm nào?",
       "options": [
         "Không cần Báo cáo xuất – nhập – tồn Mẫu số 13 PL II",
-        "Không phải giải trình khi vượt 150%",
+        "Gồm 01 bản chính Mẫu 12 PL II + thêm Báo cáo sử dụng nguyên liệu (Mẫu 05 PL II) và Kế hoạch sử dụng nguyên liệu",
         "Phải lập thành 05 bản chính Mẫu 12 PL II",
-        "Gồm 01 bản chính Mẫu 12 PL II + thêm Báo cáo sử dụng nguyên liệu (Mẫu 05 PL II) và Kế hoạch sử dụng nguyên liệu"
+        "Không phải giải trình khi vượt 150%"
       ],
-      "correct": 3,
-      "explanation": "Mua nguyên liệu KSĐB nộp 01 bản chính Mẫu 12 PL II + Mẫu 05 PL II (Báo cáo sử dụng) + Mẫu 13 PL II (XNT) + Kế hoạch sử dụng nguyên liệu (+ giải trình nếu >150%)."
+      "correct": 1,
+      "explanation": "Mua nguyên liệu KSĐB nộp 01 bản chính Mẫu 12 PL II + Mẫu 05 PL II (Báo cáo sử dụng) + Mẫu 13 PL II (XNT) + Kế hoạch sử dụng nguyên liệu (+ giải trình nếu >150%).",
+      "origId": 18
     },
     {
-      "id": 19,
+      "id": 9,
       "type": "mcq",
       "chapter": 2,
       "chapterName": "Phần II: Dự trù & Đơn hàng thuốc KSĐB",
@@ -409,32 +238,15 @@
       "options": [
         "Có, vì thuốc gây nghiện lúc nào cũng phải giải trình",
         "Không, vì chỉ cần giải trình khi vượt 200%",
-        "Không, vì 150/100 = 150% (chưa vượt quá 150%)",
-        "Có, vì (150 + 20) / 100 = 170% > 150%"
-      ],
-      "correct": 3,
-      "explanation": "Tổng (Đề nghị mua + Tồn kho) = 150 + 20 = 170 ống → 170/100 = 170% > 150% → BẮT BUỘC có văn bản giải trình rõ lý do."
-    },
-    {
-      "id": 20,
-      "type": "mcq",
-      "chapter": 2,
-      "chapterName": "Phần II: Dự trù & Đơn hàng thuốc KSĐB",
-      "category": "TT 20/2017/TT-BYT (SĐ 27/2024)",
-      "difficulty": "Trung bình",
-      "sourcePage": "TT 20/2017/TT-BYT (SĐ 27/2024)",
-      "prompt": "Người đi giao/nhận thuốc GN, HTT, TC theo TT 20/2017/TT-BYT (SĐ 27/2024) phải mang theo đủ 3 giấy tờ nào và lập biên bản theo phụ lục nào?",
-      "options": [
-        "Chỉ cần CCCD và tiền mặt",
-        "Thẻ BHYT + Bằng dược sĩ + Hóa đơn đỏ; lập Biên bản Phụ lục IV",
-        "Văn bản giao nhiệm vụ + Giấy tờ tùy thân hợp lệ + Hóa đơn/phiếu xuất kho; lập Biên bản giao nhận Phụ lục IX",
-        "Giấy giới thiệu + Đơn thuốc N + Sổ theo dõi; lập Biên bản Phụ lục VI"
+        "Có, vì (150 + 20) / 100 = 170% > 150%",
+        "Không, vì 150/100 = 150% (chưa vượt quá 150%)"
       ],
       "correct": 2,
-      "explanation": "Phải mang: (1) Văn bản giao nhiệm vụ, (2) Giấy tờ tùy thân hợp lệ, (3) Hóa đơn bán hàng hoặc phiếu xuất kho; lập Biên bản giao nhận (Phụ lục IX – TT 20/2017)."
+      "explanation": "Tổng (Đề nghị mua + Tồn kho) = 150 + 20 = 170 ống → 170/100 = 170% > 150% → BẮT BUỘC có văn bản giải trình rõ lý do.",
+      "origId": 19
     },
     {
-      "id": 21,
+      "id": 10,
       "type": "fill_blank",
       "chapter": 2,
       "chapterName": "Phần II: Dự trù & Đơn hàng thuốc KSĐB",
@@ -464,225 +276,45 @@
       ],
       "rawAnswer": "{nhu cầu tiêu thụ dự kiến / tồn kho dự trữ an toàn / tồn kho hiện có}",
       "hint": "Nhập theo thứ tự: Thành phần 1 → Thành phần 2 → Thành phần 3 (ngăn cách nhiều ô bằng dấu / hoặc ; )",
-      "explanation": "Số lượng dự trù = Nhu cầu tiêu thụ dự kiến + Tồn kho dự trữ an toàn − Tồn kho hiện có."
+      "explanation": "Số lượng dự trù = Nhu cầu tiêu thụ dự kiến + Tồn kho dự trữ an toàn − Tồn kho hiện có.",
+      "origId": 21
     },
     {
-      "id": 22,
-      "type": "fill_blank",
+      "id": 11,
+      "type": "matching",
       "chapter": 2,
       "chapterName": "Phần II: Dự trù & Đơn hàng thuốc KSĐB",
-      "category": "TT 22/2011/TT-BYT",
+      "category": "TT 22/2011/TT-BYT & NĐ 163/2025",
       "difficulty": "Khá",
-      "sourcePage": "TT 22/2011/TT-BYT",
-      "prompt": "Theo TT 22/2011/TT-BYT: kiểm kê thuốc tại Khoa Dược là ……; kiểm kê tủ trực khoa lâm sàng là ……; kiểm tra sức khỏe thủ kho là …….",
-      "blanks": [
-        "1 tháng/lần",
-        "3 tháng/lần",
-        "6 tháng/lần"
+      "sourcePage": "TT 22/2011/TT-BYT & NĐ 163/2025",
+      "prompt": "Ghép đúng các mốc định kỳ kiểm kê, kiểm tra và lưu trữ trong công tác Khoa Dược / KSĐB:",
+      "pairs": [
+        {
+          "left": "Kiểm kê thuốc, hóa chất tại Khoa Dược",
+          "right": "1 tháng/lần"
+        },
+        {
+          "left": "Kiểm kê tủ trực tại các khoa lâm sàng",
+          "right": "3 tháng/lần"
+        },
+        {
+          "left": "Kiểm tra sức khỏe định kỳ thủ kho",
+          "right": "6 tháng/lần"
+        },
+        {
+          "left": "Ngưỡng bắt buộc giải trình (Tồn + Mua) / Kỳ trước",
+          "right": "Vượt quá 150%"
+        },
+        {
+          "left": "Thời hạn lưu chứng từ giao nhận GN/HTT/TC",
+          "right": "Tối thiểu 02 năm kể từ khi hết hạn dùng"
+        }
       ],
-      "blankAlts": [
-        [
-          "1 tháng/lần",
-          "1 tháng",
-          "hàng tháng",
-          "một tháng/lần"
-        ],
-        [
-          "3 tháng/lần",
-          "3 tháng",
-          "mỗi quý",
-          "ba tháng/lần"
-        ],
-        [
-          "6 tháng/lần",
-          "6 tháng",
-          "sáu tháng/lần"
-        ]
-      ],
-      "rawAnswer": "{1 tháng/lần / 3 tháng/lần / 6 tháng/lần}",
-      "hint": "Nhập theo thứ tự: Khoa Dược → Tủ trực khoa lâm sàng → Khám sức khỏe thủ kho (ngăn cách nhiều ô bằng dấu ; )",
-      "explanation": "Mốc vàng dễ thi: Khoa Dược 1 tháng/lần (cơ số phòng chống bão lụt/tự vệ theo quý); tủ trực lâm sàng 3 tháng/lần; khám sức khỏe thủ kho 6 tháng/lần."
+      "explanation": "Theo TT 22/2011/TT-BYT (Khoa Dược 1 tháng/lần, tủ trực 3 tháng/lần, sức khỏe thủ kho 6 tháng/lần), Điều 38 NĐ 163/2025 (giải trình nếu >150%), TT 20/2017 SĐ 27/2024 (lưu chứng từ ≥ 02 năm sau hết hạn dùng).",
+      "origId": 71
     },
     {
-      "id": 23,
-      "type": "fill_blank",
-      "chapter": 2,
-      "chapterName": "Phần II: Dự trù & Đơn hàng thuốc KSĐB",
-      "category": "Điểm b khoản 1 Điều 38 NĐ 163/2025/NĐ-CP",
-      "difficulty": "Khá",
-      "sourcePage": "Điểm b khoản 1 Điều 38 NĐ 163/2025/NĐ-CP",
-      "prompt": "Theo Điều 38 NĐ 163/2025/NĐ-CP, bắt buộc giải trình khi tổng (…… + ……) vượt quá …… so với tổng nhu cầu kinh doanh, sử dụng kỳ báo cáo.",
-      "blanks": [
-        "số lượng thuốc đề nghị mua",
-        "số lượng tồn kho",
-        "150%"
-      ],
-      "blankAlts": [
-        [
-          "số lượng thuốc đề nghị mua",
-          "số lượng đề nghị mua",
-          "đề nghị mua",
-          "so luong de nghi mua",
-          "de nghi mua",
-          "sl đề nghị mua",
-          "so luong thuoc de nghi mua"
-        ],
-        [
-          "số lượng tồn kho",
-          "tồn kho",
-          "so luong ton kho",
-          "ton kho",
-          "sl tồn kho"
-        ],
-        [
-          "150%",
-          "150",
-          "150 %"
-        ]
-      ],
-      "rawAnswer": "{số lượng thuốc đề nghị mua / số lượng tồn kho / 150%}",
-      "hint": "Nhập theo thứ tự: Hạng mục 1 → Hạng mục 2 → Tỷ lệ (%) (ngăn cách nhiều ô bằng dấu / hoặc ; )",
-      "explanation": "Điều kiện giải trình: (Số lượng đề nghị mua + Số lượng tồn kho) > 150% tổng nhu cầu kinh doanh, sử dụng kỳ báo cáo."
-    },
-    {
-      "id": 24,
-      "type": "fill_blank",
-      "chapter": 2,
-      "chapterName": "Phần II: Dự trù & Đơn hàng thuốc KSĐB",
-      "category": "Mẫu số 12 PL II NĐ 163/2025/NĐ-CP",
-      "difficulty": "Khá",
-      "sourcePage": "Mẫu số 12 PL II NĐ 163/2025/NĐ-CP",
-      "prompt": "Morphin hydroclorid 10 mg/1 ml: sử dụng kỳ trước 220 ống, tồn kho hiện tại 30 ống, đề nghị mua 250 ống → tỷ lệ = ……% (làm tròn 1 chữ số thập phân) nên …… phải giải trình.",
-      "blanks": [
-        "127,3",
-        "không"
-      ],
-      "blankAlts": [
-        [
-          "127,3",
-          "127.3",
-          "127,3%",
-          "127.3%"
-        ],
-        [
-          "không",
-          "khong"
-        ]
-      ],
-      "rawAnswer": "{127,3 / không}",
-      "hint": "Nhập theo thứ tự: Tỷ lệ (%) → Có / Không (ngăn cách nhiều ô bằng dấu ; )",
-      "explanation": "(250 + 30) / 220 = 280 / 220 = 127,3% ≤ 150% → Không cần văn bản giải trình."
-    },
-    {
-      "id": 25,
-      "type": "mcq",
-      "chapter": 3,
-      "chapterName": "Phần III: Kê đơn thuốc hóa dược (TT 26/2025)",
-      "category": "Phụ lục I–VII TT 26/2025/TT-BYT",
-      "difficulty": "Trung bình",
-      "sourcePage": "Phụ lục I–VII TT 26/2025/TT-BYT",
-      "prompt": "Trong 7 Phụ lục của Thông tư 26/2025/TT-BYT, Phụ lục II, III và VI lần lượt là mẫu gì?",
-      "options": [
-        "PL II: Cam kết SD thuốc GN; PL III: Đơn \"N\"; PL VI: Đơn thường",
-        "PL II: Đơn \"N\"; PL III: Đơn \"H\"; PL VI: Biên bản nhận lại thuốc GN, HTT, TC",
-        "PL II: Đơn \"H\"; PL III: Đơn \"N\"; PL VI: Danh mục 252 bệnh",
-        "PL II: Đơn \"N\"; PL III: Đơn đề nghị xác nhận TYT; PL VI: Cam kết"
-      ],
-      "correct": 1,
-      "explanation": "PL I: Đơn thường; PL II: Đơn \"N\"; PL III: Đơn \"H\"; PL IV: Cam kết SD thuốc GN; PL V: Đơn đề nghị TYT xác nhận; PL VI: Biên bản nhận lại thuốc GN/HTT/TC; PL VII: 252 bệnh kê >30 ngày (≤90 ngày)."
-    },
-    {
-      "id": 26,
-      "type": "mcq",
-      "chapter": 3,
-      "chapterName": "Phần III: Kê đơn thuốc hóa dược (TT 26/2025)",
-      "category": "Điều 2 TT 26/2025/TT-BYT",
-      "difficulty": "Trung bình",
-      "sourcePage": "Điều 2 TT 26/2025/TT-BYT",
-      "prompt": "Theo Điều 2 Thông tư 26/2025/TT-BYT, người có chức danh nào được phép kê đơn thuốc?",
-      "options": [
-        "Bác sỹ, dược sỹ đại học",
-        "Chỉ duy nhất bác sỹ chuyên khoa I trở lên",
-        "Bác sỹ, điều dưỡng trưởng, y sỹ",
-        "Bác sỹ, y sỹ có chứng chỉ hoặc giấy phép hành nghề KCB"
-      ],
-      "correct": 3,
-      "explanation": "Thẩm quyền kê đơn thuộc người hành nghề KCB có chứng chỉ/giấy phép hành nghề với chức danh là bác sỹ, y sỹ."
-    },
-    {
-      "id": 27,
-      "type": "mcq",
-      "chapter": 3,
-      "chapterName": "Phần III: Kê đơn thuốc hóa dược (TT 26/2025)",
-      "category": "Điều 4 TT 26/2025/TT-BYT",
-      "difficulty": "Trung bình",
-      "sourcePage": "Điều 4 TT 26/2025/TT-BYT",
-      "prompt": "Theo Điều 4 TT 26/2025/TT-BYT, việc kê đơn thuốc phải phù hợp với 1 trong 3 tài liệu chuyên môn nào?",
-      "options": [
-        "Chỉ bắt buộc theo Dược thư quốc gia Việt Nam",
-        "Báo cáo ADR; Kinh nghiệm đồng nghiệp; Dược thư nước ngoài",
-        "Tờ HDSD được BYT phê duyệt; Hướng dẫn chẩn đoán và điều trị (BYT hoặc CSKCB theo Đ6 TT 21/2013); Dược thư quốc gia VN hiện hành",
-        "Tài liệu quảng cáo của hãng; Dược điển Mỹ; Sách giáo khoa"
-      ],
-      "correct": 2,
-      "explanation": "3 tài liệu chuẩn: (a) Tờ HDSD đã được BYT phê duyệt; (b) Hướng dẫn chẩn đoán & điều trị do Bộ trưởng BYT ban hành/công nhận (hoặc CSKCB xây dựng theo Đ6 TT 21/2013 khi BYT chưa ban hành); (c) Dược thư quốc gia VN hiện hành."
-    },
-    {
-      "id": 28,
-      "type": "mcq",
-      "chapter": 3,
-      "chapterName": "Phần III: Kê đơn thuốc hóa dược (TT 26/2025)",
-      "category": "Điều 4 TT 26/2025/TT-BYT",
-      "difficulty": "Trung bình",
-      "sourcePage": "Điều 4 TT 26/2025/TT-BYT",
-      "prompt": "Khi người bệnh khám NHIỀU chuyên khoa trong cùng 1 lần khám tại cơ sở KCB, số đơn thuốc được kê là:",
-      "options": [
-        "Không được kê đơn ngoại trú",
-        "Được kê 01 đơn thuốc bao gồm chỉ định thuốc của một hoặc nhiều chuyên khoa",
-        "Tối đa 02 chuyên khoa chung 1 đơn",
-        "Bắt buộc tách riêng mỗi chuyên khoa 1 đơn"
-      ],
-      "correct": 1,
-      "explanation": "Khám nhiều chuyên khoa trong cùng 1 lần khám được kê 01 đơn thuốc chung bao gồm chỉ định thuốc của một hoặc nhiều chuyên khoa."
-    },
-    {
-      "id": 29,
-      "type": "mcq",
-      "chapter": 3,
-      "chapterName": "Phần III: Kê đơn thuốc hóa dược (TT 26/2025)",
-      "category": "Điều 4 TT 26/2025/TT-BYT",
-      "difficulty": "Trung bình",
-      "sourcePage": "Điều 4 TT 26/2025/TT-BYT",
-      "prompt": "Đâu KHÔNG nằm trong 4 đối tượng bị cấm kê vào đơn thuốc theo Điều 4 TT 26/2025/TT-BYT?",
-      "options": [
-        "Thuốc chưa được phép lưu hành hợp pháp tại Việt Nam",
-        "Thuốc, chất không nhằm mục đích phòng bệnh, chữa bệnh",
-        "Thuốc generic sản xuất trong nước đã có SĐK",
-        "Thực phẩm chức năng (TPBVSK) và Mỹ phẩm"
-      ],
-      "correct": 2,
-      "explanation": "4 đối tượng cấm kê: (1) không nhằm mục đích phòng/chữa bệnh; (2) thuốc chưa được phép lưu hành hợp pháp tại VN; (3) thực phẩm chức năng; (4) mỹ phẩm."
-    },
-    {
-      "id": 30,
-      "type": "mcq",
-      "chapter": 3,
-      "chapterName": "Phần III: Kê đơn thuốc hóa dược (TT 26/2025)",
-      "category": "Khoản 2 Điều 5 TT 26/2025/TT-BYT",
-      "difficulty": "Trung bình",
-      "sourcePage": "Khoản 2 Điều 5 TT 26/2025/TT-BYT",
-      "prompt": "Theo Khoản 2 Điều 5 TT 26/2025/TT-BYT, ngay sau khi kết thúc điều trị nội trú, nếu tiên lượng cần dùng thuốc tiếp từ 01 đến đủ 07 ngày thì xử lý thế nào?",
-      "options": [
-        "Không cần kê đơn, chỉ dặn miệng bệnh nhân tự mua",
-        "Chỉ định tiếp vào hồ sơ bệnh án nội trú đồng thời kê đơn thuốc phù hợp",
-        "Phải giữ bệnh nhân lại nằm viện thêm 7 ngày",
-        "Bắt buộc lập hồ sơ bệnh án ngoại trú mới"
-      ],
-      "correct": 1,
-      "explanation": "Tiên lượng 01 đến đủ 07 ngày: chỉ định tiếp vào HSBA nội trú đồng thời kê đơn phù hợp. Tiên lượng > 07 ngày: kê đơn ngoại trú / lập HSBA ngoại trú / chuyển cơ sở KCB phù hợp."
-    },
-    {
-      "id": 31,
+      "id": 12,
       "type": "mcq",
       "chapter": 3,
       "chapterName": "Phần III: Kê đơn thuốc hóa dược (TT 26/2025)",
@@ -693,14 +325,15 @@
       "options": [
         "Năm sinh, tên trường mầm non và nghề nghiệp bố mẹ",
         "Chỉ cần ghi tuổi (VD: 01 tuổi) và tên bố hoặc mẹ",
-        "Số tháng tuổi, cân nặng và họ tên người đưa trẻ đến khám",
-        "Chiều cao, nhóm máu và số BHYT của bố/mẹ"
+        "Chiều cao, nhóm máu và số BHYT của bố/mẹ",
+        "Số tháng tuổi, cân nặng và họ tên người đưa trẻ đến khám"
       ],
-      "correct": 2,
-      "explanation": "Trẻ dưới 72 tháng tuổi bắt buộc ghi rõ: (1) số tháng tuổi, (2) cân nặng của trẻ, (3) họ và tên người đưa trẻ đến khám."
+      "correct": 3,
+      "explanation": "Trẻ dưới 72 tháng tuổi bắt buộc ghi rõ: (1) số tháng tuổi, (2) cân nặng của trẻ, (3) họ và tên người đưa trẻ đến khám.",
+      "origId": 31
     },
     {
-      "id": 32,
+      "id": 13,
       "type": "mcq",
       "chapter": 3,
       "chapterName": "Phần III: Kê đơn thuốc hóa dược (TT 26/2025)",
@@ -715,28 +348,11 @@
         "1 hoạt chất: INN hoặc INN (Tên thương mại); Nhiều hoạt chất/sinh phẩm: ghi Tên thương mại"
       ],
       "correct": 3,
-      "explanation": "1 hoạt chất ghi tên chung quốc tế (INN) hoặc INN + (Tên thương mại). Nhiều hoạt chất hoặc sinh phẩm y tế ghi theo Tên thương mại."
+      "explanation": "1 hoạt chất ghi tên chung quốc tế (INN) hoặc INN + (Tên thương mại). Nhiều hoạt chất hoặc sinh phẩm y tế ghi theo Tên thương mại.",
+      "origId": 32
     },
     {
-      "id": 33,
-      "type": "mcq",
-      "chapter": 3,
-      "chapterName": "Phần III: Kê đơn thuốc hóa dược (TT 26/2025)",
-      "category": "Khoản 6 Điều 6 TT 26/2025/TT-BYT",
-      "difficulty": "Trung bình",
-      "sourcePage": "Khoản 6 Điều 6 TT 26/2025/TT-BYT",
-      "prompt": "Khi đơn thuốc ngoại trú có kê THUỐC ĐỘC (ví dụ Methotrexate) cùng các thuốc thông thường khác thì phải ghi như thế nào?",
-      "options": [
-        "Ghi thuốc độc trước các thuốc khác",
-        "Bắt buộc tách sang Đơn thuốc \"H\"",
-        "Ghi xen kẽ theo thứ tự ABC",
-        "Ghi thuốc độc xuống cuối đơn"
-      ],
-      "correct": 0,
-      "explanation": "Nếu đơn có thuốc độc thì phải ghi thuốc độc TRƯỚC các thuốc khác."
-    },
-    {
-      "id": 34,
+      "id": 14,
       "type": "mcq",
       "chapter": 3,
       "chapterName": "Phần III: Kê đơn thuốc hóa dược (TT 26/2025)",
@@ -745,16 +361,17 @@
       "sourcePage": "Khoản 9 Điều 6 TT 26/2025/TT-BYT",
       "prompt": "Theo Khoản 9 Điều 6 Thông tư 26/2025/TT-BYT, khi cần sửa chữa, điều chỉnh thuốc trong đơn ngoại trú thì bác sĩ thực hiện thế nào?",
       "options": [
-        "Kê đơn thuốc mới thay thế đơn thuốc cũ",
+        "Gạch ngang thuốc sai, viết lại bên cạnh và ký xác nhận",
         "Dùng bút xóa sửa trực tiếp",
         "Đóng dấu treo của khoa lên vị trí sửa",
-        "Gạch ngang thuốc sai, viết lại bên cạnh và ký xác nhận"
+        "Kê đơn thuốc mới thay thế đơn thuốc cũ"
       ],
-      "correct": 0,
-      "explanation": "Khi cần sửa chữa, điều chỉnh thuốc trong đơn ngoại trú theo TT 26/2025/TT-BYT, người kê đơn phải kê đơn thuốc mới thay thế đơn thuốc cũ."
+      "correct": 3,
+      "explanation": "Khi cần sửa chữa, điều chỉnh thuốc trong đơn ngoại trú theo TT 26/2025/TT-BYT, người kê đơn phải kê đơn thuốc mới thay thế đơn thuốc cũ.",
+      "origId": 34
     },
     {
-      "id": 35,
+      "id": 15,
       "type": "mcq",
       "chapter": 3,
       "chapterName": "Phần III: Kê đơn thuốc hóa dược (TT 26/2025)",
@@ -763,34 +380,17 @@
       "sourcePage": "Khoản 5, 6, 7 Điều 6 TT 26/2025/TT-BYT",
       "prompt": "Cách ghi số lượng nào sau đây ĐÚNG quy định khoản 7 Điều 6 TT 26/2025/TT-BYT cho 5 ống Morphine 10 mg/ml và 8 viên Ciprofloxacin 500 mg?",
       "options": [
-        "Morphine: 5 ống; Ciprobay 500 mg: 8 viên",
-        "Kê chung cả 2 vào Đơn \"N\", ghi 05 ống và 08 viên",
         "Morphine 10 mg/ml: 05 (năm) ống (Đơn \"N\"); Ciprofloxacin (Ciprobay) 500 mg: 08 viên (Đơn thường)",
+        "Kê chung cả 2 vào Đơn \"N\", ghi 05 ống và 08 viên",
+        "Morphine: 5 ống; Ciprobay 500 mg: 8 viên",
         "Morphine: 05 ống; Ciprofloxacin: 08 (tám) viên"
       ],
-      "correct": 2,
-      "explanation": "Số lượng <10 phải thêm số 0 phía trước; riêng thuốc gây nghiện thêm ghi bằng chữ sau số (và tách Đơn \"N\"). Ciprofloxacin là thuốc 1 hoạt chất nên ghi INN (Tên thương mại)."
-    },
-    {
-      "id": 36,
-      "type": "mcq",
-      "chapter": 3,
-      "chapterName": "Phần III: Kê đơn thuốc hóa dược (TT 26/2025)",
-      "category": "Điều 7, 8, 9 TT 26/2025/TT-BYT",
-      "difficulty": "Trung bình",
-      "sourcePage": "Điều 7, 8, 9 TT 26/2025/TT-BYT",
-      "prompt": "Đơn thuốc \"N\" (gây nghiện) và Đơn thuốc \"H\" (hướng thần, tiền chất) phải được lập thành mấy bản và trường hợp nào KHÔNG cần đóng dấu cơ sở KCB?",
-      "options": [
-        "03 bản; không cần dấu khi chính cơ sở KCB đó cấp/bán thuốc",
-        "02 bản; không cần dấu khi bệnh nhân mua tại nhà thuốc tư nhân",
-        "01 bản; chỉ cần chữ ký bác sĩ",
-        "03 bản; luôn bắt buộc đóng dấu trong mọi trường hợp"
-      ],
       "correct": 0,
-      "explanation": "Lập 03 bản (1 lưu CSKCB, 1 lưu hồ sơ/sổ khám BN [hoặc HSBA với đơn H], 1 lưu cơ sở cấp/bán). Nếu chính cơ sở KCB cấp/bán thuốc thì không cần đóng dấu cơ sở KCB."
+      "explanation": "Số lượng <10 phải thêm số 0 phía trước; riêng thuốc gây nghiện thêm ghi bằng chữ sau số (và tách Đơn \"N\"). Ciprofloxacin là thuốc 1 hoạt chất nên ghi INN (Tên thương mại).",
+      "origId": 35
     },
     {
-      "id": 37,
+      "id": 16,
       "type": "mcq",
       "chapter": 3,
       "chapterName": "Phần III: Kê đơn thuốc hóa dược (TT 26/2025)",
@@ -801,86 +401,15 @@
       "options": [
         "Cấp tính ≤ 05 ngày; Ung thư/HIV-AIDS ≤ 30 ngày không chia đợt",
         "Cấp tính ≤ 10 ngày; Ung thư/HIV-AIDS ≤ 90 ngày/lần",
-        "Cấp tính ≤ 07 ngày; Ung thư/HIV-AIDS ≤ 14 ngày",
-        "Cấp tính ≤ 07 ngày; Ung thư/HIV-AIDS ≤ 30 ngày/lần (chia 03 đợt liên tiếp, mỗi đợt ≤ 10 ngày)"
-      ],
-      "correct": 3,
-      "explanation": "Đơn \"N\" cấp tính ≤ 07 ngày; giảm đau ung thư/HIV-AIDS tối đa 30 ngày/lần nhưng bắt buộc chia 03 đợt liên tiếp trên 1 đơn, mỗi đợt ≤ 10 ngày (ghi rõ ngày bắt đầu – kết thúc mỗi đợt)."
-    },
-    {
-      "id": 38,
-      "type": "mcq",
-      "chapter": 3,
-      "chapterName": "Phần III: Kê đơn thuốc hóa dược (TT 26/2025)",
-      "category": "Điều 8 & Phụ lục V TT 26/2025/TT-BYT",
-      "difficulty": "Trung bình",
-      "sourcePage": "Điều 8 & Phụ lục V TT 26/2025/TT-BYT",
-      "prompt": "Với người bệnh ung thư/HIV-AIDS nằm tại nhà cần kê đơn thuốc gây nghiện giảm đau, Giấy xác nhận của Trạm trưởng TYT xã/phường (Phụ lục V) có giá trị trong bao nhiêu lần kê?",
-      "options": [
-        "03 lần kê đơn",
-        "06 tháng",
-        "01 lần kê đơn",
-        "01 tháng liên tiếp"
+        "Cấp tính ≤ 07 ngày; Ung thư/HIV-AIDS ≤ 30 ngày/lần (chia 03 đợt liên tiếp, mỗi đợt ≤ 10 ngày)",
+        "Cấp tính ≤ 07 ngày; Ung thư/HIV-AIDS ≤ 14 ngày"
       ],
       "correct": 2,
-      "explanation": "Giấy xác nhận của Trạm trưởng TYT xã/phường (PL V) chỉ có giá trị cho 01 lần kê đơn (kèm tóm tắt bệnh án trừ cơ sở KCB cuối cùng, và Cam kết PL IV)."
+      "explanation": "Đơn \"N\" cấp tính ≤ 07 ngày; giảm đau ung thư/HIV-AIDS tối đa 30 ngày/lần nhưng bắt buộc chia 03 đợt liên tiếp trên 1 đơn, mỗi đợt ≤ 10 ngày (ghi rõ ngày bắt đầu – kết thúc mỗi đợt).",
+      "origId": 37
     },
     {
-      "id": 39,
-      "type": "mcq",
-      "chapter": 3,
-      "chapterName": "Phần III: Kê đơn thuốc hóa dược (TT 26/2025)",
-      "category": "Điều 11 TT 26/2025/TT-BYT & TT 53/2017/TT-BYT",
-      "difficulty": "Trung bình",
-      "sourcePage": "Điều 11 TT 26/2025/TT-BYT & TT 53/2017/TT-BYT",
-      "prompt": "Điều 11 Thông tư 26/2025/TT-BYT có điểm mới rất đáng chú ý nào về thời gian LƯU ĐƠN THUỐC so với TT 52/2017 cũ?",
-      "options": [
-        "Chỉ lưu đơn điện tử trong 30 ngày",
-        "Bãi bỏ hoàn toàn nghĩa vụ lưu đơn thuốc",
-        "Rút ngắn tất cả đơn xuống 03 tháng",
-        "Không ghi mốc 1 năm/2 năm mà dẫn chiếu sang Thông tư 53/2017/TT-BYT (thời hạn bảo quản 70 năm)"
-      ],
-      "correct": 3,
-      "explanation": "Từ 01/07/2025, Điều 11 TT 26/2025 dẫn chiếu sang TT 53/2017/TT-BYT (70 năm đối với hồ sơ cung ứng, bảo quản, cấp phát sử dụng thuốc). Mốc chứng từ thuốc KSĐB theo TT 20/2017 là tối thiểu 02 năm sau hạn dùng."
-    },
-    {
-      "id": 40,
-      "type": "mcq",
-      "chapter": 3,
-      "chapterName": "Phần III: Kê đơn thuốc hóa dược (TT 26/2025)",
-      "category": "Khoản 2 Điều 11 TT 26/2025 & TT 20/2017 (SĐ 27/2024)",
-      "difficulty": "Trung bình",
-      "sourcePage": "Khoản 2 Điều 11 TT 26/2025 & TT 20/2017 (SĐ 27/2024)",
-      "prompt": "Khi hết thời hạn lưu tài liệu về thuốc GN, HTT, TC, Hội đồng hủy tài liệu phải có tối thiểu bao nhiêu thành viên và hủy những loại tài liệu nào?",
-      "options": [
-        "Không cần thành lập hội đồng",
-        "Tối thiểu 02 thành viên; chỉ hủy Đơn \"N\"",
-        "Tối thiểu 03 thành viên; hủy 5 loại (Đơn N, Đơn H, Cam kết SD thuốc GN, Biên bản nhận lại, Giấy xác nhận TYT nếu có)",
-        "Tối thiểu 05 thành viên; hủy toàn bộ HSBA bệnh viện"
-      ],
-      "correct": 2,
-      "explanation": "Hội đồng hủy tài liệu tối thiểu 03 thành viên, lập biên bản hủy 5 loại tài liệu: Đơn \"N\"; Đơn \"H\"; Cam kết SD thuốc GN; Biên bản nhận lại thuốc GN/HTT/TC; Giấy xác nhận tiếp tục điều trị giảm đau của TYT xã/phường (nếu có)."
-    },
-    {
-      "id": 41,
-      "type": "mcq",
-      "chapter": 3,
-      "chapterName": "Phần III: Kê đơn thuốc hóa dược (TT 26/2025)",
-      "category": "Điểm đ khoản 1 Điều 47 Luật Dược 105/2016/QH13",
-      "difficulty": "Trung bình",
-      "sourcePage": "Điểm đ khoản 1 Điều 47 Luật Dược 105/2016/QH13",
-      "prompt": "Tại nhà thuốc, người có Bằng dược sỹ (DSĐH) được thay thế thuốc đã kê trong đơn bằng thuốc khác khi đáp ứng đủ 4 điều kiện nào?",
-      "options": [
-        "Cùng công dụng, khác hoạt chất, rẻ hơn và tự quyết định",
-        "Cùng hoạt chất, cùng đường dùng, cùng liều lượng và có sự đồng ý của người mua",
-        "Cùng hàm lượng, khác đường dùng và báo sau cho người mua",
-        "Cùng nhóm điều trị, cùng giá tiền, cùng hãng sản xuất, báo bác sĩ"
-      ],
-      "correct": 1,
-      "explanation": "Đủ 4 điều kiện: (1) cùng hoạt chất, (2) cùng đường dùng, (3) cùng liều lượng, (4) có sự đồng ý của người mua — và người thay thế chịu trách nhiệm về việc thay đổi đó."
-    },
-    {
-      "id": 42,
+      "id": 17,
       "type": "fill_blank",
       "chapter": 3,
       "chapterName": "Phần III: Kê đơn thuốc hóa dược (TT 26/2025)",
@@ -905,10 +434,11 @@
       ],
       "rawAnswer": "{252 / 90}",
       "hint": "Nhập theo thứ tự: Số bệnh/nhóm bệnh → Số ngày tối đa (ngăn cách nhiều ô bằng dấu / hoặc ; )",
-      "explanation": "Phụ lục VII TT 26/2025 gồm 252 bệnh, nhóm bệnh được kê đơn ngoại trú tối đa đến 90 ngày tùy mức độ ổn định lâm sàng."
+      "explanation": "Phụ lục VII TT 26/2025 gồm 252 bệnh, nhóm bệnh được kê đơn ngoại trú tối đa đến 90 ngày tùy mức độ ổn định lâm sàng.",
+      "origId": 42
     },
     {
-      "id": 43,
+      "id": 18,
       "type": "fill_blank",
       "chapter": 3,
       "chapterName": "Phần III: Kê đơn thuốc hóa dược (TT 26/2025)",
@@ -932,105 +462,87 @@
       ],
       "rawAnswer": "{01/10/2025 / 01/01/2026}",
       "hint": "Nhập theo thứ tự: Bệnh viện → Cơ sở KCB khác (ngăn cách nhiều ô bằng dấu ; )",
-      "explanation": "Mốc bắt buộc đơn thuốc điện tử: bệnh viện trước 01/10/2025; các cơ sở KCB khác (phòng khám, trạm y tế...) trước 01/01/2026."
+      "explanation": "Mốc bắt buộc đơn thuốc điện tử: bệnh viện trước 01/10/2025; các cơ sở KCB khác (phòng khám, trạm y tế...) trước 01/01/2026.",
+      "origId": 43
     },
     {
-      "id": 44,
-      "type": "fill_blank",
+      "id": 19,
+      "type": "matching",
       "chapter": 3,
       "chapterName": "Phần III: Kê đơn thuốc hóa dược (TT 26/2025)",
-      "category": "Điều 9 TT 26/2025/TT-BYT",
-      "difficulty": "Khá",
-      "sourcePage": "Điều 9 TT 26/2025/TT-BYT",
-      "prompt": "Đơn thuốc \"H\" (hướng thần, tiền chất): bệnh cấp tính kê tối đa …… ngày; bệnh cần chữa trị dài ngày kê tối đa …… ngày.",
-      "blanks": [
-        "10",
-        "30"
+      "category": "TT 26/2025/TT-BYT — Phụ lục I–VII",
+      "difficulty": "Trung bình",
+      "sourcePage": "TT 26/2025/TT-BYT — Phụ lục I–VII",
+      "prompt": "Ghép đúng các Phụ lục trọng tâm của Thông tư 26/2025/TT-BYT với nội dung tương ứng:",
+      "pairs": [
+        {
+          "left": "Phụ lục I",
+          "right": "Mẫu đơn thuốc (đơn thường)"
+        },
+        {
+          "left": "Phụ lục II",
+          "right": "Mẫu đơn thuốc \"N\" (thuốc gây nghiện)"
+        },
+        {
+          "left": "Phụ lục III",
+          "right": "Mẫu đơn thuốc \"H\" (hướng thần, tiền chất)"
+        },
+        {
+          "left": "Phụ lục IV",
+          "right": "Mẫu Cam kết sử dụng thuốc gây nghiện"
+        },
+        {
+          "left": "Phụ lục VI",
+          "right": "Mẫu Biên bản nhận lại thuốc GN/HTT/TC"
+        },
+        {
+          "left": "Phụ lục VII",
+          "right": "Danh mục 252 bệnh kê đơn ngoại trú ≤ 90 ngày"
+        }
       ],
-      "blankAlts": [
-        [
-          "10",
-          "10 ngày",
-          "10 ngay"
-        ],
-        [
-          "30",
-          "30 ngày",
-          "30 ngay"
-        ]
-      ],
-      "rawAnswer": "{10 / 30}",
-      "hint": "Nhập theo thứ tự: Cấp tính → Dài ngày (ngăn cách nhiều ô bằng dấu / hoặc ; )",
-      "explanation": "Đơn \"H\": bệnh cấp tính ≤ 10 ngày; bệnh dài ngày ≤ 30 ngày."
+      "explanation": "TT 26/2025/TT-BYT: PL I (đơn thường), PL II (đơn \"N\"), PL III (đơn \"H\"), PL IV (Cam kết GN), PL V (Đơn đề nghị xác nhận tiếp tục giảm đau bằng GN), PL VI (Biên bản nhận lại), PL VII (252 bệnh ≤ 90 ngày).",
+      "origId": 70
     },
     {
-      "id": 45,
-      "type": "fill_blank",
+      "id": 20,
+      "type": "true_false_study",
       "chapter": 3,
       "chapterName": "Phần III: Kê đơn thuốc hóa dược (TT 26/2025)",
-      "category": "TT 26/2025/TT-BYT",
+      "category": "Bẫy thi TT 26/2025/TT-BYT",
       "difficulty": "Khá",
-      "sourcePage": "TT 26/2025/TT-BYT",
-      "prompt": "Người bệnh có trách nhiệm mua/lĩnh thuốc trong thời hạn tối đa …… ngày kể từ ngày kê đơn; riêng đơn \"N\" người nhận thuốc phải xuất trình …….",
-      "blanks": [
-        "05",
-        "căn cước"
+      "sourcePage": "Bẫy thi TT 26/2025/TT-BYT",
+      "prompt": "Xác định ĐÚNG / SAI cho các nhận định trọng tâm về Thông tư 26/2025/TT-BYT:",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Đơn thuốc \"N\" giảm đau ung thư/HIV-AIDS được kê tối đa 30 ngày/lần và chia 03 đợt liên tiếp trên 1 đơn, mỗi đợt tối đa 10 ngày.",
+          "isCorrect": true,
+          "note": "Đúng theo TT 26/2025/TT-BYT; phải ghi rõ ngày bắt đầu – kết thúc mỗi đợt và lập 03 bản."
+        },
+        {
+          "id": "b",
+          "text": "Theo TT 26/2025/TT-BYT, nếu ghi sai thông tin trong đơn thuốc ngoại trú thì bác sĩ chỉ cần gạch xóa và ký xác nhận bên cạnh.",
+          "isCorrect": false,
+          "note": "SAI — gạch sửa ký bên cạnh là quy định NỘI TRÚ (TT 23/2011). Với đơn ngoại trú TT 26/2025, phải kê đơn thuốc MỚI thay thế!"
+        },
+        {
+          "id": "c",
+          "text": "Lộ trình bắt buộc kê đơn điện tử theo TT 26/2025/TT-BYT: bệnh viện trước 01/10/2025 và các cơ sở KCB khác trước 01/01/2026.",
+          "isCorrect": true,
+          "note": "Đúng theo điều khoản chuyển tiếp của TT 26/2025/TT-BYT (mốc luật định 01/01/2026)."
+        },
+        {
+          "id": "d",
+          "text": "Người bệnh có thời hạn mua/lĩnh thuốc tối đa 05 ngày kể từ ngày kê đơn.",
+          "isCorrect": true,
+          "note": "Đúng — giống mốc 05 ngày của TT 44/2018/TT-BYT."
+        }
       ],
-      "blankAlts": [
-        [
-          "05",
-          "5",
-          "05 ngày",
-          "5 ngày"
-        ],
-        [
-          "căn cước",
-          "cccd",
-          "căn cước công dân",
-          "giấy tờ định danh",
-          "tài liệu chứng minh định danh cá nhân"
-        ]
-      ],
-      "rawAnswer": "{05 / căn cước}",
-      "hint": "Nhập theo thứ tự: Số ngày → Giấy tờ (ngăn cách nhiều ô bằng dấu / hoặc ; )",
-      "explanation": "Hạn lĩnh thuốc tối đa 05 ngày kể từ ngày kê đơn; người nhận thuốc đơn \"N\" phải xuất trình căn cước hoặc tài liệu chứng minh định danh cá nhân."
+      "explanation": "Cần phân biệt rõ bẫy sửa đơn: Ngoại trú (TT 26/2025) → kê đơn mới; Nội trú (TT 23/2011) → sửa và ký xác nhận bên cạnh.",
+      "origId": 73
     },
     {
-      "id": 46,
-      "type": "fill_blank",
-      "chapter": 3,
-      "chapterName": "Phần III: Kê đơn thuốc hóa dược (TT 26/2025)",
-      "category": "Phụ lục VI TT 26/2025/TT-BYT",
-      "difficulty": "Khá",
-      "sourcePage": "Phụ lục VI TT 26/2025/TT-BYT",
-      "prompt": "Khi trả lại thuốc GN/HTT/TC không dùng hết, cơ sở đã cấp/bán lập Biên bản nhận lại theo Phụ lục …… thành …… bản.",
-      "blanks": [
-        "VI",
-        "02"
-      ],
-      "blankAlts": [
-        [
-          "VI",
-          "6",
-          "phụ lục vi",
-          "phu luc vi",
-          "phụ lục 6"
-        ],
-        [
-          "02",
-          "2",
-          "02 bản",
-          "2 bản",
-          "hai",
-          "hai bản"
-        ]
-      ],
-      "rawAnswer": "{VI / 02}",
-      "hint": "Nhập theo thứ tự: Phụ lục (La Mã) → Số bản (ngăn cách nhiều ô bằng dấu / hoặc ; )",
-      "explanation": "Biên bản nhận lại thuốc GN/HTT/TC lập theo Phụ lục VI thành 02 bản (1 lưu cơ sở, 1 giao người nộp lại); cấm bán, cho, tặng."
-    },
-    {
-      "id": 47,
+      "id": 21,
       "type": "mcq",
       "chapter": 4,
       "chapterName": "Phần IV: Kê đơn YHCT & Kết hợp (TT 44/2018)",
@@ -1041,140 +553,15 @@
       "options": [
         "Lương y không có bằng bác sĩ",
         "Mọi dược sĩ đại học có chứng chỉ hành nghề",
-        "BS đa khoa có chứng chỉ định hướng YHCT từ 01 tháng trở lên",
-        "BS chuyên khoa YHCT (kê hóa dược trong phạm vi chuyên ngành nội) hoặc BS đa khoa có chứng chỉ định hướng YHCT tối thiểu 06 tháng"
-      ],
-      "correct": 3,
-      "explanation": "2 đối tượng được kê đơn kết hợp: (1) BS chuyên khoa YHCT kê hóa dược trong phạm vi chuyên ngành nội; (2) BS đa khoa có chứng chỉ đào tạo định hướng chuyên khoa YHCT tối thiểu 06 tháng."
-    },
-    {
-      "id": 48,
-      "type": "mcq",
-      "chapter": 4,
-      "chapterName": "Phần IV: Kê đơn YHCT & Kết hợp (TT 44/2018)",
-      "category": "Khoản 1 Điều 2 TT 44/2018/TT-BYT",
-      "difficulty": "Trung bình",
-      "sourcePage": "Khoản 1 Điều 2 TT 44/2018/TT-BYT",
-      "prompt": "Theo Khoản 1 Điều 2 TT 44/2018/TT-BYT, 'Thuốc thang' được hiểu là:",
-      "options": [
-        "Thực phẩm bảo vệ sức khỏe dạng thảo mộc",
-        "Dạng thuốc cổ truyền gồm 1 hoặc nhiều vị thuốc cổ truyền kết hợp theo lý luận YHCT hoặc kinh nghiệm dân gian, được thầy thuốc đóng gói theo liều sử dụng",
-        "Cao lỏng công nghiệp có số đăng ký lưu hành",
-        "Thuốc sắc đóng chai sẵn do công ty dược sản xuất"
-      ],
-      "correct": 1,
-      "explanation": "Đúng nguyên văn khái niệm thuốc thang tại khoản 1 Điều 2 TT 44/2018/TT-BYT."
-    },
-    {
-      "id": 49,
-      "type": "mcq",
-      "chapter": 4,
-      "chapterName": "Phần IV: Kê đơn YHCT & Kết hợp (TT 44/2018)",
-      "category": "Điều 9 TT 44/2018/TT-BYT",
-      "difficulty": "Trung bình",
-      "sourcePage": "Điều 9 TT 44/2018/TT-BYT",
-      "prompt": "Khi kê thuốc thang mà cho dùng quá liều thông thường so với quy trình/phác đồ, người kê đơn phải làm gì?",
-      "options": [
-        "Ký xác nhận bên cạnh liều quá đó",
-        "Chuyển sang Đơn thuốc \"N\"",
-        "Chỉ báo miệng cho người sắc thuốc",
-        "Không cần ghi chú gì thêm"
-      ],
-      "correct": 0,
-      "explanation": "Thuốc thang ghi tên thường dùng, liều lượng, đơn vị tính, không viết tắt; ghi rõ cách sắc/cách uống/thời gian uống; nếu quá liều thông thường phải ký xác nhận bên cạnh."
-    },
-    {
-      "id": 50,
-      "type": "mcq",
-      "chapter": 4,
-      "chapterName": "Phần IV: Kê đơn YHCT & Kết hợp (TT 44/2018)",
-      "category": "Điều 9 TT 44/2018/TT-BYT",
-      "difficulty": "Trung bình",
-      "sourcePage": "Điều 9 TT 44/2018/TT-BYT",
-      "prompt": "Thứ tự kê đúng các thuốc thành phẩm YHCT/dược liệu theo Điều 9 Thông tư 44/2018/TT-BYT là:",
-      "options": [
-        "Bột → Nước → Viên → Cao → Chè → Khác",
-        "Viên → Nước → Chè → Bột → Cao → Các dạng khác",
-        "Nước → Viên → Cao → Chè → Bột → Khác",
-        "Cao → Bột → Chè → Nước → Viên → Khác"
-      ],
-      "correct": 1,
-      "explanation": "Thứ tự bắt buộc: dạng viên → dạng nước → dạng chè → dạng bột → dạng cao → các dạng khác."
-    },
-    {
-      "id": 51,
-      "type": "mcq",
-      "chapter": 4,
-      "chapterName": "Phần IV: Kê đơn YHCT & Kết hợp (TT 44/2018)",
-      "category": "Điều 9 TT 44/2018/TT-BYT",
-      "difficulty": "Trung bình",
-      "sourcePage": "Điều 9 TT 44/2018/TT-BYT",
-      "prompt": "Khi ghi đơn thuốc theo TT 44/2018/TT-BYT, phần giấy còn trống từ dưới nội dung kê đơn đến phía trên chữ ký phải xử lý thế nào?",
-      "options": [
-        "Để trống để nhà thuốc ghi thêm",
-        "Gạch chéo phần giấy còn trống",
-        "Ghi chữ 'Hết' ở góc dưới",
-        "Đóng dấu giáp lai"
-      ],
-      "correct": 1,
-      "explanation": "Bắt buộc gạch chéo phần giấy còn trống từ phía dưới nội dung kê đơn đến phía trên chữ ký của người kê đơn."
-    },
-    {
-      "id": 52,
-      "type": "mcq",
-      "chapter": 4,
-      "chapterName": "Phần IV: Kê đơn YHCT & Kết hợp (TT 44/2018)",
-      "category": "Điều 10 TT 44/2018/TT-BYT",
-      "difficulty": "Trung bình",
-      "sourcePage": "Điều 10 TT 44/2018/TT-BYT",
-      "prompt": "Trong điều trị ngoại trú theo TT 44/2018/TT-BYT, 'các bệnh khác' được kê tối đa bao nhiêu ngày (trừ vùng sâu, vùng xa, biên giới, hải đảo, khó khăn)?",
-      "options": [
-        "Tối đa 14 ngày",
-        "Tối đa 90 ngày",
-        "Tối đa 10 ngày (vùng sâu, xa/khó khăn: tối đa 30 ngày)",
-        "Tối đa 07 ngày"
+        "BS chuyên khoa YHCT (kê hóa dược trong phạm vi chuyên ngành nội) hoặc BS đa khoa có chứng chỉ định hướng YHCT tối thiểu 06 tháng",
+        "BS đa khoa có chứng chỉ định hướng YHCT từ 01 tháng trở lên"
       ],
       "correct": 2,
-      "explanation": "Ngoại trú bệnh cần chữa trị dài ngày ≤ 30 ngày; các bệnh khác ≤ 10 ngày (riêng vùng sâu, vùng xa, biên giới, hải đảo, khó khăn/đặc biệt khó khăn ≤ 30 ngày)."
+      "explanation": "2 đối tượng được kê đơn kết hợp: (1) BS chuyên khoa YHCT kê hóa dược trong phạm vi chuyên ngành nội; (2) BS đa khoa có chứng chỉ đào tạo định hướng chuyên khoa YHCT tối thiểu 06 tháng.",
+      "origId": 47
     },
     {
-      "id": 53,
-      "type": "mcq",
-      "chapter": 4,
-      "chapterName": "Phần IV: Kê đơn YHCT & Kết hợp (TT 44/2018)",
-      "category": "Điều 10 TT 44/2018/TT-BYT",
-      "difficulty": "Trung bình",
-      "sourcePage": "Điều 10 TT 44/2018/TT-BYT",
-      "prompt": "Tần suất kê đơn thuốc cổ truyền/dược liệu tối thiểu đối với bệnh nhân ĐIỀU TRỊ NỘI TRÚ và NỘI TRÚ BAN NGÀY là:",
-      "options": [
-        "Mỗi ngày bắt buộc kê 02 lần",
-        "Tối thiểu 01 lần trong 30 ngày",
-        "Tối thiểu 01 lần trong 10 ngày",
-        "Tối thiểu 02 lần trong 10 ngày"
-      ],
-      "correct": 3,
-      "explanation": "Nội trú và nội trú ban ngày kê đơn tối thiểu 02 lần trong 10 ngày."
-    },
-    {
-      "id": 54,
-      "type": "mcq",
-      "chapter": 4,
-      "chapterName": "Phần IV: Kê đơn YHCT & Kết hợp (TT 44/2018)",
-      "category": "Điều 10 TT 44/2018/TT-BYT",
-      "difficulty": "Trung bình",
-      "sourcePage": "Điều 10 TT 44/2018/TT-BYT",
-      "prompt": "Thời hạn có giá trị mua/lĩnh thuốc của đơn thuốc theo Thông tư 44/2018/TT-BYT là bao lâu?",
-      "options": [
-        "Tối đa 05 ngày kể từ ngày kê đơn",
-        "Tối đa 30 ngày",
-        "Tối đa 03 ngày",
-        "Tối đa 10 ngày"
-      ],
-      "correct": 0,
-      "explanation": "Giống thuốc hóa dược (TT 26/2025), đơn thuốc YHCT/dược liệu có giá trị mua, lĩnh thuốc tối đa 05 ngày kể từ ngày kê đơn."
-    },
-    {
-      "id": 55,
+      "id": 22,
       "type": "fill_blank",
       "chapter": 4,
       "chapterName": "Phần IV: Kê đơn YHCT & Kết hợp (TT 44/2018)",
@@ -1209,10 +596,11 @@
       ],
       "rawAnswer": "{thuốc hóa dược / thuốc cổ truyền / thuốc dược liệu}",
       "hint": "Nhập theo thứ tự: Kê trước → Kê sau (1) → Kê sau (2) (ngăn cách nhiều ô bằng dấu / hoặc ; )",
-      "explanation": "Thứ tự đơn kết hợp: thuốc hóa dược trước, thuốc cổ truyền và thuốc dược liệu sau."
+      "explanation": "Thứ tự đơn kết hợp: thuốc hóa dược trước, thuốc cổ truyền và thuốc dược liệu sau.",
+      "origId": 55
     },
     {
-      "id": 56,
+      "id": 23,
       "type": "fill_blank",
       "chapter": 4,
       "chapterName": "Phần IV: Kê đơn YHCT & Kết hợp (TT 44/2018)",
@@ -1244,259 +632,11 @@
       ],
       "rawAnswer": "{03 tháng / 06 tháng}",
       "hint": "Nhập theo thứ tự: Thông thường → Có vị thuốc độc (ngăn cách nhiều ô bằng dấu / hoặc ; )",
-      "explanation": "Lưu 03 tháng đối với đơn thông thường; lưu 06 tháng đối với đơn có vị thuốc YHCT có độc tính (danh mục dược liệu độc cập nhật tại TT 13/2024/TT-BYT)."
+      "explanation": "Lưu 03 tháng đối với đơn thông thường; lưu 06 tháng đối với đơn có vị thuốc YHCT có độc tính (danh mục dược liệu độc cập nhật tại TT 13/2024/TT-BYT).",
+      "origId": 56
     },
     {
-      "id": 57,
-      "type": "mcq",
-      "chapter": 5,
-      "chapterName": "Phần V: Sử dụng thuốc nội trú (TT 23/2011)",
-      "category": "Điều 3 TT 23/2011/TT-BYT",
-      "difficulty": "Trung bình",
-      "sourcePage": "Điều 3 TT 23/2011/TT-BYT",
-      "prompt": "Trong điều trị nội trú theo TT 23/2011/TT-BYT, nếu bác sĩ cần sửa chữa nội dung chỉ định thuốc trong hồ sơ bệnh án thì làm thế nào?",
-      "options": [
-        "Không được phép sửa dưới mọi hình thức",
-        "Dùng bút xóa viết đè lên",
-        "Gạch sửa và ký xác nhận bên cạnh",
-        "Bắt buộc hủy cả cuốn bệnh án"
-      ],
-      "correct": 2,
-      "explanation": "Điều 3 TT 23/2011: ghi đầy đủ, rõ ràng, không viết tắt/ghi ký hiệu; nếu sửa chữa bất kỳ nội dung nào phải ký xác nhận bên cạnh."
-    },
-    {
-      "id": 58,
-      "type": "mcq",
-      "chapter": 5,
-      "chapterName": "Phần V: Sử dụng thuốc nội trú (TT 23/2011)",
-      "category": "Điểm a khoản 4 Điều 3 TT 23/2011/TT-BYT",
-      "difficulty": "Trung bình",
-      "sourcePage": "Điểm a khoản 4 Điều 3 TT 23/2011/TT-BYT",
-      "prompt": "Nhóm thuốc nào sau đây KHÔNG thuộc 6 nhóm thuốc bắt buộc đánh số thứ tự ngày dùng trong điều trị nội trú (Điểm a khoản 4 Điều 3 TT 23/2011/TT-BYT)?",
-      "options": [
-        "Vitamin, khoáng chất và thuốc giảm đau hạ sốt Paracetamol",
-        "Thuốc corticoid và thuốc hướng tâm thần",
-        "Thuốc phóng xạ và thuốc gây nghiện",
-        "Thuốc kháng sinh và thuốc điều trị lao"
-      ],
-      "correct": 0,
-      "explanation": "6 nhóm bắt buộc ('Phóng – Nghiện – Thần – Kháng – Lao – Cor'): phóng xạ, gây nghiện, hướng tâm thần, kháng sinh, điều trị lao, corticoid."
-    },
-    {
-      "id": 59,
-      "type": "mcq",
-      "chapter": 5,
-      "chapterName": "Phần V: Sử dụng thuốc nội trú (TT 23/2011)",
-      "category": "Điều 4 TT 23/2011/TT-BYT",
-      "difficulty": "Trung bình",
-      "sourcePage": "Điều 4 TT 23/2011/TT-BYT",
-      "prompt": "Theo Điều 4 TT 23/2011/TT-BYT, những nhóm thuốc nào phải lập PHIẾU LĨNH THUỐC RIÊNG?",
-      "options": [
-        "Thuốc gây nghiện, thuốc hướng tâm thần, thuốc phóng xạ",
-        "Kháng sinh, corticoid, dịch truyền",
-        "Thuốc viên, thuốc tiêm, thuốc dùng ngoài",
-        "Tất cả thuốc BHYT"
-      ],
-      "correct": 0,
-      "explanation": "Thuốc gây nghiện, hướng tâm thần và phóng xạ phải lập phiếu lĩnh thuốc riêng (PL 1 TT 23/2011)."
-    },
-    {
-      "id": 60,
-      "type": "mcq",
-      "chapter": 5,
-      "chapterName": "Phần V: Sử dụng thuốc nội trú (TT 23/2011)",
-      "category": "Điều 4 TT 23/2011/TT-BYT",
-      "difficulty": "Trung bình",
-      "sourcePage": "Điều 4 TT 23/2011/TT-BYT",
-      "prompt": "Ai là người ký duyệt Phiếu lĩnh thuốc vào ngày thường và vào ngày nghỉ / cấp đột xuất theo Điều 4 TT 23/2011/TT-BYT?",
-      "options": [
-        "Ngày thường: Điều dưỡng trưởng; Ngày nghỉ: Thủ kho",
-        "Ngày thường: Giám đốc BV; Ngày nghỉ: Bảo vệ",
-        "Ngày thường: Trưởng khoa (hoặc thầy thuốc được ủy quyền bằng văn bản); Ngày nghỉ/đột xuất: Bác sĩ, y sĩ trực",
-        "Cả hai trường hợp đều chỉ cần y sĩ bất kỳ"
-      ],
-      "correct": 2,
-      "explanation": "Trưởng khoa (hoặc thầy thuốc được ủy quyền bằng văn bản) ký duyệt phiếu lĩnh; vào ngày nghỉ hoặc cấp đột xuất, bác sĩ, y sĩ trực được phép ký."
-    },
-    {
-      "id": 61,
-      "type": "mcq",
-      "chapter": 5,
-      "chapterName": "Phần V: Sử dụng thuốc nội trú (TT 23/2011)",
-      "category": "Điều 5 TT 23/2011/TT-BYT",
-      "difficulty": "Trung bình",
-      "sourcePage": "Điều 5 TT 23/2011/TT-BYT",
-      "prompt": "Theo Điều 5 TT 23/2011/TT-BYT, thuốc cấp phát lẻ không còn nguyên bao gói phải đóng trong bao bì kín khí và có nhãn ghi đủ 3 thông tin nào?",
-      "options": [
-        "Tên hoạt chất, mã ATC, đường dùng",
-        "Tên thuốc, số lô, tên nhà nhập khẩu",
-        "Tên thuốc, nồng độ (hàm lượng), hạn dùng",
-        "Tên thuốc, giá tiền, tên bác sĩ chỉ định"
-      ],
-      "correct": 2,
-      "explanation": "3 thông tin bắt buộc trên nhãn thuốc cấp phát lẻ: tên thuốc, nồng độ (hàm lượng) và hạn dùng."
-    },
-    {
-      "id": 62,
-      "type": "mcq",
-      "chapter": 5,
-      "chapterName": "Phần V: Sử dụng thuốc nội trú (TT 23/2011)",
-      "category": "Điều 6 & Phụ lục 7 TT 23/2011/TT-BYT",
-      "difficulty": "Trung bình",
-      "sourcePage": "Điều 6 & Phụ lục 7 TT 23/2011/TT-BYT",
-      "prompt": "Phiếu công khai thuốc (Phụ lục 7 TT 23/2011/TT-BYT) được sử dụng như thế nào?",
-      "options": [
-        "Công khai hàng ngày cho người bệnh/người nhà ký nhận và để ở kẹp đầu hoặc cuối giường bệnh",
-        "Chỉ lập khi bệnh nhân tử vong",
-        "Lưu kín trong tủ Trưởng khoa",
-        "Gửi về Bảo hiểm xã hội hàng ngày"
-      ],
-      "correct": 0,
-      "explanation": "Trước khi dùng, phải công khai thuốc hàng ngày cho người bệnh/người nhà ký nhận vào Phiếu công khai thuốc (PL 7), đặt ở kẹp đầu hoặc cuối giường bệnh."
-    },
-    {
-      "id": 63,
-      "type": "mcq",
-      "chapter": 5,
-      "chapterName": "Phần V: Sử dụng thuốc nội trú (TT 23/2011)",
-      "category": "Điều 7 & Phụ lục 4 TT 23/2011/TT-BYT",
-      "difficulty": "Trung bình",
-      "sourcePage": "Điều 7 & Phụ lục 4 TT 23/2011/TT-BYT",
-      "prompt": "Khi xảy ra thay đổi y lệnh, chuyển khoa, ra viện, chuyển viện hoặc tử vong, thuốc dư tại khoa lâm sàng được xử lý thế nào?",
-      "options": [
-        "Cho nhân viên y tế trong khoa mang về",
-        "Tổng hợp theo Phụ lục 4, có xác nhận của Trưởng khoa lâm sàng và trả lại Khoa Dược trong vòng 24 giờ",
-        "Tự giữ lại dùng chung cho bệnh nhân khác",
-        "Trả lại Khoa Dược cuối mỗi quý"
-      ],
-      "correct": 1,
-      "explanation": "Thuốc dư tổng hợp theo PL 4, Trưởng khoa xác nhận và trả lại Khoa Dược trong 24 giờ (GN, HTT, phóng xạ dư lập biên bản trả riêng)."
-    },
-    {
-      "id": 64,
-      "type": "mcq",
-      "chapter": 5,
-      "chapterName": "Phần V: Sử dụng thuốc nội trú (TT 23/2011)",
-      "category": "Phụ lục TT 23/2011/TT-BYT",
-      "difficulty": "Trung bình",
-      "sourcePage": "Phụ lục TT 23/2011/TT-BYT",
-      "prompt": "Phụ lục 5, Phụ lục 8 và Phụ lục 9 của Thông tư 23/2011/TT-BYT lần lượt là những biểu mẫu nào?",
-      "options": [
-        "PL 5: Báo cáo ADR; PL 8–9: Sổ bàn giao thuốc và dụng cụ trực",
-        "PL 5: Thẻ kho; PL 8–9: Báo cáo XNT",
-        "PL 5: Phiếu trả thuốc dư; PL 8–9: Đơn thuốc N/H",
-        "PL 5: Phiếu công khai thuốc; PL 8–9: Dự trù thuốc BV"
-      ],
-      "correct": 0,
-      "explanation": "PL 1: Phiếu lĩnh GN/HTT; PL 4: Phiếu trả thuốc dư; PL 5: Báo cáo ADR; PL 7: Phiếu công khai thuốc; PL 8–9: Sổ bàn giao thuốc & dụng cụ trực."
-    },
-    {
-      "id": 65,
-      "type": "fill_blank",
-      "chapter": 5,
-      "chapterName": "Phần V: Sử dụng thuốc nội trú (TT 23/2011)",
-      "category": "Điểm c khoản 3 Điều 3 TT 23/2011/TT-BYT",
-      "difficulty": "Khá",
-      "sourcePage": "Điểm c khoản 3 Điều 3 TT 23/2011/TT-BYT",
-      "prompt": "Thứ tự ghi chỉ định thuốc nội trú theo đường dùng (Điều 3 TT 23/2011): …… → …… → …… → …… → các đường dùng khác.",
-      "blanks": [
-        "đường tiêm",
-        "đường uống",
-        "đường đặt",
-        "dùng ngoài"
-      ],
-      "blankAlts": [
-        [
-          "đường tiêm",
-          "tiêm"
-        ],
-        [
-          "đường uống",
-          "uống"
-        ],
-        [
-          "đường đặt",
-          "đặt"
-        ],
-        [
-          "dùng ngoài",
-          "đường dùng ngoài"
-        ]
-      ],
-      "rawAnswer": "{đường tiêm / đường uống / đường đặt / dùng ngoài}",
-      "hint": "Nhập theo thứ tự: Đường 1 → Đường 2 → Đường 3 → Đường 4 (ngăn cách nhiều ô bằng dấu / hoặc ; )",
-      "explanation": "Thứ tự đúng: Đường tiêm → Đường uống → Đường đặt → Dùng ngoài → Các đường dùng khác."
-    },
-    {
-      "id": 66,
-      "type": "fill_blank",
-      "chapter": 5,
-      "chapterName": "Phần V: Sử dụng thuốc nội trú (TT 23/2011)",
-      "category": "Điều 7 TT 23/2011/TT-BYT",
-      "difficulty": "Khá",
-      "sourcePage": "Điều 7 TT 23/2011/TT-BYT",
-      "prompt": "Thuốc dư tại khoa lâm sàng phải trả lại Khoa Dược trong vòng …… giờ; nghiêm cấm cá nhân …… thuốc.",
-      "blanks": [
-        "24",
-        "vay, mượn, đổi"
-      ],
-      "blankAlts": [
-        [
-          "24",
-          "24 giờ",
-          "24h",
-          "24 gio"
-        ],
-        [
-          "vay, mượn, đổi",
-          "vay mượn đổi",
-          "vay, mượn, đổi thuốc"
-        ]
-      ],
-      "rawAnswer": "{24 / vay, mượn, đổi}",
-      "hint": "Nhập theo thứ tự: Số giờ → Hành vi bị cấm (ngăn cách nhiều ô bằng dấu ; )",
-      "explanation": "Trả lại Khoa Dược trong vòng 24 giờ; nghiêm cấm cá nhân vay, mượn, đổi thuốc."
-    },
-    {
-      "id": 67,
-      "type": "ordering",
-      "chapter": 5,
-      "chapterName": "Phần V: Sử dụng thuốc nội trú (TT 23/2011)",
-      "category": "TT 23/2011/TT-BYT — Điều 3",
-      "difficulty": "Trung bình",
-      "sourcePage": "TT 23/2011/TT-BYT — Điều 3",
-      "prompt": "Sắp xếp đúng thứ tự ghi chỉ định thuốc theo đường dùng trong hồ sơ bệnh án nội trú (Điểm c khoản 3 Điều 3 TT 23/2011/TT-BYT):",
-      "items": [
-        {
-          "id": "a",
-          "text": "Thuốc đường tiêm",
-          "step": 1
-        },
-        {
-          "id": "b",
-          "text": "Thuốc đường uống",
-          "step": 2
-        },
-        {
-          "id": "c",
-          "text": "Thuốc đường đặt",
-          "step": 3
-        },
-        {
-          "id": "d",
-          "text": "Thuốc dùng ngoài",
-          "step": 4
-        },
-        {
-          "id": "e",
-          "text": "Thuốc các đường dùng khác",
-          "step": 5
-        }
-      ],
-      "explanation": "Điểm c khoản 3 Điều 3 TT 23/2011/TT-BYT: Đường tiêm → Đường uống → Đường đặt → Dùng ngoài → Các đường dùng khác."
-    },
-    {
-      "id": 68,
+      "id": 24,
       "type": "ordering",
       "chapter": 4,
       "chapterName": "Phần IV: Kê đơn YHCT & Kết hợp (TT 44/2018)",
@@ -1536,252 +676,138 @@
           "step": 6
         }
       ],
-      "explanation": "Điều 9 TT 44/2018/TT-BYT: Thứ tự kê thuốc thành phẩm YHCT/dược liệu là Viên → Nước → Chè → Bột → Cao → Các dạng khác. Trong đơn kết hợp, bắt buộc kê thuốc hóa dược TRƯỚC."
+      "explanation": "Điều 9 TT 44/2018/TT-BYT: Thứ tự kê thuốc thành phẩm YHCT/dược liệu là Viên → Nước → Chè → Bột → Cao → Các dạng khác. Trong đơn kết hợp, bắt buộc kê thuốc hóa dược TRƯỚC.",
+      "origId": 68
     },
     {
-      "id": 69,
-      "type": "ordering",
-      "chapter": 2,
-      "chapterName": "Phần II: Dự trù & Đơn hàng thuốc KSĐB",
-      "category": "NĐ 163/2025/NĐ-CP & TT 20/2017",
+      "id": 25,
+      "type": "mcq",
+      "chapter": 5,
+      "chapterName": "Phần V: Sử dụng thuốc nội trú (TT 23/2011)",
+      "category": "Điểm a khoản 4 Điều 3 TT 23/2011/TT-BYT",
       "difficulty": "Trung bình",
-      "sourcePage": "NĐ 163/2025/NĐ-CP & TT 20/2017",
-      "prompt": "Sắp xếp đúng trình tự 3 bước chuẩn lập dự trù và mua thuốc gây nghiện / hướng thần tại bệnh viện:",
+      "sourcePage": "Điểm a khoản 4 Điều 3 TT 23/2011/TT-BYT",
+      "prompt": "Nhóm thuốc nào sau đây KHÔNG thuộc 6 nhóm thuốc bắt buộc đánh số thứ tự ngày dùng trong điều trị nội trú (Điểm a khoản 4 Điều 3 TT 23/2011/TT-BYT)?",
+      "options": [
+        "Thuốc kháng sinh và thuốc điều trị lao",
+        "Thuốc corticoid và thuốc hướng tâm thần",
+        "Thuốc phóng xạ và thuốc gây nghiện",
+        "Vitamin, khoáng chất và thuốc giảm đau hạ sốt Paracetamol"
+      ],
+      "correct": 3,
+      "explanation": "6 nhóm bắt buộc ('Phóng – Nghiện – Thần – Kháng – Lao – Cor'): phóng xạ, gây nghiện, hướng tâm thần, kháng sinh, điều trị lao, corticoid.",
+      "origId": 58
+    },
+    {
+      "id": 26,
+      "type": "mcq",
+      "chapter": 5,
+      "chapterName": "Phần V: Sử dụng thuốc nội trú (TT 23/2011)",
+      "category": "Điều 4 TT 23/2011/TT-BYT",
+      "difficulty": "Trung bình",
+      "sourcePage": "Điều 4 TT 23/2011/TT-BYT",
+      "prompt": "Ai là người ký duyệt Phiếu lĩnh thuốc vào ngày thường và vào ngày nghỉ / cấp đột xuất theo Điều 4 TT 23/2011/TT-BYT?",
+      "options": [
+        "Ngày thường: Trưởng khoa (hoặc thầy thuốc được ủy quyền bằng văn bản); Ngày nghỉ/đột xuất: Bác sĩ, y sĩ trực",
+        "Ngày thường: Giám đốc BV; Ngày nghỉ: Bảo vệ",
+        "Ngày thường: Điều dưỡng trưởng; Ngày nghỉ: Thủ kho",
+        "Cả hai trường hợp đều chỉ cần y sĩ bất kỳ"
+      ],
+      "correct": 0,
+      "explanation": "Trưởng khoa (hoặc thầy thuốc được ủy quyền bằng văn bản) ký duyệt phiếu lĩnh; vào ngày nghỉ hoặc cấp đột xuất, bác sĩ, y sĩ trực được phép ký.",
+      "origId": 60
+    },
+    {
+      "id": 27,
+      "type": "mcq",
+      "chapter": 5,
+      "chapterName": "Phần V: Sử dụng thuốc nội trú (TT 23/2011)",
+      "category": "Điều 5 TT 23/2011/TT-BYT",
+      "difficulty": "Trung bình",
+      "sourcePage": "Điều 5 TT 23/2011/TT-BYT",
+      "prompt": "Theo Điều 5 TT 23/2011/TT-BYT, thuốc cấp phát lẻ không còn nguyên bao gói phải đóng trong bao bì kín khí và có nhãn ghi đủ 3 thông tin nào?",
+      "options": [
+        "Tên thuốc, nồng độ (hàm lượng), hạn dùng",
+        "Tên thuốc, số lô, tên nhà nhập khẩu",
+        "Tên hoạt chất, mã ATC, đường dùng",
+        "Tên thuốc, giá tiền, tên bác sĩ chỉ định"
+      ],
+      "correct": 0,
+      "explanation": "3 thông tin bắt buộc trên nhãn thuốc cấp phát lẻ: tên thuốc, nồng độ (hàm lượng) và hạn dùng.",
+      "origId": 61
+    },
+    {
+      "id": 28,
+      "type": "fill_blank",
+      "chapter": 5,
+      "chapterName": "Phần V: Sử dụng thuốc nội trú (TT 23/2011)",
+      "category": "Điều 7 TT 23/2011/TT-BYT",
+      "difficulty": "Khá",
+      "sourcePage": "Điều 7 TT 23/2011/TT-BYT",
+      "prompt": "Thuốc dư tại khoa lâm sàng phải trả lại Khoa Dược trong vòng …… giờ; nghiêm cấm cá nhân …… thuốc.",
+      "blanks": [
+        "24",
+        "vay, mượn, đổi"
+      ],
+      "blankAlts": [
+        [
+          "24",
+          "24 giờ",
+          "24h",
+          "24 gio"
+        ],
+        [
+          "vay, mượn, đổi",
+          "vay mượn đổi",
+          "vay, mượn, đổi thuốc"
+        ]
+      ],
+      "rawAnswer": "{24 / vay, mượn, đổi}",
+      "hint": "Nhập theo thứ tự: Số giờ → Hành vi bị cấm (ngăn cách nhiều ô bằng dấu ; )",
+      "explanation": "Trả lại Khoa Dược trong vòng 24 giờ; nghiêm cấm cá nhân vay, mượn, đổi thuốc.",
+      "origId": 66
+    },
+    {
+      "id": 29,
+      "type": "ordering",
+      "chapter": 5,
+      "chapterName": "Phần V: Sử dụng thuốc nội trú (TT 23/2011)",
+      "category": "TT 23/2011/TT-BYT — Điều 3",
+      "difficulty": "Trung bình",
+      "sourcePage": "TT 23/2011/TT-BYT — Điều 3",
+      "prompt": "Sắp xếp đúng thứ tự ghi chỉ định thuốc theo đường dùng trong hồ sơ bệnh án nội trú (Điểm c khoản 3 Điều 3 TT 23/2011/TT-BYT):",
       "items": [
         {
           "id": "a",
-          "text": "Bước 1: Xác định nhu cầu, kiểm kê tồn kho thực tế và kiểm tra ngưỡng 150% theo Điều 38 NĐ 163/2025/NĐ-CP",
+          "text": "Thuốc đường tiêm",
           "step": 1
         },
         {
           "id": "b",
-          "text": "Bước 2: Hoàn thiện 01 bộ hồ sơ (03 bản chính Mẫu 12 + Mẫu 13 PL II + văn bản giải trình nếu vượt 150%) trình Giám đốc ký & gửi Sở Y tế duyệt",
+          "text": "Thuốc đường uống",
           "step": 2
         },
         {
           "id": "c",
-          "text": "Bước 3: Nhận Đơn hàng đã duyệt, cử nhân sự đi giao nhận (Biên bản PL IX TT 20/2017), nhập kho có khóa và lưu chứng từ ≥ 02 năm sau hết hạn dùng",
+          "text": "Thuốc đường đặt",
           "step": 3
-        }
-      ],
-      "explanation": "Quy trình 3 bước chuẩn lập dự trù & mua thuốc GN/HTT theo Điều 38 NĐ 163/2025/NĐ-CP và TT 20/2017/TT-BYT (SĐ TT 27/2024/TT-BYT)."
-    },
-    {
-      "id": 70,
-      "type": "matching",
-      "chapter": 3,
-      "chapterName": "Phần III: Kê đơn thuốc hóa dược (TT 26/2025)",
-      "category": "TT 26/2025/TT-BYT — Phụ lục I–VII",
-      "difficulty": "Trung bình",
-      "sourcePage": "TT 26/2025/TT-BYT — Phụ lục I–VII",
-      "prompt": "Ghép đúng các Phụ lục trọng tâm của Thông tư 26/2025/TT-BYT với nội dung tương ứng:",
-      "pairs": [
-        {
-          "left": "Phụ lục I",
-          "right": "Mẫu đơn thuốc (đơn thường)"
-        },
-        {
-          "left": "Phụ lục II",
-          "right": "Mẫu đơn thuốc \"N\" (thuốc gây nghiện)"
-        },
-        {
-          "left": "Phụ lục III",
-          "right": "Mẫu đơn thuốc \"H\" (hướng thần, tiền chất)"
-        },
-        {
-          "left": "Phụ lục IV",
-          "right": "Mẫu Cam kết sử dụng thuốc gây nghiện"
-        },
-        {
-          "left": "Phụ lục VI",
-          "right": "Mẫu Biên bản nhận lại thuốc GN/HTT/TC"
-        },
-        {
-          "left": "Phụ lục VII",
-          "right": "Danh mục 252 bệnh kê đơn ngoại trú ≤ 90 ngày"
-        }
-      ],
-      "explanation": "TT 26/2025/TT-BYT: PL I (đơn thường), PL II (đơn \"N\"), PL III (đơn \"H\"), PL IV (Cam kết GN), PL V (Đơn đề nghị xác nhận tiếp tục giảm đau bằng GN), PL VI (Biên bản nhận lại), PL VII (252 bệnh ≤ 90 ngày)."
-    },
-    {
-      "id": 71,
-      "type": "matching",
-      "chapter": 2,
-      "chapterName": "Phần II: Dự trù & Đơn hàng thuốc KSĐB",
-      "category": "TT 22/2011/TT-BYT & NĐ 163/2025",
-      "difficulty": "Khá",
-      "sourcePage": "TT 22/2011/TT-BYT & NĐ 163/2025",
-      "prompt": "Ghép đúng các mốc định kỳ kiểm kê, kiểm tra và lưu trữ trong công tác Khoa Dược / KSĐB:",
-      "pairs": [
-        {
-          "left": "Kiểm kê thuốc, hóa chất tại Khoa Dược",
-          "right": "1 tháng/lần"
-        },
-        {
-          "left": "Kiểm kê tủ trực tại các khoa lâm sàng",
-          "right": "3 tháng/lần"
-        },
-        {
-          "left": "Kiểm tra sức khỏe định kỳ thủ kho",
-          "right": "6 tháng/lần"
-        },
-        {
-          "left": "Ngưỡng bắt buộc giải trình (Tồn + Mua) / Kỳ trước",
-          "right": "Vượt quá 150%"
-        },
-        {
-          "left": "Thời hạn lưu chứng từ giao nhận GN/HTT/TC",
-          "right": "Tối thiểu 02 năm kể từ khi hết hạn dùng"
-        }
-      ],
-      "explanation": "Theo TT 22/2011/TT-BYT (Khoa Dược 1 tháng/lần, tủ trực 3 tháng/lần, sức khỏe thủ kho 6 tháng/lần), Điều 38 NĐ 163/2025 (giải trình nếu >150%), TT 20/2017 SĐ 27/2024 (lưu chứng từ ≥ 02 năm sau hết hạn dùng)."
-    },
-    {
-      "id": 72,
-      "type": "matching",
-      "chapter": 6,
-      "chapterName": "Phần VI: Sửa đơn, Seminar, Tình huống & Vấn đáp",
-      "category": "Seminar Đề 6 & Đề 8",
-      "difficulty": "Khá",
-      "sourcePage": "Seminar Đề 6 & Đề 8",
-      "prompt": "Ghép đúng cách viết / phân loại pháp lý các thuốc điển hình trong Seminar Đề 6 & Đề 8:",
-      "pairs": [
-        {
-          "left": "Phenobarbital 100 mg (Đề 6)",
-          "right": "HTT — tách kê riêng vào Đơn \"H\""
-        },
-        {
-          "left": "Ergotamin 1 mg ống tiêm (Đề 8)",
-          "right": "Tiền chất — tách kê riêng vào Đơn \"H\""
-        },
-        {
-          "left": "Diazepam 5 mg (Đề 8)",
-          "right": "HTT — tách kê riêng vào Đơn \"H\""
-        },
-        {
-          "left": "Turbezid viên bao phim (Đề 6)",
-          "right": "Nhiều hoạt chất — ghi tên thương mại \"Turbezid\""
-        },
-        {
-          "left": "Tanakan 40 mg viên (Đề 8)",
-          "right": "Thuốc dược liệu — xếp sau hóa dược khi kê kết hợp"
-        }
-      ],
-      "explanation": "Tổng hợp trực tiếp từ bảng 15 thuốc Seminar Đề 6 & Đề 8 (Bài 3): Phenobarbital, Diazepam (HTT) và Ergotamin (TC) kê riêng Đơn \"H\"; Turbezid nhiều hoạt chất ghi tên thương mại; Tanakan (Cao Ginkgo biloba) là thuốc dược liệu theo TT 44/2018."
-    },
-    {
-      "id": 73,
-      "type": "true_false_study",
-      "chapter": 3,
-      "chapterName": "Phần III: Kê đơn thuốc hóa dược (TT 26/2025)",
-      "category": "Bẫy thi TT 26/2025/TT-BYT",
-      "difficulty": "Khá",
-      "sourcePage": "Bẫy thi TT 26/2025/TT-BYT",
-      "prompt": "Xác định ĐÚNG / SAI cho các nhận định trọng tâm về Thông tư 26/2025/TT-BYT:",
-      "statements": [
-        {
-          "id": "a",
-          "text": "Đơn thuốc \"N\" giảm đau ung thư/HIV-AIDS được kê tối đa 30 ngày/lần và chia 03 đợt liên tiếp trên 1 đơn, mỗi đợt tối đa 10 ngày.",
-          "isCorrect": true,
-          "note": "Đúng theo TT 26/2025/TT-BYT; phải ghi rõ ngày bắt đầu – kết thúc mỗi đợt và lập 03 bản."
-        },
-        {
-          "id": "b",
-          "text": "Theo TT 26/2025/TT-BYT, nếu ghi sai thông tin trong đơn thuốc ngoại trú thì bác sĩ chỉ cần gạch xóa và ký xác nhận bên cạnh.",
-          "isCorrect": false,
-          "note": "SAI — gạch sửa ký bên cạnh là quy định NỘI TRÚ (TT 23/2011). Với đơn ngoại trú TT 26/2025, phải kê đơn thuốc MỚI thay thế!"
-        },
-        {
-          "id": "c",
-          "text": "Lộ trình bắt buộc kê đơn điện tử theo TT 26/2025/TT-BYT: bệnh viện trước 01/10/2025 và các cơ sở KCB khác trước 01/01/2026.",
-          "isCorrect": true,
-          "note": "Đúng theo điều khoản chuyển tiếp của TT 26/2025/TT-BYT (mốc luật định 01/01/2026)."
         },
         {
           "id": "d",
-          "text": "Người bệnh có thời hạn mua/lĩnh thuốc tối đa 05 ngày kể từ ngày kê đơn.",
-          "isCorrect": true,
-          "note": "Đúng — giống mốc 05 ngày của TT 44/2018/TT-BYT."
+          "text": "Thuốc dùng ngoài",
+          "step": 4
+        },
+        {
+          "id": "e",
+          "text": "Thuốc các đường dùng khác",
+          "step": 5
         }
       ],
-      "explanation": "Cần phân biệt rõ bẫy sửa đơn: Ngoại trú (TT 26/2025) → kê đơn mới; Nội trú (TT 23/2011) → sửa và ký xác nhận bên cạnh."
+      "explanation": "Điểm c khoản 3 Điều 3 TT 23/2011/TT-BYT: Đường tiêm → Đường uống → Đường đặt → Dùng ngoài → Các đường dùng khác.",
+      "origId": 67
     },
     {
-      "id": 74,
-      "type": "true_false_study",
-      "chapter": 4,
-      "chapterName": "Phần IV: Kê đơn YHCT & Kết hợp (TT 44/2018)",
-      "category": "Bẫy thi TT 44/2018/TT-BYT",
-      "difficulty": "Trung bình",
-      "sourcePage": "Bẫy thi TT 44/2018/TT-BYT",
-      "prompt": "Xác định ĐÚNG / SAI cho các nhận định về kê đơn thuốc cổ truyền, dược liệu & kết hợp (TT 44/2018/TT-BYT):",
-      "statements": [
-        {
-          "id": "a",
-          "text": "Trong đơn thuốc kết hợp, phải kê thuốc cổ truyền và thuốc dược liệu trước, thuốc hóa dược sau.",
-          "isCorrect": false,
-          "note": "SAI — bắt buộc kê thuốc HÓA DƯỢC trước, thuốc cổ truyền và thuốc dược liệu sau."
-        },
-        {
-          "id": "b",
-          "text": "Bác sĩ đa khoa muốn kê đơn kết hợp phải có chứng chỉ đào tạo định hướng chuyên khoa YHCT tối thiểu 06 tháng.",
-          "isCorrect": true,
-          "note": "Đúng theo TT 44/2018/TT-BYT (hoặc BS chuyên khoa YHCT kê hóa dược trong phạm vi chuyên ngành nội)."
-        },
-        {
-          "id": "c",
-          "text": "Thời hạn lưu đơn thuốc cổ truyền/dược liệu thông thường là 03 tháng; đơn có vị thuốc YHCT có độc tính lưu 06 tháng.",
-          "isCorrect": true,
-          "note": "Đúng theo Điều 12 TT 44/2018/TT-BYT (danh mục dược liệu độc cập nhật tại TT 13/2024/TT-BYT)."
-        },
-        {
-          "id": "d",
-          "text": "Với trẻ dưới 72 tháng tuổi, đơn thuốc theo TT 44/2018/TT-BYT phải ghi số tháng tuổi và tên bố hoặc tên mẹ.",
-          "isCorrect": true,
-          "note": "Đúng theo Điều 9 TT 44/2018/TT-BYT."
-        }
-      ],
-      "explanation": "Nhớ nhanh TT 44/2018: Hóa dược TRƯỚC – YHCT SAU; lưu thường 03 tháng – có độc tính 06 tháng; lĩnh tối đa 05 ngày."
-    },
-    {
-      "id": 75,
-      "type": "true_false_study",
-      "chapter": 5,
-      "chapterName": "Phần V: Sử dụng thuốc nội trú (TT 23/2011)",
-      "category": "Bẫy thi TT 23/2011 & NĐ 163/2025",
-      "difficulty": "Khá",
-      "sourcePage": "Bẫy thi TT 23/2011 & NĐ 163/2025",
-      "prompt": "Xác định ĐÚNG / SAI cho các nhận định về sử dụng thuốc nội trú (TT 23/2011/TT-BYT) và dự trù 150% (NĐ 163/2025/NĐ-CP):",
-      "statements": [
-        {
-          "id": "a",
-          "text": "6 nhóm thuốc bắt buộc đánh số thứ tự ngày dùng trong nội trú gồm: phóng xạ, gây nghiện, hướng tâm thần, kháng sinh, điều trị lao và corticoid.",
-          "isCorrect": true,
-          "note": "Đúng — mẹo nhớ: \"Phóng – Nghiện – Thần – Kháng – Lao – Cor\"."
-        },
-        {
-          "id": "b",
-          "text": "Thuốc dư tại khoa lâm sàng do bệnh nhân ra viện phải trả lại Khoa Dược trong vòng 48 giờ.",
-          "isCorrect": false,
-          "note": "SAI — phải tổng hợp theo Phụ lục 4 và trả lại Khoa Dược trong vòng 24 giờ."
-        },
-        {
-          "id": "c",
-          "text": "Thuốc cấp phát lẻ không còn nguyên bao gói phải đóng gói kín khí và ghi đủ 3 thông tin: tên thuốc, nồng độ (hàm lượng), hạn dùng.",
-          "isCorrect": true,
-          "note": "Đúng theo Điều 5 TT 23/2011/TT-BYT."
-        },
-        {
-          "id": "d",
-          "text": "Phải lập văn bản giải trình lý do khi (Số lượng tồn kho + Số lượng đề nghị mua) vượt quá 150% so với tổng nhu cầu sử dụng kỳ báo cáo.",
-          "isCorrect": true,
-          "note": "Đúng theo Điều 38 NĐ 163/2025/NĐ-CP."
-        }
-      ],
-      "explanation": "Nắm chắc 2 mốc: trả thuốc dư nội trú 24 giờ (TT 23/2011) và ngưỡng giải trình dự trù KSĐB 150% (Điều 38 NĐ 163/2025)."
-    },
-    {
-      "id": 76,
+      "id": 30,
       "type": "study",
       "chapter": 6,
       "chapterName": "Phần VI: Sửa đơn, Seminar, Tình huống & Vấn đáp",
@@ -1793,10 +819,11 @@
         "Đã nắm vững nội dung thực hành",
         "Cần ôn lại thêm"
       ],
-      "explanation": "CÁC LỖI SAI & CÁCH SỬA CHUẨN:\n1. Phần hành chính cơ sở: để trống Điện thoại, thiếu Mã đơn thuốc, thiếu Giới tính và số định danh/CCCD (nếu có).\n2. Lỗi trẻ < 72 tháng tuổi: ghi 'Tuổi: 01' là SAI → phải ghi '12 tháng tuổi', bổ sung cân nặng (kg), họ tên người đưa trẻ đến khám và SĐT liên hệ.\n3. Địa chỉ chưa cụ thể: chỉ ghi 'Láng Hạ - Hà Nội', thiếu số nhà/ngõ/tổ/phường.\n4. Sai chính tả tên thuốc: 'zithromycin' → thiếu chữ A ('Azithromycin').\n5. Thiếu TỔNG SỐ LƯỢNG cho cả 3 thuốc (và nếu < 10 phải thêm số '0' phía trước, VD: 03 gói).\n6. Thiếu số ngày sử dụng & thời điểm dùng đối với Bromhexine và Paracetamol (trước/sau ăn, khoảng cách liều).\n7. Lỗi chuyên môn cực nguy hiểm: kê viên người lớn (Azithromycin 500 mg, Bromhexine 8 mg, Paracetamol 500 mg) cho trẻ 1 tuổi (~9–10 kg) → quá liều & sai dạng bào chế (phải dùng gói bột/hỗn dịch/sirô tính theo cân nặng: Paracetamol 10–15 mg/kg/lần, Azithromycin 10 mg/kg/ngày).\n8. Thiếu phần Lời dặn (dinh dưỡng/sinh hoạt, lịch tái khám, thời hạn mua thuốc).\n9. Thiếu chữ ký trực tiếp của bác sĩ kê đơn (theo khoản 9 Điều 6 TT 26/2025, sửa đơn phải kê đơn mới thay thế)."
+      "explanation": "CÁC LỖI SAI & CÁCH SỬA CHUẨN:\n1. Phần hành chính cơ sở: để trống Điện thoại, thiếu Mã đơn thuốc, thiếu Giới tính và số định danh/CCCD (nếu có).\n2. Lỗi trẻ < 72 tháng tuổi: ghi 'Tuổi: 01' là SAI → phải ghi '12 tháng tuổi', bổ sung cân nặng (kg), họ tên người đưa trẻ đến khám và SĐT liên hệ.\n3. Địa chỉ chưa cụ thể: chỉ ghi 'Láng Hạ - Hà Nội', thiếu số nhà/ngõ/tổ/phường.\n4. Sai chính tả tên thuốc: 'zithromycin' → thiếu chữ A ('Azithromycin').\n5. Thiếu TỔNG SỐ LƯỢNG cho cả 3 thuốc (và nếu < 10 phải thêm số '0' phía trước, VD: 03 gói).\n6. Thiếu số ngày sử dụng & thời điểm dùng đối với Bromhexine và Paracetamol (trước/sau ăn, khoảng cách liều).\n7. Lỗi chuyên môn cực nguy hiểm: kê viên người lớn (Azithromycin 500 mg, Bromhexine 8 mg, Paracetamol 500 mg) cho trẻ 1 tuổi (~9–10 kg) → quá liều & sai dạng bào chế (phải dùng gói bột/hỗn dịch/sirô tính theo cân nặng: Paracetamol 10–15 mg/kg/lần, Azithromycin 10 mg/kg/ngày).\n8. Thiếu phần Lời dặn (dinh dưỡng/sinh hoạt, lịch tái khám, thời hạn mua thuốc).\n9. Thiếu chữ ký trực tiếp của bác sĩ kê đơn (theo khoản 9 Điều 6 TT 26/2025, sửa đơn phải kê đơn mới thay thế).",
+      "origId": 76
     },
     {
-      "id": 77,
+      "id": 31,
       "type": "study",
       "chapter": 6,
       "chapterName": "Phần VI: Sửa đơn, Seminar, Tình huống & Vấn đáp",
@@ -1808,10 +835,11 @@
         "Đã nắm vững nội dung thực hành",
         "Cần ôn lại thêm"
       ],
-      "explanation": "CÁC LỖI SAI & CÁCH SỬA CHUẨN:\n1. Dùng SAI mẫu đơn thuốc: Rovamycin (Spiramycin) và Vitamin 3B đều KHÔNG phải thuốc gây nghiện → không được dùng Đơn \"N\", phải chuyển sang Đơn thuốc thường (PL I).\n2. Sai cách ghi tên thuốc 1 hoạt chất: 'Rovamycin 1,5 MUI' chỉ ghi biệt dược → phải sửa thành 'Spiramycin 1,5 MUI' hoặc 'Spiramycin (Rovamycin) 1,5 MUI'. (Vitamin 3B nhiều hoạt chất B1, B6, B12 nên ghi tên thương mại là ĐÚNG).\n3. Thiếu hoàn toàn hướng dẫn sử dụng cả 2 thuốc: không có liều dùng (số viên/lần, số lần/ngày), đường dùng, thời điểm dùng, số ngày dùng.\n4. Thiếu thông tin hành chính bắt buộc: Giới tính, SĐT cơ sở KCB, CCCD/định danh, Mã đơn thuốc, SĐT liên hệ, địa chỉ cư trú chi tiết.\n5. Thiếu Lời dặn chuẩn & Chữ ký bác sĩ (dòng 'Không dùng quá liều quy định' không đúng chuẩn mục Lời dặn).\n6. Lưu ý vấn đáp: Nếu thực sự là Đơn \"N\" kê thuốc GN thì bắt buộc thêm: số lượng ghi bằng chữ sau số, đóng dấu CSKCB (nếu mua ngoài), lập 03 bản và kèm Cam kết PL IV."
+      "explanation": "CÁC LỖI SAI & CÁCH SỬA CHUẨN:\n1. Dùng SAI mẫu đơn thuốc: Rovamycin (Spiramycin) và Vitamin 3B đều KHÔNG phải thuốc gây nghiện → không được dùng Đơn \"N\", phải chuyển sang Đơn thuốc thường (PL I).\n2. Sai cách ghi tên thuốc 1 hoạt chất: 'Rovamycin 1,5 MUI' chỉ ghi biệt dược → phải sửa thành 'Spiramycin 1,5 MUI' hoặc 'Spiramycin (Rovamycin) 1,5 MUI'. (Vitamin 3B nhiều hoạt chất B1, B6, B12 nên ghi tên thương mại là ĐÚNG).\n3. Thiếu hoàn toàn hướng dẫn sử dụng cả 2 thuốc: không có liều dùng (số viên/lần, số lần/ngày), đường dùng, thời điểm dùng, số ngày dùng.\n4. Thiếu thông tin hành chính bắt buộc: Giới tính, SĐT cơ sở KCB, CCCD/định danh, Mã đơn thuốc, SĐT liên hệ, địa chỉ cư trú chi tiết.\n5. Thiếu Lời dặn chuẩn & Chữ ký bác sĩ (dòng 'Không dùng quá liều quy định' không đúng chuẩn mục Lời dặn).\n6. Lưu ý vấn đáp: Nếu thực sự là Đơn \"N\" kê thuốc GN thì bắt buộc thêm: số lượng ghi bằng chữ sau số, đóng dấu CSKCB (nếu mua ngoài), lập 03 bản và kèm Cam kết PL IV.",
+      "origId": 77
     },
     {
-      "id": 78,
+      "id": 32,
       "type": "study",
       "chapter": 6,
       "chapterName": "Phần VI: Sửa đơn, Seminar, Tình huống & Vấn đáp",
@@ -1823,10 +851,11 @@
         "Đã nắm vững nội dung thực hành",
         "Cần ôn lại thêm"
       ],
-      "explanation": "ĐÁP ÁN CHUẨN:\n1. Dalacin 300 mg → [1 hoạt chất | Đơn thường] Cách viết chuẩn: Clindamycin (Dalacin) 300 mg (hoặc Clindamycin 300 mg)\n2. Dimedrol ống thuốc bột 10 mg → [1 hoạt chất | Đơn thường] Cách viết chuẩn: Diphenhydramin (Dimedrol) 10 mg\n3. Oxytocin ống tiêm → [1 hoạt chất | Đơn thường] Cách viết chuẩn: Oxytocin 5 UI/1 ml (ghi rõ nồng độ/hàm lượng cụ thể)\n4. Zinnat nang trụ 125 mg → [1 hoạt chất | Đơn thường] Cách viết chuẩn: Cefuroxim (Zinnat) 125 mg\n5. Ciprobay viên nén 750 mg → [1 hoạt chất | Đơn thường] Cách viết chuẩn: Ciprofloxacin (Ciprobay) 750 mg\n6. Turbezid viên nén bao phim → [Nhiều hoạt chất (INH + Rifampicin + Pyrazinamid) | Đơn thường] Cách viết chuẩn: Turbezid (ghi tên thương mại vì nhiều hoạt chất)\n7. Kefzol lọ thuốc bột 0,25 g → [1 hoạt chất | Đơn thường] Cách viết chuẩn: Cefazolin (Kefzol) 0,25 g\n8. Phenobarbital 100 mg → [1 hoạt chất (HTT) | Đơn \"H\" (riêng)] Cách viết chuẩn: Phenobarbital 100 mg"
+      "explanation": "ĐÁP ÁN CHUẨN:\n1. Dalacin 300 mg → [1 hoạt chất | Đơn thường] Cách viết chuẩn: Clindamycin (Dalacin) 300 mg (hoặc Clindamycin 300 mg)\n2. Dimedrol ống thuốc bột 10 mg → [1 hoạt chất | Đơn thường] Cách viết chuẩn: Diphenhydramin (Dimedrol) 10 mg\n3. Oxytocin ống tiêm → [1 hoạt chất | Đơn thường] Cách viết chuẩn: Oxytocin 5 UI/1 ml (ghi rõ nồng độ/hàm lượng cụ thể)\n4. Zinnat nang trụ 125 mg → [1 hoạt chất | Đơn thường] Cách viết chuẩn: Cefuroxim (Zinnat) 125 mg\n5. Ciprobay viên nén 750 mg → [1 hoạt chất | Đơn thường] Cách viết chuẩn: Ciprofloxacin (Ciprobay) 750 mg\n6. Turbezid viên nén bao phim → [Nhiều hoạt chất (INH + Rifampicin + Pyrazinamid) | Đơn thường] Cách viết chuẩn: Turbezid (ghi tên thương mại vì nhiều hoạt chất)\n7. Kefzol lọ thuốc bột 0,25 g → [1 hoạt chất | Đơn thường] Cách viết chuẩn: Cefazolin (Kefzol) 0,25 g\n8. Phenobarbital 100 mg → [1 hoạt chất (HTT) | Đơn \"H\" (riêng)] Cách viết chuẩn: Phenobarbital 100 mg",
+      "origId": 78
     },
     {
-      "id": 79,
+      "id": 33,
       "type": "study",
       "chapter": 6,
       "chapterName": "Phần VI: Sửa đơn, Seminar, Tình huống & Vấn đáp",
@@ -1838,10 +867,11 @@
         "Đã nắm vững nội dung thực hành",
         "Cần ôn lại thêm"
       ],
-      "explanation": "ĐÁP ÁN CHUẨN:\n1. Unasyl 375 mg viên (Unasyn) → [Nhiều hoạt chất / tiền dược Sultamicillin | Đơn thường] Cách viết chuẩn: Unasyn 375 mg (hoặc Sultamicillin (Unasyn) 375 mg nếu xét tiền dược)\n2. Pro-Dafalgan 1 g → [1 hoạt chất | Đơn thường] Cách viết chuẩn: Propacetamol (Pro-Dafalgan) 1 g\n3. Ergotamin 1 mg ống tiêm → [1 hoạt chất (Tiền chất) | Đơn \"H\" (riêng)] Cách viết chuẩn: Ergotamin 1 mg\n4. Streptomycine 1 g → [1 hoạt chất | Đơn thường] Cách viết chuẩn: Streptomycin 1 g\n5. Tanakan 40 mg viên → [Thuốc dược liệu (Cao Ginkgo biloba) | Đơn kết hợp (xếp sau)] Cách viết chuẩn: Tanakan 40 mg (xếp SAU thuốc hóa dược nếu kê kết hợp)\n6. Diazepam 5 mg → [1 hoạt chất (HTT) | Đơn \"H\" (riêng)] Cách viết chuẩn: Diazepam 5 mg\n7. Theophylin 100 mg → [1 hoạt chất | Đơn thường] Cách viết chuẩn: Theophyllin 100 mg"
+      "explanation": "ĐÁP ÁN CHUẨN:\n1. Unasyl 375 mg viên (Unasyn) → [Nhiều hoạt chất / tiền dược Sultamicillin | Đơn thường] Cách viết chuẩn: Unasyn 375 mg (hoặc Sultamicillin (Unasyn) 375 mg nếu xét tiền dược)\n2. Pro-Dafalgan 1 g → [1 hoạt chất | Đơn thường] Cách viết chuẩn: Propacetamol (Pro-Dafalgan) 1 g\n3. Ergotamin 1 mg ống tiêm → [1 hoạt chất (Tiền chất) | Đơn \"H\" (riêng)] Cách viết chuẩn: Ergotamin 1 mg\n4. Streptomycine 1 g → [1 hoạt chất | Đơn thường] Cách viết chuẩn: Streptomycin 1 g\n5. Tanakan 40 mg viên → [Thuốc dược liệu (Cao Ginkgo biloba) | Đơn kết hợp (xếp sau)] Cách viết chuẩn: Tanakan 40 mg (xếp SAU thuốc hóa dược nếu kê kết hợp)\n6. Diazepam 5 mg → [1 hoạt chất (HTT) | Đơn \"H\" (riêng)] Cách viết chuẩn: Diazepam 5 mg\n7. Theophylin 100 mg → [1 hoạt chất | Đơn thường] Cách viết chuẩn: Theophyllin 100 mg",
+      "origId": 79
     },
     {
-      "id": 80,
+      "id": 34,
       "type": "study",
       "chapter": 6,
       "chapterName": "Phần VI: Sửa đơn, Seminar, Tình huống & Vấn đáp",
@@ -1853,10 +883,11 @@
         "Đã nắm vững nội dung thực hành",
         "Cần ôn lại thêm"
       ],
-      "explanation": "• Hồ sơ: lập 03 bản chính Đơn hàng mua (Mẫu số 12 Phụ lục II – NĐ 163/2025/NĐ-CP) kèm Báo cáo xuất – nhập – tồn (Mẫu số 13 PL II).\n• Phép tính kiểm tra ngưỡng 150%: (Đề nghị mua + Tồn kho) / Nhu cầu kỳ báo cáo = (260 + 60) / 200 = 320 / 200 = 160% > 150%.\n• Kết luận: BẮT BUỘC phải kèm văn bản giải trình rõ lý do vượt mức 150% (chú ý: nếu quên cộng 60 ống tồn kho thì sẽ tính nhầm thành 130% và mất điểm!)."
+      "explanation": "• Hồ sơ: lập 03 bản chính Đơn hàng mua (Mẫu số 12 Phụ lục II – NĐ 163/2025/NĐ-CP) kèm Báo cáo xuất – nhập – tồn (Mẫu số 13 PL II).\n• Phép tính kiểm tra ngưỡng 150%: (Đề nghị mua + Tồn kho) / Nhu cầu kỳ báo cáo = (260 + 60) / 200 = 320 / 200 = 160% > 150%.\n• Kết luận: BẮT BUỘC phải kèm văn bản giải trình rõ lý do vượt mức 150% (chú ý: nếu quên cộng 60 ống tồn kho thì sẽ tính nhầm thành 130% và mất điểm!).",
+      "origId": 80
     },
     {
-      "id": 81,
+      "id": 35,
       "type": "study",
       "chapter": 6,
       "chapterName": "Phần VI: Sửa đơn, Seminar, Tình huống & Vấn đáp",
@@ -1868,10 +899,11 @@
         "Đã nắm vững nội dung thực hành",
         "Cần ôn lại thêm"
       ],
-      "explanation": "• Tách đơn riêng: Dormicum 10 mg (Midazolam — thuốc hướng thần) PHẢI tách riêng sang Đơn thuốc \"H\" (PL III – TT 26/2025/TT-BYT), viết: Midazolam (Dormicum) 10 mg — số lượng: 07 viên (nhớ thêm số 0 trước số < 10!).\n• Đơn kết hợp (hóa dược + dược liệu): (1) Viết hóa dược TRƯỚC: Cefuroxim (Zinnat) 250 mg — 10 viên; (2) Viết thuốc dược liệu SAU (theo TT 44/2018/TT-BYT): Tanakan 40 mg — 20 viên."
+      "explanation": "• Tách đơn riêng: Dormicum 10 mg (Midazolam — thuốc hướng thần) PHẢI tách riêng sang Đơn thuốc \"H\" (PL III – TT 26/2025/TT-BYT), viết: Midazolam (Dormicum) 10 mg — số lượng: 07 viên (nhớ thêm số 0 trước số < 10!).\n• Đơn kết hợp (hóa dược + dược liệu): (1) Viết hóa dược TRƯỚC: Cefuroxim (Zinnat) 250 mg — 10 viên; (2) Viết thuốc dược liệu SAU (theo TT 44/2018/TT-BYT): Tanakan 40 mg — 20 viên.",
+      "origId": 81
     },
     {
-      "id": 82,
+      "id": 36,
       "type": "study",
       "chapter": 6,
       "chapterName": "Phần VI: Sửa đơn, Seminar, Tình huống & Vấn đáp",
@@ -1883,10 +915,11 @@
         "Đã nắm vững nội dung thực hành",
         "Cần ôn lại thêm"
       ],
-      "explanation": "• Vi phạm về CHỦ THỂ: Chỉ người có Bằng dược sỹ (Dược sĩ đại học) mới có quyền thay thế thuốc trong đơn — Dược sĩ trung học KHÔNG có quyền này.\n• Vi phạm về ĐIỀU KIỆN ĐỒNG Ý: Tự ý đổi mà KHÔNG có sự đồng ý của người mua.\n• (3 điều kiện chuyên môn khác đã đạt: cùng hoạt chất Amlodipin, cùng đường dùng uống, cùng hàm lượng/liều lượng 5 mg — nhưng thiếu sự đồng ý của người mua và sai thẩm quyền nên vẫn vi phạm Điều 47 Luật Dược!)."
+      "explanation": "• Vi phạm về CHỦ THỂ: Chỉ người có Bằng dược sỹ (Dược sĩ đại học) mới có quyền thay thế thuốc trong đơn — Dược sĩ trung học KHÔNG có quyền này.\n• Vi phạm về ĐIỀU KIỆN ĐỒNG Ý: Tự ý đổi mà KHÔNG có sự đồng ý của người mua.\n• (3 điều kiện chuyên môn khác đã đạt: cùng hoạt chất Amlodipin, cùng đường dùng uống, cùng hàm lượng/liều lượng 5 mg — nhưng thiếu sự đồng ý của người mua và sai thẩm quyền nên vẫn vi phạm Điều 47 Luật Dược!).",
+      "origId": 82
     },
     {
-      "id": 83,
+      "id": 37,
       "type": "study",
       "chapter": 6,
       "chapterName": "Phần VI: Sửa đơn, Seminar, Tình huống & Vấn đáp",
@@ -1898,10 +931,11 @@
         "Đã nắm vững nội dung thực hành",
         "Cần ôn lại thêm"
       ],
-      "explanation": "Theo TT 26/2025/TT-BYT: kê Đơn \"N\" (PL II) lập 03 bản (1 lưu CSKCB, 1 lưu hồ sơ/sổ khám BN, 1 lưu cơ sở cấp/bán), số lượng ghi cả số (có 0 trước nếu <10) và bằng chữ, kèm Cam kết SD thuốc GN (PL IV, 02 bản). Bệnh cấp tính ≤ 07 ngày; giảm đau ung thư/HIV-AIDS ≤ 30 ngày/lần chia rõ 03 đợt liên tiếp, mỗi đợt ≤ 10 ngày (ghi rõ ngày bắt đầu – kết thúc mỗi đợt)."
+      "explanation": "Theo TT 26/2025/TT-BYT: kê Đơn \"N\" (PL II) lập 03 bản (1 lưu CSKCB, 1 lưu hồ sơ/sổ khám BN, 1 lưu cơ sở cấp/bán), số lượng ghi cả số (có 0 trước nếu <10) và bằng chữ, kèm Cam kết SD thuốc GN (PL IV, 02 bản). Bệnh cấp tính ≤ 07 ngày; giảm đau ung thư/HIV-AIDS ≤ 30 ngày/lần chia rõ 03 đợt liên tiếp, mỗi đợt ≤ 10 ngày (ghi rõ ngày bắt đầu – kết thúc mỗi đợt).",
+      "origId": 83
     },
     {
-      "id": 84,
+      "id": 38,
       "type": "study",
       "chapter": 6,
       "chapterName": "Phần VI: Sửa đơn, Seminar, Tình huống & Vấn đáp",
@@ -1913,10 +947,11 @@
         "Đã nắm vững nội dung thực hành",
         "Cần ôn lại thêm"
       ],
-      "explanation": "(1) PL VII gồm 252 bệnh/nhóm bệnh kê đơn dài ngày ≤ 90 ngày; (2) Sửa đơn ngoại trú bằng cách kê đơn mới thay thế (không gạch sửa); (3) Ghi số định danh cá nhân/CCCD người bệnh; (4) Lộ trình đơn điện tử: bệnh viện trước 01/10/2025, CSKCB khác trước 01/01/2026; (5) Lưu đơn tại Điều 11 dẫn chiếu sang TT 53/2017/TT-BYT."
+      "explanation": "(1) PL VII gồm 252 bệnh/nhóm bệnh kê đơn dài ngày ≤ 90 ngày; (2) Sửa đơn ngoại trú bằng cách kê đơn mới thay thế (không gạch sửa); (3) Ghi số định danh cá nhân/CCCD người bệnh; (4) Lộ trình đơn điện tử: bệnh viện trước 01/10/2025, CSKCB khác trước 01/01/2026; (5) Lưu đơn tại Điều 11 dẫn chiếu sang TT 53/2017/TT-BYT.",
+      "origId": 84
     },
     {
-      "id": 85,
+      "id": 39,
       "type": "study",
       "chapter": 6,
       "chapterName": "Phần VI: Sửa đơn, Seminar, Tình huống & Vấn đáp",
@@ -1928,10 +963,11 @@
         "Đã nắm vững nội dung thực hành",
         "Cần ôn lại thêm"
       ],
-      "explanation": "Theo Khoản 1 Điều 38 NĐ 163/2025/NĐ-CP: 01 bộ hồ sơ gồm 03 bản chính Đơn hàng mua (Mẫu số 12 PL II) + Báo cáo XNT (Mẫu số 13 PL II). Bắt buộc văn bản giải thích khi TỔNG (đề nghị mua + tồn kho) > 150% tổng nhu cầu kinh doanh, sử dụng kỳ báo cáo (kèm minh chứng trúng thầu/hợp đồng với cơ sở KDD)."
+      "explanation": "Theo Khoản 1 Điều 38 NĐ 163/2025/NĐ-CP: 01 bộ hồ sơ gồm 03 bản chính Đơn hàng mua (Mẫu số 12 PL II) + Báo cáo XNT (Mẫu số 13 PL II). Bắt buộc văn bản giải thích khi TỔNG (đề nghị mua + tồn kho) > 150% tổng nhu cầu kinh doanh, sử dụng kỳ báo cáo (kèm minh chứng trúng thầu/hợp đồng với cơ sở KDD).",
+      "origId": 85
     },
     {
-      "id": 86,
+      "id": 40,
       "type": "study",
       "chapter": 6,
       "chapterName": "Phần VI: Sửa đơn, Seminar, Tình huống & Vấn đáp",
@@ -1943,10 +979,11 @@
         "Đã nắm vững nội dung thực hành",
         "Cần ôn lại thêm"
       ],
-      "explanation": "Theo điểm đ khoản 1 Điều 47 Luật Dược: chỉ người có Bằng dược sỹ (DSĐH) được thay thế khi đủ 4 điều kiện: (1) cùng hoạt chất, (2) cùng đường dùng, (3) cùng liều lượng, (4) có sự đồng ý của người mua — và phải chịu trách nhiệm về việc thay đổi."
+      "explanation": "Theo điểm đ khoản 1 Điều 47 Luật Dược: chỉ người có Bằng dược sỹ (DSĐH) được thay thế khi đủ 4 điều kiện: (1) cùng hoạt chất, (2) cùng đường dùng, (3) cùng liều lượng, (4) có sự đồng ý của người mua — và phải chịu trách nhiệm về việc thay đổi.",
+      "origId": 86
     },
     {
-      "id": 87,
+      "id": 41,
       "type": "study",
       "chapter": 6,
       "chapterName": "Phần VI: Sửa đơn, Seminar, Tình huống & Vấn đáp",
@@ -1958,10 +995,11 @@
         "Đã nắm vững nội dung thực hành",
         "Cần ôn lại thêm"
       ],
-      "explanation": "Người kê kết hợp: BS CK YHCT (phạm vi chuyên ngành nội) hoặc BS đa khoa có chứng chỉ định hướng YHCT ≥ 06 tháng. Thứ tự: hóa dược trước, cổ truyền/dược liệu sau (thành phẩm YHCT: viên → nước → chè → bột → cao → khác). Hạn lĩnh ≤ 05 ngày. Lưu đơn: 03 tháng (có vị thuốc độc: 06 tháng)."
+      "explanation": "Người kê kết hợp: BS CK YHCT (phạm vi chuyên ngành nội) hoặc BS đa khoa có chứng chỉ định hướng YHCT ≥ 06 tháng. Thứ tự: hóa dược trước, cổ truyền/dược liệu sau (thành phẩm YHCT: viên → nước → chè → bột → cao → khác). Hạn lĩnh ≤ 05 ngày. Lưu đơn: 03 tháng (có vị thuốc độc: 06 tháng).",
+      "origId": 87
     },
     {
-      "id": 88,
+      "id": 42,
       "type": "study",
       "chapter": 6,
       "chapterName": "Phần VI: Sửa đơn, Seminar, Tình huống & Vấn đáp",
@@ -1973,10 +1011,11 @@
         "Đã nắm vững nội dung thực hành",
         "Cần ôn lại thêm"
       ],
-      "explanation": "Thứ tự đường dùng: Tiêm → Uống → Đặt → Dùng ngoài → Đường dùng khác. 6 nhóm đánh số ngày dùng ('Phóng – Nghiện – Thần – Kháng – Lao – Cor'): phóng xạ, gây nghiện, hướng tâm thần, kháng sinh, điều trị lao, corticoid."
+      "explanation": "Thứ tự đường dùng: Tiêm → Uống → Đặt → Dùng ngoài → Đường dùng khác. 6 nhóm đánh số ngày dùng ('Phóng – Nghiện – Thần – Kháng – Lao – Cor'): phóng xạ, gây nghiện, hướng tâm thần, kháng sinh, điều trị lao, corticoid.",
+      "origId": 88
     },
     {
-      "id": 89,
+      "id": 43,
       "type": "study",
       "chapter": 6,
       "chapterName": "Phần VI: Sửa đơn, Seminar, Tình huống & Vấn đáp",
@@ -1988,10 +1027,11 @@
         "Đã nắm vững nội dung thực hành",
         "Cần ôn lại thêm"
       ],
-      "explanation": "Nội trú (TT 23/2011): tổng hợp PL 4, Trưởng khoa xác nhận, trả lại Khoa Dược trong 24 giờ (GN/HTT/PX lập biên bản trả riêng). Ngoại trú (TT 26/2025): BN/người đại diện nộp lại cho chính cơ sở đã cấp/bán, lập Biên bản nhận lại 02 bản (PL VI), bảo quản riêng và hủy; cấm bán/cho/tặng."
+      "explanation": "Nội trú (TT 23/2011): tổng hợp PL 4, Trưởng khoa xác nhận, trả lại Khoa Dược trong 24 giờ (GN/HTT/PX lập biên bản trả riêng). Ngoại trú (TT 26/2025): BN/người đại diện nộp lại cho chính cơ sở đã cấp/bán, lập Biên bản nhận lại 02 bản (PL VI), bảo quản riêng và hủy; cấm bán/cho/tặng.",
+      "origId": 89
     },
     {
-      "id": 90,
+      "id": 44,
       "type": "study",
       "chapter": 6,
       "chapterName": "Phần VI: Sửa đơn, Seminar, Tình huống & Vấn đáp",
@@ -2003,10 +1043,11 @@
         "Đã nắm vững nội dung thực hành",
         "Cần ôn lại thêm"
       ],
-      "explanation": "Theo Khoản 6 Điều 6 TT 26/2025/TT-BYT: bắt buộc ghi thuốc độc lên đầu tiên, trước khi ghi các thuốc khác."
+      "explanation": "Theo Khoản 6 Điều 6 TT 26/2025/TT-BYT: bắt buộc ghi thuốc độc lên đầu tiên, trước khi ghi các thuốc khác.",
+      "origId": 90
     },
     {
-      "id": 91,
+      "id": 45,
       "type": "study",
       "chapter": 6,
       "chapterName": "Phần VI: Sửa đơn, Seminar, Tình huống & Vấn đáp",
@@ -2018,7 +1059,8 @@
         "Đã nắm vững nội dung thực hành",
         "Cần ôn lại thêm"
       ],
-      "explanation": "Khi xin kê đơn (tại CSKCB có giường nội trú): Giấy xác nhận của Trạm trưởng TYT xã/phường (PL V — giá trị 01 lần kê) + Tóm tắt bệnh án (trừ CSKCB cuối cùng) + ký Cam kết SD thuốc GN (PL IV). Khi lĩnh/mua: mang Đơn \"N\" hợp lệ (có dấu CSKCB nếu mua ngoài) + Căn cước/giấy tờ định danh của người đi nhận."
+      "explanation": "Khi xin kê đơn (tại CSKCB có giường nội trú): Giấy xác nhận của Trạm trưởng TYT xã/phường (PL V — giá trị 01 lần kê) + Tóm tắt bệnh án (trừ CSKCB cuối cùng) + ký Cam kết SD thuốc GN (PL IV). Khi lĩnh/mua: mang Đơn \"N\" hợp lệ (có dấu CSKCB nếu mua ngoài) + Căn cước/giấy tờ định danh của người đi nhận.",
+      "origId": 91
     }
   ]
 }

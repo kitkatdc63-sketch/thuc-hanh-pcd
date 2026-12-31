@@ -4,7 +4,8 @@
 
 ## Cấu trúc thư mục
 - `index.html` — Web app đơn file hoàn chỉnh (tự sinh bởi `build_thpcd_web.py`).
-- `questions_bank.json` — Ngân hàng câu hỏi & danh sách chương (Bài 3: 6 phần, 91 câu chuẩn mốc `≤ 31/12/2025`).
+- `questions_bank.json` — Ngân hàng câu hỏi **bản trọng tâm 45 câu** Bài 3 chia 6 phần (`4-7-9-4-5-16`, mốc `≤ 31/12/2025`, đủ 6 dạng câu hỏi tương tác, đề chuẩn 35 câu / 45 phút).
+- `questions_bank_full.json` — Bản sao lưu đầy đủ **91 câu** trước khi tinh gọn (có thể đổi tên/nhập lại bất cứ lúc nào).
 - `domain_content.json` — Thông tin môn học, 5 cấp bậc, 8 văn bản tra cứu (`Phím W`), máy tính dự trù KSĐB 150%, sổ tay 6 phần (`Phím H`).
 - `build_thpcd_web.py` — Script build tái lập (cloning `../duoc-lam-sang/index.html`).
 

@@ -2183,15 +2183,21 @@ def main() -> None:
     html = replace_once(
         html,
         "Mặc định <strong>60 phút – 50 câu hỏi</strong> trích ngẫu nhiên theo tỷ lệ 6 bài (6-6-12-12-8-6), hỗ trợ đầy đủ cả 6 dạng câu hỏi chuẩn PDF • <strong>BY KIETTRAN-D4A</strong>.",
-        "Mặc định <strong>60 phút – {examTotalQuota} câu hỏi</strong> trích ngẫu nhiên theo tỷ lệ {allChapters.length} phần ({examQuotaLabel}), hỗ trợ đầy đủ cả 6 dạng câu hỏi tương tác • <strong>BY KIETTRAN-D4A</strong>.",
+        "Mặc định <strong>45 phút – {examTotalQuota} câu hỏi trọng tâm</strong> trích ngẫu nhiên theo tỷ lệ {allChapters.length} phần ({examQuotaLabel}), hỗ trợ đầy đủ cả 6 dạng câu hỏi tương tác • <strong>BY KIETTRAN-D4A</strong>.",
         "Exam intro subtitle",
     )
     html = replace_once(html, "🎯 Đề Chuẩn 50 Câu", "🎯 Đề Chuẩn {examTotalQuota} Câu", "Exam scope standard50 title")
     html = replace_once(
         html,
         "60 phút • Phân bổ tỷ lệ 6 bài (6-6-12-12-8-6)",
-        "60 phút • Phân bổ {allChapters.length} phần ({examQuotaLabel})",
+        "45 phút • Phân bổ {allChapters.length} phần ({examQuotaLabel})",
         "Exam scope standard50 desc",
+    )
+    html = replace_once(
+        html,
+        "examPool = shuffleArray(examPool);\n          durationMin = 60;",
+        "examPool = shuffleArray(examPool);\n          durationMin = 45;",
+        "Exam standard duration 45m",
     )
     html = replace_once(html, "Kết Quả Thi Thử Dược Lâm Sàng", "Kết Quả Thi Thử Thực Hành PCD", "Exam result title")
     html = replace_once(html, "btnText: 'Ôn 17 câu lưu ý đề gốc'", "btnText: 'Ôn các câu lưu ý gốc'", "Matrix review filter label")
