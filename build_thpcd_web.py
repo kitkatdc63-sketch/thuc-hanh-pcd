@@ -86,10 +86,11 @@ def build_law_reference_modal_js() -> str:
       const [lawSearch, setLawSearch] = useState('');
       const [chapterFilter, setChapterFilter] = useState('all');
 
-      // Interactive 150% KSĐB Quota Calculator (Điều 38 NĐ 163/2025/NĐ-CP)
-      const [stockVal, setStockVal] = useState('30');
-      const [orderVal, setOrderVal] = useState('250');
-      const [prevVal, setPrevVal] = useState('220');
+      // Interactive Basic Purchase Calculator (Mục 3 Bài 3 — Tai_lieu_on_thi_Phap_che_Duoc.docx)
+      const [demandVal, setDemandVal] = useState('14400');
+      const [safetyVal, setSafetyVal] = useState('0');
+      const [usableVal, setUsableVal] = useState('2000');
+      const [incomingVal, setIncomingVal] = useState('1500');
 
       const filteredDocs = useMemo(() => {
         const q = lawSearch.trim().toLowerCase();
@@ -121,17 +122,15 @@ def build_law_reference_modal_js() -> str:
         return activeDoc.chapterId ? rawQuestions.filter(q => q.chapter === activeDoc.chapterId).length : 0;
       }, [activeDoc, rawQuestions]);
 
-      const quotaCalc = useMemo(() => {
-        const stock = parseFloat(String(stockVal).replace(/,/g, '.'));
-        const order = parseFloat(String(orderVal).replace(/,/g, '.'));
-        const prev = parseFloat(String(prevVal).replace(/,/g, '.'));
-        if (!Number.isFinite(stock) || !Number.isFinite(order) || !Number.isFinite(prev) || prev <= 0 || stock < 0 || order < 0) return null;
-        const total = stock + order;
-        const pct = (total / prev) * 100;
-        const exceeded = pct > (QUOTA_150_RULES.threshold || 150);
-        const maxOrderNoExplain = Math.max(0, prev * 1.5 - stock);
-        return { stock, order, prev, total, pct, exceeded, maxOrderNoExplain };
-      }, [stockVal, orderVal, prevVal]);
+      const purchaseCalc = useMemo(() => {
+        const demand = parseFloat(String(demandVal).replace(/,/g, '.'));
+        const safety = parseFloat(String(safetyVal).replace(/,/g, '.'));
+        const usable = parseFloat(String(usableVal).replace(/,/g, '.'));
+        const incoming = parseFloat(String(incomingVal).replace(/,/g, '.'));
+        if (![demand, safety, usable, incoming].every(Number.isFinite) || demand < 0 || safety < 0 || usable < 0 || incoming < 0) return null;
+        const result = demand + safety - usable - incoming;
+        return { demand, safety, usable, incoming, result, isNegative: result <= 0 };
+      }, [demandVal, safetyVal, usableVal, incomingVal]);
 
       if (!isOpen) return null;
 
@@ -145,13 +144,13 @@ def build_law_reference_modal_js() -> str:
                 </div>
                 <div className="min-w-0">
                   <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white flex items-center gap-2 flex-wrap">
-                    <span>Tra Cứu Văn Bản Bài 3 & Máy Tính 150%</span>
+                    <span>Tra Cứu Văn Bản Bài 3 & Máy Tính Dự Trù</span>
                     <span className="text-[11px] font-mono px-2 py-0.5 rounded-full bg-black/[0.05] dark:bg-white/[0.1] text-slate-600 dark:text-slate-300">
                       Phím W
                     </span>
                   </h3>
                   <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
-                    Chuẩn VBQPPL hiệu lực ≤ 31/12/2025 & Ngưỡng 150% Điều 38 NĐ 163/2025/NĐ-CP • BY KIETTRAN-D4A
+                    Bám sát Tai_lieu_on_thi_Phap_che_Duoc.docx (mốc ≤ 31/12/2025) • BY KIETTRAN-D4A
                   </p>
                 </div>
               </div>
@@ -187,7 +186,7 @@ def build_law_reference_modal_js() -> str:
                     : 'text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white'
                 }`}
               >
-                🧮 Máy tính Dự trù KSĐB 150%
+                🧮 Máy tính Dự trù Lượng cần mua
               </button>
             </div>
 
@@ -199,7 +198,7 @@ def build_law_reference_modal_js() -> str:
                     type="text"
                     value={lawSearch}
                     onChange={e => setLawSearch(e.target.value)}
-                    placeholder="Tìm nhanh: 26/2025, 163/2025, 44/2018, 23/2011, 150%, 24 giờ, 252 bệnh..."
+                    placeholder="Tìm nhanh: 22/2011, 21/2013, 23/2011, 26/2025, 44/2018, 20/2017, 163/2025..."
                     className="flex-1 px-4 py-2.5 rounded-2xl border border-black/[0.08] dark:border-white/[0.12] bg-white dark:bg-[#1C1C1E] text-xs focus:outline-none focus:ring-2 focus:ring-[#007AFF]"
                   />
                   <select
@@ -240,7 +239,7 @@ def build_law_reference_modal_js() -> str:
                           {activeDoc.docCode}
                         </span>
                         <span className="px-2 py-0.5 rounded-md text-[11px] font-semibold bg-black/[0.06] dark:bg-white/[0.1] text-slate-700 dark:text-slate-200">
-                          Phần {activeDoc.chapterId}
+                          Mục {activeDoc.chapterId}
                         </span>
                       </div>
                       <h4 className="text-sm font-bold text-slate-900 dark:text-white mt-1.5">
@@ -289,9 +288,10 @@ def build_law_reference_modal_js() -> str:
                       key={idx}
                       type="button"
                       onClick={() => {
-                        setStockVal(String(p.stock));
-                        setOrderVal(String(p.order));
-                        setPrevVal(String(p.prev));
+                        setDemandVal(String(p.demand));
+                        setSafetyVal(String(p.safety));
+                        setUsableVal(String(p.usable));
+                        setIncomingVal(String(p.incoming));
                       }}
                       className="px-3 py-1.5 rounded-full text-[11px] font-semibold bg-black/[0.05] dark:bg-white/[0.08] hover:bg-black/[0.1] apple-press"
                     >
@@ -300,71 +300,52 @@ def build_law_reference_modal_js() -> str:
                   ))}
                 </div>
 
-                <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
                   <div>
-                    <label htmlFor="quota150-stock-input" className="block font-semibold text-slate-600 dark:text-slate-300 mb-1">
-                      Tồn kho hiện tại
+                    <label htmlFor="calc-demand-input" className="block font-semibold text-slate-600 dark:text-slate-300 mb-1">
+                      Nhu cầu dự kiến (+)
                     </label>
-                    <input
-                      id="quota150-stock-input"
-                      type="number"
-                      min="0"
-                      step="any"
-                      value={stockVal}
-                      onChange={e => setStockVal(e.target.value)}
-                      className="w-full p-2.5 rounded-xl border border-black/10 dark:border-white/10 bg-white dark:bg-[#1C1C1E] font-mono font-bold"
-                    />
+                    <input id="calc-demand-input" type="number" min="0" step="any" value={demandVal} onChange={e => setDemandVal(e.target.value)} className="w-full p-2.5 rounded-xl border border-black/10 dark:border-white/10 bg-white dark:bg-[#1C1C1E] font-mono font-bold" />
                   </div>
                   <div>
-                    <label htmlFor="quota150-order-input" className="block font-semibold text-slate-600 dark:text-slate-300 mb-1">
-                      Số lượng đề nghị mua
+                    <label htmlFor="calc-safety-input" className="block font-semibold text-slate-600 dark:text-slate-300 mb-1">
+                      Tồn kho an toàn (+)
                     </label>
-                    <input
-                      id="quota150-order-input"
-                      type="number"
-                      min="0"
-                      step="any"
-                      value={orderVal}
-                      onChange={e => setOrderVal(e.target.value)}
-                      className="w-full p-2.5 rounded-xl border border-black/10 dark:border-white/10 bg-white dark:bg-[#1C1C1E] font-mono font-bold"
-                    />
+                    <input id="calc-safety-input" type="number" min="0" step="any" value={safetyVal} onChange={e => setSafetyVal(e.target.value)} className="w-full p-2.5 rounded-xl border border-black/10 dark:border-white/10 bg-white dark:bg-[#1C1C1E] font-mono font-bold" />
                   </div>
                   <div>
-                    <label htmlFor="quota150-prev-input" className="block font-semibold text-slate-600 dark:text-slate-300 mb-1">
-                      Tổng sử dụng kỳ trước
+                    <label htmlFor="calc-usable-input" className="block font-semibold text-slate-600 dark:text-slate-300 mb-1">
+                      Tồn dùng được (−)
                     </label>
-                    <input
-                      id="quota150-prev-input"
-                      type="number"
-                      min="1"
-                      step="any"
-                      value={prevVal}
-                      onChange={e => setPrevVal(e.target.value)}
-                      className="w-full p-2.5 rounded-xl border border-black/10 dark:border-white/10 bg-white dark:bg-[#1C1C1E] font-mono font-bold"
-                    />
+                    <input id="calc-usable-input" type="number" min="0" step="any" value={usableVal} onChange={e => setUsableVal(e.target.value)} className="w-full p-2.5 rounded-xl border border-black/10 dark:border-white/10 bg-white dark:bg-[#1C1C1E] font-mono font-bold" />
+                  </div>
+                  <div>
+                    <label htmlFor="calc-incoming-input" className="block font-semibold text-slate-600 dark:text-slate-300 mb-1">
+                      Hàng chắc chắn về (−)
+                    </label>
+                    <input id="calc-incoming-input" type="number" min="0" step="any" value={incomingVal} onChange={e => setIncomingVal(e.target.value)} className="w-full p-2.5 rounded-xl border border-black/10 dark:border-white/10 bg-white dark:bg-[#1C1C1E] font-mono font-bold" />
                   </div>
                 </div>
 
-                {quotaCalc ? (
+                {purchaseCalc ? (
                   <div
                     id="quota150-result-badge"
                     className={`p-4 rounded-2xl border space-y-2 text-xs ${
-                      quotaCalc.exceeded
-                        ? 'bg-rose-500/10 border-rose-500/35 text-rose-900 dark:text-rose-100'
+                      purchaseCalc.isNegative
+                        ? 'bg-amber-500/10 border-amber-500/35 text-amber-950 dark:text-amber-100'
                         : 'bg-emerald-500/10 border-emerald-500/35 text-emerald-950 dark:text-emerald-100'
                     }`}
                   >
                     <div className="flex flex-wrap items-center justify-between gap-2">
                       <span className="font-bold text-sm">
-                        {quotaCalc.exceeded ? '⚠️ Vượt 150% — Cần giải trình' : '✅ Hợp lệ ≤ 150%'}
+                        {purchaseCalc.isNegative ? 'ℹ️ Không cần mua thêm (kết quả ≤ 0)' : '✅ Lượng cần mua dự kiến'}
                       </span>
-                      <span className={`px-3 py-1 rounded-full font-mono font-black text-base text-white ${quotaCalc.exceeded ? 'bg-rose-600' : 'bg-emerald-600'}`}>
-                        {quotaCalc.pct.toFixed(1)}%
+                      <span className={`px-3 py-1 rounded-full font-mono font-black text-base text-white ${purchaseCalc.isNegative ? 'bg-amber-600' : 'bg-emerald-600'}`}>
+                        {new Intl.NumberFormat('vi-VN').format(purchaseCalc.result)} đv
                       </span>
                     </div>
-                    <div className="flex flex-wrap justify-between gap-2 text-[11px]">
-                      <span>Tổng (Tồn + Mua): <strong className="font-mono">{quotaCalc.total}</strong> / Kỳ trước: <strong className="font-mono">{quotaCalc.prev}</strong></span>
-                      <span>Mua tối đa không cần giải trình: <strong className="font-mono">{Math.floor(quotaCalc.maxOrderNoExplain)}</strong></span>
+                    <div className="text-[11px] font-mono opacity-90">
+                      {purchaseCalc.demand} + {purchaseCalc.safety} − {purchaseCalc.usable} − {purchaseCalc.incoming} = {purchaseCalc.result}
                     </div>
                     <p className="text-[11px] opacity-90 leading-relaxed pt-1 border-t border-current/15">
                       {QUOTA_150_RULES.note}
@@ -372,14 +353,14 @@ def build_law_reference_modal_js() -> str:
                   </div>
                 ) : (
                   <div className="p-4 rounded-2xl bg-black/[0.03] dark:bg-white/[0.04] text-xs text-slate-500 text-center">
-                    Vui lòng nhập số hợp lệ (Tổng sử dụng kỳ trước &gt; 0).
+                    Vui lòng nhập các số không âm hợp lệ.
                   </div>
                 )}
               </div>
             )}
 
             <div className="mt-5 pt-3 border-t border-black/[0.06] dark:border-white/[0.08] flex items-center justify-between text-[11px] text-slate-500 flex-wrap gap-2">
-              <span>Tra cứu Thực Hành PCD • {LAW_REFERENCE_GROUPS.length} văn bản & Điều 38 NĐ 163/2025</span>
+              <span>Tra cứu Thực Hành PCD • {LAW_REFERENCE_GROUPS.length} văn bản & Công thức dự trù Mục 3</span>
               <span className="font-semibold">BY KIETTRAN-D4A</span>
             </div>
           </div>
@@ -1508,14 +1489,14 @@ def main() -> None:
                   Tính ClCR & tra cứu chỉ số chuẩn Bài 2
                 </p>""",
         """                  <span className="text-xs font-semibold text-slate-800 dark:text-slate-100 truncate">
-                    Tra cứu Văn bản & Tính 150%
+                    Tra cứu Văn bản & Dự trù
                   </span>
                   <kbd className="ml-1 text-[9px] font-mono px-1.5 py-0.5 rounded bg-black/[0.06] dark:bg-white/[0.1] text-slate-500 dark:text-slate-400">
                     Phím W
                   </kbd>
                 </div>
                 <p className="text-[10px] text-slate-500 dark:text-slate-400 truncate">
-                  8 VBQPPL Bài 3 & ngưỡng dự trù KSĐB
+                  8 VBQPPL & máy tính lượng cần mua Mục 3
                 </p>""",
         "Popover W item",
     )
@@ -1541,7 +1522,7 @@ def main() -> None:
                   </kbd>
                 </div>
                 <p className="text-[10px] text-slate-500 dark:text-slate-400 truncate">
-                  Tóm tắt 6 phần & mẹo nhớ cá nhân
+                  Tóm tắt 7 mục & mẹo nhớ cá nhân
                 </p>
               </div>
             </button>
@@ -2208,13 +2189,13 @@ def main() -> None:
     html = replace_once(
         html,
         "Hệ thống ôn thi Dược Lâm Sàng • <span className=\"text-[#007AFF] font-bold\">BY KIETTRAN-D4A</span> • Ngân hàng {allQuestions.length} câu hỏi ({allChapters.length} bài chuẩn PDF)",
-        "Hệ thống ôn thi Thực Hành Pháp Chế Dược • <span className=\"text-[#007AFF] font-bold\">BY KIETTRAN-D4A</span> • Ngân hàng {allQuestions.length} câu hỏi ({allChapters.length} phần • mốc ≤ 31/12/2025)",
+        "Hệ thống ôn thi Thực Hành Pháp Chế Dược • <span className=\"text-[#007AFF] font-bold\">BY KIETTRAN-D4A</span> • Ngân hàng {allQuestions.length} câu hỏi ({allChapters.length} mục • mốc ≤ 31/12/2025)",
         "Footer line 1",
     )
     html = replace_once(
         html,
         "<strong>W</strong> xét nghiệm & ClCR",
-        "<strong>W</strong> tra cứu & 150%",
+        "<strong>W</strong> tra cứu & dự trù",
         "Footer shortcut W",
     )
     html = replace_once(

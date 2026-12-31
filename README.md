@@ -4,9 +4,10 @@
 
 ## Cấu trúc thư mục
 - `index.html` — Web app đơn file hoàn chỉnh (tự sinh bởi `build_thpcd_web.py`).
-- `questions_bank.json` — Ngân hàng câu hỏi **bản trọng tâm 45 câu** Bài 3 chia 6 phần (`4-7-9-4-5-16`, mốc `≤ 31/12/2025`, đủ 6 dạng câu hỏi tương tác, đề chuẩn 35 câu / 45 phút).
-- `questions_bank_full.json` — Bản sao lưu đầy đủ **91 câu** trước khi tinh gọn (có thể đổi tên/nhập lại bất cứ lúc nào).
-- `domain_content.json` — Thông tin môn học, 5 cấp bậc, 8 văn bản tra cứu (`Phím W`), máy tính dự trù KSĐB 150%, sổ tay 6 phần (`Phím H`).
+- `questions_bank.json` — Ngân hàng câu hỏi **Bài 3 chuẩn `Tai_lieu_on_thi_Phap_che_Duoc.docx` (58 câu, 7 mục: `5-8-9-7-10-8-11`, đủ 6 dạng câu hỏi, đề chuẩn 40 câu / 45 phút, mốc `≤ 31/12/2025`)**.
+- `questions_bank_core45.json` — Bản sao lưu gọn **45 câu** trước đó.
+- `questions_bank_full.json` — Bản sao lưu đầy đủ **91 câu** ban đầu.
+- `domain_content.json` — Thông tin môn học, 5 cấp bậc, 8 văn bản tra cứu (`Phím W`), máy tính dự trù lượng cần mua Mục 3, sổ tay 7 mục (`Phím H`).
 - `build_thpcd_web.py` — Script build tái lập (cloning `../duoc-lam-sang/index.html`).
 
 ## 2 Cách bổ sung câu hỏi mới ("Đường mở")
