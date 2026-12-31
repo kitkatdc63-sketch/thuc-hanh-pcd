@@ -584,12 +584,15 @@ def build_question_manager_modal_js() -> str:
       allQuestions,
       customQuestions,
       customChapters,
+      hiddenQuestionIds,
       onAddQuestion,
       onAddChapter,
       onImportBank,
       onDeleteCustomQuestion,
       onDeleteCustomChapter,
       onClearCustomQuestions,
+      onRestoreHiddenQuestion,
+      onRestoreAllHiddenQuestions,
       onOpenQuestionById
     }) => {
       const [activeTab, setActiveTab] = useState('add'); // 'add' | 'json' | 'manage'
@@ -827,7 +830,7 @@ def build_question_manager_modal_js() -> str:
                 onClick={() => { setActiveTab('manage'); setStatusMsg(''); }}
                 className={`flex-1 py-2 px-2.5 rounded-xl apple-press ${activeTab === 'manage' ? 'bg-white dark:bg-[#1C1C1E] text-[#007AFF] shadow-sm' : 'text-slate-600 dark:text-slate-300'}`}
               >
-                📋 Đã thêm ({customQuestions.length})
+                📋 Quản lý ({customQuestions.length + (hiddenQuestionIds?.length || 0)})
               </button>
             </div>
 
@@ -1155,6 +1158,42 @@ def build_question_manager_modal_js() -> str:
                     ))}
                   </div>
                 )}
+                {hiddenQuestionIds && hiddenQuestionIds.length > 0 && (
+                  <div className="space-y-2 pt-2 border-t border-black/[0.06] dark:border-white/[0.08]">
+                    <div className="flex items-center justify-between gap-2 flex-wrap">
+                      <h4 className="font-bold text-rose-600 dark:text-rose-400">🗑️ Câu đã xóa/ẩn ({hiddenQuestionIds.length})</h4>
+                      <button
+                        type="button"
+                        id="qbank-restore-all-hidden-btn"
+                        onClick={onRestoreAllHiddenQuestions}
+                        className="px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 font-bold"
+                      >
+                        ↺ Khôi phục tất cả
+                      </button>
+                    </div>
+                    <div className="space-y-1.5 max-h-[220px] overflow-y-auto pr-1">
+                      {hiddenQuestionIds.map(hid => {
+                        const baseQ = BASE_RAW_QUESTIONS.find(b => Number(b.id) === Number(hid));
+                        return (
+                          <div key={hid} className="p-2.5 rounded-2xl border border-rose-500/20 bg-rose-500/[0.05] flex items-center justify-between gap-2">
+                            <div className="min-w-0 flex-1">
+                              <span className="px-2 py-0.5 rounded-full bg-rose-500/15 text-rose-600 dark:text-rose-400 font-mono font-bold text-[10px] mr-1.5">#{hid}</span>
+                              <span className="text-slate-700 dark:text-slate-200 line-clamp-1">{baseQ ? baseQ.prompt : 'Câu hỏi đã ẩn'}</span>
+                            </div>
+                            <button
+                              type="button"
+                              data-restore-hidden-q={hid}
+                              onClick={() => onRestoreHiddenQuestion(hid)}
+                              className="px-2.5 py-1 rounded-lg bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 font-bold flex-shrink-0"
+                            >
+                              ↺ Khôi phục
+                            </button>
+                          </div>
+                        );
+                      })}
+                    </div>
+                  </div>
+                )}
               </div>
             )}
           </div>
@@ -1216,7 +1255,8 @@ def main() -> None:
       muted: 'eduquiz_thpcd_muted',
       autoReveal: 'eduquiz_thpcd_auto_reveal',
       customQuestions: 'eduquiz_thpcd_custom_questions',
-      customChapters: 'eduquiz_thpcd_custom_chapters'
+      customChapters: 'eduquiz_thpcd_custom_chapters',
+      hiddenQuestionIds: 'eduquiz_thpcd_hidden_question_ids'
     };
 
     const getUserSyncKey = (user) => {
@@ -1244,11 +1284,12 @@ def main() -> None:
         f"    const BASE_RAW_QUESTIONS = {js_json(raw_questions)};\n"
         "    const RAW_QUESTIONS = BASE_RAW_QUESTIONS;\n"
         "    const CHAPTER_META = BASE_CHAPTER_META;\n\n"
-        "    function mergeQuestionBanks(baseQs, customQs) {\n"
+        "    function mergeQuestionBanks(baseQs, customQs, hiddenIds = []) {\n"
+        "      const hiddenSet = new Set((hiddenIds || []).map(Number));\n"
         "      const byId = new Map();\n"
-        "      (baseQs || []).forEach(q => byId.set(Number(q.id), q));\n"
+        "      (baseQs || []).forEach(q => { if (!hiddenSet.has(Number(q.id))) byId.set(Number(q.id), q); });\n"
         "      (customQs || []).forEach(q => {\n"
-        "        if (q && q.id !== undefined && q.prompt) {\n"
+        "        if (q && q.id !== undefined && q.prompt && !hiddenSet.has(Number(q.id))) {\n"
         "          byId.set(Number(q.id), { ...q, id: Number(q.id), isCustom: true });\n"
         "        }\n"
         "      });\n"
@@ -1407,7 +1448,8 @@ def main() -> None:
         "            studentInfo: syncData?.studentInfo || null,\n"
         "            userMnemonics: syncData?.userMnemonics || null,\n"
         "            customQuestions: syncData?.customQuestions || null,\n"
-        "            customChapters: syncData?.customChapters || null\n"
+        "            customChapters: syncData?.customChapters || null,\n"
+        "            hiddenQuestionIds: syncData?.hiddenQuestionIds || null\n"
         "          };",
         "EduCloudSync.push customQuestions/customChapters",
     )
@@ -1583,15 +1625,19 @@ def main() -> None:
         "      const [customChapters, setCustomChapters] = useState(() => {\n"
         "        try { const v = JSON.parse(localStorage.getItem(SK.customChapters)); return Array.isArray(v) ? v : []; } catch (e) { return []; }\n"
         "      });\n"
+        "      const [hiddenQuestionIds, setHiddenQuestionIds] = useState(() => {\n"
+        "        try { const v = JSON.parse(localStorage.getItem(SK.hiddenQuestionIds)); return Array.isArray(v) ? Array.from(new Set(v.map(Number).filter(Boolean))) : []; } catch (e) { return []; }\n"
+        "      });\n"
         "      const [isQBankOpen, setIsQBankOpen] = useState(false);\n"
-        "      const allQuestions = useMemo(() => mergeQuestionBanks(BASE_RAW_QUESTIONS, customQuestions), [customQuestions]);\n"
+        "      const allQuestions = useMemo(() => mergeQuestionBanks(BASE_RAW_QUESTIONS, customQuestions, hiddenQuestionIds), [customQuestions, hiddenQuestionIds]);\n"
         "      const allChapters = useMemo(() => mergeChapterMetas(BASE_CHAPTER_META, customChapters, allQuestions), [customChapters, allQuestions]);\n"
-        "      const initialMergedQs = useMemo(() => mergeQuestionBanks(BASE_RAW_QUESTIONS, customQuestions), []);\n\n"
+        "      const initialMergedQs = useMemo(() => mergeQuestionBanks(BASE_RAW_QUESTIONS, customQuestions, hiddenQuestionIds), []);\n\n"
         "      // Separate question lists & indices per mode so switching modes NEVER clobbers another mode!\n"
         "      const [practiceQuestions, setPracticeQuestions] = useState(() => {\n"
         "        try {\n"
         "          const cq = JSON.parse(localStorage.getItem(SK.customQuestions));\n"
-        "          return mergeQuestionBanks(BASE_RAW_QUESTIONS, Array.isArray(cq) ? cq : []);\n"
+        "          const hi = JSON.parse(localStorage.getItem(SK.hiddenQuestionIds));\n"
+        "          return mergeQuestionBanks(BASE_RAW_QUESTIONS, Array.isArray(cq) ? cq : [], Array.isArray(hi) ? hi : []);\n"
         "        } catch (e) { return BASE_RAW_QUESTIONS; }\n"
         "      });\n"
         "      const [practiceIndex, setPracticeIndex] = useState(() => {\n"
@@ -1635,7 +1681,11 @@ def main() -> None:
         "      useEffect(() => {\n"
         "        if (!currentUser) return;\n"
         "        try { localStorage.setItem(SK.customChapters, JSON.stringify(customChapters)); } catch (e) {}\n"
-        "      }, [customChapters, currentUser]);",
+        "      }, [customChapters, currentUser]);\n\n"
+        "      useEffect(() => {\n"
+        "        if (!currentUser) return;\n"
+        "        try { localStorage.setItem(SK.hiddenQuestionIds, JSON.stringify(hiddenQuestionIds)); } catch (e) {}\n"
+        "      }, [hiddenQuestionIds, currentUser]);",
         "persist custom bank effects",
     )
 
@@ -1702,7 +1752,7 @@ def main() -> None:
     html = replace_once(
         html,
         "          studentInfo,\n          userMnemonics: userCustomMnemonics,\n          ...overrides",
-        "          studentInfo,\n          userMnemonics: userCustomMnemonics,\n          customQuestions,\n          customChapters,\n          ...overrides",
+        "          studentInfo,\n          userMnemonics: userCustomMnemonics,\n          customQuestions,\n          customChapters,\n          hiddenQuestionIds,\n          ...overrides",
         "buildSyncPayload custom bank",
     )
     html = replace_once(
@@ -1717,13 +1767,22 @@ def main() -> None:
         "                  return merged;\n"
         "                });\n"
         "              }\n"
+        "              if (Array.isArray(cloudData.hiddenQuestionIds)) {\n"
+        "                setHiddenQuestionIds(prev => {\n"
+        "                  const merged = Array.from(new Set([...prev, ...cloudData.hiddenQuestionIds].map(Number).filter(Boolean))).sort((a, b) => a - b);\n"
+        "                  try { localStorage.setItem(SK.hiddenQuestionIds, JSON.stringify(merged)); } catch (e) {}\n"
+        "                  setPracticeQuestions(curQs => curQs.filter(q => !merged.includes(Number(q.id))));\n"
+        "                  return merged;\n"
+        "                });\n"
+        "              }\n"
         "              if (Array.isArray(cloudData.customQuestions)) {\n"
         "                setCustomQuestions(prev => {\n"
         "                  const byId = new Map();\n"
         "                  [...prev, ...cloudData.customQuestions].forEach(q => { if (q && q.id !== undefined) byId.set(Number(q.id), q); });\n"
         "                  const merged = Array.from(byId.values()).sort((a, b) => a.id - b.id);\n"
         "                  try { localStorage.setItem(SK.customQuestions, JSON.stringify(merged)); } catch (e) {}\n"
-        "                  setPracticeQuestions(mergeQuestionBanks(BASE_RAW_QUESTIONS, merged));\n"
+        "                  const latestHidden = Array.isArray(cloudData.hiddenQuestionIds) ? cloudData.hiddenQuestionIds : hiddenQuestionIds;\n"
+        "                  setPracticeQuestions(mergeQuestionBanks(BASE_RAW_QUESTIONS, merged, latestHidden));\n"
         "                  return merged;\n"
         "                });\n"
         "              }\n"
@@ -1733,13 +1792,13 @@ def main() -> None:
     html = replace_once(
         html,
         "}, [userAnswers, leitnerBoxes, flagged, gamification, practiceIndex, userCustomMnemonics, currentUser, syncKey]);",
-        "}, [userAnswers, leitnerBoxes, flagged, gamification, practiceIndex, userCustomMnemonics, customQuestions, customChapters, currentUser, syncKey]);",
+        "}, [userAnswers, leitnerBoxes, flagged, gamification, practiceIndex, userCustomMnemonics, customQuestions, customChapters, hiddenQuestionIds, currentUser, syncKey]);",
         "autoSync custom bank deps",
     )
     html = replace_once(
         html,
         "        setUserCustomMnemonics([]);\n        setPreviewImage(null);",
-        "        setUserCustomMnemonics([]);\n        setCustomQuestions([]);\n        setCustomChapters([]);\n        setIsQBankOpen(false);\n        setPracticeQuestions([...BASE_RAW_QUESTIONS]);\n        setPreviewImage(null);",
+        "        setUserCustomMnemonics([]);\n        setCustomQuestions([]);\n        setCustomChapters([]);\n        setHiddenQuestionIds([]);\n        setIsQBankOpen(false);\n        setPracticeQuestions([...BASE_RAW_QUESTIONS]);\n        setPreviewImage(null);",
         "resetAllStudentMemoryState custom bank",
     )
 
@@ -1832,11 +1891,67 @@ def main() -> None:
 
       const handleDeleteCustomQuestion = (qId) => {
         const nextCustom = customQuestions.filter(q => Number(q.id) !== Number(qId));
-        const nextMerged = mergeQuestionBanks(BASE_RAW_QUESTIONS, nextCustom);
+        const nextMerged = mergeQuestionBanks(BASE_RAW_QUESTIONS, nextCustom, hiddenQuestionIds);
         setCustomQuestions(nextCustom);
         try { localStorage.setItem(SK.customQuestions, JSON.stringify(nextCustom)); } catch (e) {}
         syncPracticeViewWithBank(nextMerged);
         setShuffleToast(`🗑️ Đã xóa câu tự thêm #${qId}.`);
+      };
+
+      const handleDeleteOrHideQuestion = (q) => {
+        if (!q) return;
+        if (allQuestions.length <= 1) {
+          setShuffleToast('⚠️ Cần giữ lại ít nhất 1 câu hỏi trong ngân hàng!');
+          return;
+        }
+        const ok = window.confirm(
+          q.isCustom
+            ? `Bạn có chắc muốn xóa vĩnh viễn câu tự thêm #${q.id} khỏi danh sách ôn thi?`
+            : `Bạn có chắc muốn xóa/ẩn câu #${q.id} khỏi danh sách ôn thi?\n(Bạn vẫn có thể khôi phục lại bất cứ lúc nào trong "+ Câu hỏi → Quản lý")`
+        );
+        if (!ok) return;
+        SoundFX.tick();
+        let nextCustom = customQuestions;
+        let nextHidden = hiddenQuestionIds;
+        if (q.isCustom) {
+          nextCustom = customQuestions.filter(item => Number(item.id) !== Number(q.id));
+          setCustomQuestions(nextCustom);
+          try { localStorage.setItem(SK.customQuestions, JSON.stringify(nextCustom)); } catch (e) {}
+        } else {
+          nextHidden = Array.from(new Set([...hiddenQuestionIds, Number(q.id)])).sort((a, b) => a - b);
+          setHiddenQuestionIds(nextHidden);
+          try { localStorage.setItem(SK.hiddenQuestionIds, JSON.stringify(nextHidden)); } catch (e) {}
+        }
+        const nextMerged = mergeQuestionBanks(BASE_RAW_QUESTIONS, nextCustom, nextHidden);
+        const filteredCurrent = practiceQuestions.filter(item => Number(item.id) !== Number(q.id));
+        if (filteredCurrent.length > 0) {
+          setPracticeQuestions(filteredCurrent);
+          setPracticeIndex(prev => Math.min(prev, filteredCurrent.length - 1));
+        } else {
+          setSelectedChapter('all');
+          setActivePracticeFilter(null);
+          setActiveLabFilter(null);
+          setPracticeQuestions(nextMerged);
+          setPracticeIndex(0);
+        }
+        setShuffleToast(`🗑️ Đã xóa câu #${q.id}${q.isCustom ? '' : ' (vào "+ Câu hỏi → Quản lý" để khôi phục nếu cần)'}`);
+      };
+
+      const handleRestoreHiddenQuestion = (qId) => {
+        const nextHidden = hiddenQuestionIds.filter(id => Number(id) !== Number(qId));
+        const nextMerged = mergeQuestionBanks(BASE_RAW_QUESTIONS, customQuestions, nextHidden);
+        setHiddenQuestionIds(nextHidden);
+        try { localStorage.setItem(SK.hiddenQuestionIds, JSON.stringify(nextHidden)); } catch (e) {}
+        syncPracticeViewWithBank(nextMerged);
+        setShuffleToast(`↺ Đã khôi phục câu #${qId}!`);
+      };
+
+      const handleRestoreAllHiddenQuestions = () => {
+        const nextMerged = mergeQuestionBanks(BASE_RAW_QUESTIONS, customQuestions, []);
+        setHiddenQuestionIds([]);
+        try { localStorage.removeItem(SK.hiddenQuestionIds); } catch (e) {}
+        syncPracticeViewWithBank(nextMerged);
+        setShuffleToast('↺ Đã khôi phục toàn bộ câu hỏi gốc đã ẩn!');
       };
 
       const handleDeleteCustomChapter = (chapId) => {
@@ -1844,7 +1959,7 @@ def main() -> None:
         if (hasQs && !window.confirm('Chương này đang có câu hỏi tự thêm. Xóa chương và các câu hỏi trong chương?')) return;
         const nextChs = customChapters.filter(c => Number(c.id) !== Number(chapId));
         const nextQs = customQuestions.filter(q => Number(q.chapter) !== Number(chapId));
-        const nextMerged = mergeQuestionBanks(BASE_RAW_QUESTIONS, nextQs);
+        const nextMerged = mergeQuestionBanks(BASE_RAW_QUESTIONS, nextQs, hiddenQuestionIds);
         setCustomChapters(nextChs);
         setCustomQuestions(nextQs);
         try { localStorage.setItem(SK.customChapters, JSON.stringify(nextChs)); } catch (e) {}
@@ -1860,7 +1975,7 @@ def main() -> None:
         setSelectedChapter('all');
         setActivePracticeFilter(null);
         setActiveLabFilter(null);
-        setPracticeQuestions([...BASE_RAW_QUESTIONS]);
+        setPracticeQuestions(mergeQuestionBanks(BASE_RAW_QUESTIONS, [], hiddenQuestionIds));
         setPracticeIndex(0);
         setShuffleToast('↺ Đã xóa toàn bộ câu tự thêm, về ngân hàng gốc.');
       };
@@ -1870,7 +1985,7 @@ def main() -> None:
         setSelectedChapter('all');
         setActivePracticeFilter(null);
         setActiveLabFilter(null);
-        const list = mergeQuestionBanks(BASE_RAW_QUESTIONS, customQuestions);
+        const list = mergeQuestionBanks(BASE_RAW_QUESTIONS, customQuestions, hiddenQuestionIds);
         setPracticeQuestions(list);
         const idx = list.findIndex(q => Number(q.id) === Number(qId));
         setPracticeIndex(idx !== -1 ? idx : 0);
@@ -1889,7 +2004,7 @@ def main() -> None:
     html = replace_once(
         html,
         "          flagged,\n          userAnswers\n        }, null, 2));",
-        "          flagged,\n          userAnswers,\n          customQuestions,\n          customChapters\n        }, null, 2));",
+        "          flagged,\n          userAnswers,\n          customQuestions,\n          customChapters,\n          hiddenQuestionIds\n        }, null, 2));",
         "Export backup custom bank fields",
     )
     html = replace_once(
@@ -1905,10 +2020,16 @@ def main() -> None:
         "              setCustomChapters(parsed.customChapters);\n"
         "              try { localStorage.setItem(SK.customChapters, JSON.stringify(parsed.customChapters)); } catch (e) {}\n"
         "            }\n"
+        "            if (Array.isArray(parsed.hiddenQuestionIds)) {\n"
+        "              const nextHidden = Array.from(new Set(parsed.hiddenQuestionIds.map(Number).filter(Boolean))).sort((a, b) => a - b);\n"
+        "              setHiddenQuestionIds(nextHidden);\n"
+        "              try { localStorage.setItem(SK.hiddenQuestionIds, JSON.stringify(nextHidden)); } catch (e) {}\n"
+        "            }\n"
         "            if (Array.isArray(parsed.customQuestions)) {\n"
         "              setCustomQuestions(parsed.customQuestions);\n"
         "              try { localStorage.setItem(SK.customQuestions, JSON.stringify(parsed.customQuestions)); } catch (e) {}\n"
-        "              setPracticeQuestions(mergeQuestionBanks(BASE_RAW_QUESTIONS, parsed.customQuestions));\n"
+        "              const nextH = Array.isArray(parsed.hiddenQuestionIds) ? parsed.hiddenQuestionIds : hiddenQuestionIds;\n"
+        "              setPracticeQuestions(mergeQuestionBanks(BASE_RAW_QUESTIONS, parsed.customQuestions, nextH));\n"
         "            }\n"
         "            if (parsed.syncKey) {",
         "Import backup custom bank restore",
@@ -2100,6 +2221,29 @@ def main() -> None:
     # Add "+ Câu hỏi" button at the end of the Chapter Bar
     html = replace_once(
         html,
+        """                    <button
+                      id="flag-toggle-btn\"""",
+        """                    {mode === 'practice' && currentQ && (
+                      <button
+                        id="delete-question-btn"
+                        type="button"
+                        onClick={() => handleDeleteOrHideQuestion(currentQ)}
+                        title="Xóa câu không cần thiết khỏi danh sách ôn thi (có thể khôi phục trong + Câu hỏi)"
+                        className="flex items-center gap-1 px-2.5 sm:px-3 py-1 rounded-full text-xs font-semibold text-rose-600 dark:text-rose-400 bg-rose-500/10 hover:bg-rose-500/20 border border-rose-500/20 apple-press"
+                      >
+                        <span>🗑️</span>
+                        <span>Xóa câu</span>
+                      </button>
+                    )}
+
+                    <button
+                      id="flag-toggle-btn\"""",
+        "Card delete-question-btn",
+    )
+
+    # Add "+ Câu hỏi" button at the end of the Chapter Bar
+    html = replace_once(
+        html,
         """                    >
                       {c.short} ({c.count})
                     </button>
@@ -2219,12 +2363,15 @@ def main() -> None:
             allQuestions={allQuestions}
             customQuestions={customQuestions}
             customChapters={customChapters}
+            hiddenQuestionIds={hiddenQuestionIds}
             onAddQuestion={handleAddCustomQuestion}
             onAddChapter={handleAddCustomChapter}
             onImportBank={handleImportBankJson}
             onDeleteCustomQuestion={handleDeleteCustomQuestion}
             onDeleteCustomChapter={handleDeleteCustomChapter}
             onClearCustomQuestions={handleClearCustomQuestions}
+            onRestoreHiddenQuestion={handleRestoreHiddenQuestion}
+            onRestoreAllHiddenQuestions={handleRestoreAllHiddenQuestions}
             onOpenQuestionById={handleOpenQuestionById}
           />""",
         "Modal component mounts",

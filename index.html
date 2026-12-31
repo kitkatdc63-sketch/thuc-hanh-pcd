@@ -156,7 +156,8 @@
       muted: 'eduquiz_thpcd_muted',
       autoReveal: 'eduquiz_thpcd_auto_reveal',
       customQuestions: 'eduquiz_thpcd_custom_questions',
-      customChapters: 'eduquiz_thpcd_custom_chapters'
+      customChapters: 'eduquiz_thpcd_custom_chapters',
+      hiddenQuestionIds: 'eduquiz_thpcd_hidden_question_ids'
     };
 
     const getUserSyncKey = (user) => {
@@ -814,11 +815,12 @@
     const RAW_QUESTIONS = BASE_RAW_QUESTIONS;
     const CHAPTER_META = BASE_CHAPTER_META;
 
-    function mergeQuestionBanks(baseQs, customQs) {
+    function mergeQuestionBanks(baseQs, customQs, hiddenIds = []) {
+      const hiddenSet = new Set((hiddenIds || []).map(Number));
       const byId = new Map();
-      (baseQs || []).forEach(q => byId.set(Number(q.id), q));
+      (baseQs || []).forEach(q => { if (!hiddenSet.has(Number(q.id))) byId.set(Number(q.id), q); });
       (customQs || []).forEach(q => {
-        if (q && q.id !== undefined && q.prompt) {
+        if (q && q.id !== undefined && q.prompt && !hiddenSet.has(Number(q.id))) {
           byId.set(Number(q.id), { ...q, id: Number(q.id), isCustom: true });
         }
       });
@@ -1247,7 +1249,8 @@
             studentInfo: syncData?.studentInfo || null,
             userMnemonics: syncData?.userMnemonics || null,
             customQuestions: syncData?.customQuestions || null,
-            customChapters: syncData?.customChapters || null
+            customChapters: syncData?.customChapters || null,
+            hiddenQuestionIds: syncData?.hiddenQuestionIds || null
           };
           if (!sb) {
             console.warn('Supabase client not loaded, checking window.supabase');
@@ -1821,12 +1824,15 @@
       allQuestions,
       customQuestions,
       customChapters,
+      hiddenQuestionIds,
       onAddQuestion,
       onAddChapter,
       onImportBank,
       onDeleteCustomQuestion,
       onDeleteCustomChapter,
       onClearCustomQuestions,
+      onRestoreHiddenQuestion,
+      onRestoreAllHiddenQuestions,
       onOpenQuestionById
     }) => {
       const [activeTab, setActiveTab] = useState('add'); // 'add' | 'json' | 'manage'
@@ -2064,7 +2070,7 @@
                 onClick={() => { setActiveTab('manage'); setStatusMsg(''); }}
                 className={`flex-1 py-2 px-2.5 rounded-xl apple-press ${activeTab === 'manage' ? 'bg-white dark:bg-[#1C1C1E] text-[#007AFF] shadow-sm' : 'text-slate-600 dark:text-slate-300'}`}
               >
-                📋 Đã thêm ({customQuestions.length})
+                📋 Quản lý ({customQuestions.length + (hiddenQuestionIds?.length || 0)})
               </button>
             </div>
 
@@ -2390,6 +2396,42 @@
                         </div>
                       </div>
                     ))}
+                  </div>
+                )}
+                {hiddenQuestionIds && hiddenQuestionIds.length > 0 && (
+                  <div className="space-y-2 pt-2 border-t border-black/[0.06] dark:border-white/[0.08]">
+                    <div className="flex items-center justify-between gap-2 flex-wrap">
+                      <h4 className="font-bold text-rose-600 dark:text-rose-400">🗑️ Câu đã xóa/ẩn ({hiddenQuestionIds.length})</h4>
+                      <button
+                        type="button"
+                        id="qbank-restore-all-hidden-btn"
+                        onClick={onRestoreAllHiddenQuestions}
+                        className="px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 font-bold"
+                      >
+                        ↺ Khôi phục tất cả
+                      </button>
+                    </div>
+                    <div className="space-y-1.5 max-h-[220px] overflow-y-auto pr-1">
+                      {hiddenQuestionIds.map(hid => {
+                        const baseQ = BASE_RAW_QUESTIONS.find(b => Number(b.id) === Number(hid));
+                        return (
+                          <div key={hid} className="p-2.5 rounded-2xl border border-rose-500/20 bg-rose-500/[0.05] flex items-center justify-between gap-2">
+                            <div className="min-w-0 flex-1">
+                              <span className="px-2 py-0.5 rounded-full bg-rose-500/15 text-rose-600 dark:text-rose-400 font-mono font-bold text-[10px] mr-1.5">#{hid}</span>
+                              <span className="text-slate-700 dark:text-slate-200 line-clamp-1">{baseQ ? baseQ.prompt : 'Câu hỏi đã ẩn'}</span>
+                            </div>
+                            <button
+                              type="button"
+                              data-restore-hidden-q={hid}
+                              onClick={() => onRestoreHiddenQuestion(hid)}
+                              className="px-2.5 py-1 rounded-lg bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 font-bold flex-shrink-0"
+                            >
+                              ↺ Khôi phục
+                            </button>
+                          </div>
+                        );
+                      })}
+                    </div>
                   </div>
                 )}
               </div>
@@ -5570,16 +5612,20 @@
       const [customChapters, setCustomChapters] = useState(() => {
         try { const v = JSON.parse(localStorage.getItem(SK.customChapters)); return Array.isArray(v) ? v : []; } catch (e) { return []; }
       });
+      const [hiddenQuestionIds, setHiddenQuestionIds] = useState(() => {
+        try { const v = JSON.parse(localStorage.getItem(SK.hiddenQuestionIds)); return Array.isArray(v) ? Array.from(new Set(v.map(Number).filter(Boolean))) : []; } catch (e) { return []; }
+      });
       const [isQBankOpen, setIsQBankOpen] = useState(false);
-      const allQuestions = useMemo(() => mergeQuestionBanks(BASE_RAW_QUESTIONS, customQuestions), [customQuestions]);
+      const allQuestions = useMemo(() => mergeQuestionBanks(BASE_RAW_QUESTIONS, customQuestions, hiddenQuestionIds), [customQuestions, hiddenQuestionIds]);
       const allChapters = useMemo(() => mergeChapterMetas(BASE_CHAPTER_META, customChapters, allQuestions), [customChapters, allQuestions]);
-      const initialMergedQs = useMemo(() => mergeQuestionBanks(BASE_RAW_QUESTIONS, customQuestions), []);
+      const initialMergedQs = useMemo(() => mergeQuestionBanks(BASE_RAW_QUESTIONS, customQuestions, hiddenQuestionIds), []);
 
       // Separate question lists & indices per mode so switching modes NEVER clobbers another mode!
       const [practiceQuestions, setPracticeQuestions] = useState(() => {
         try {
           const cq = JSON.parse(localStorage.getItem(SK.customQuestions));
-          return mergeQuestionBanks(BASE_RAW_QUESTIONS, Array.isArray(cq) ? cq : []);
+          const hi = JSON.parse(localStorage.getItem(SK.hiddenQuestionIds));
+          return mergeQuestionBanks(BASE_RAW_QUESTIONS, Array.isArray(cq) ? cq : [], Array.isArray(hi) ? hi : []);
         } catch (e) { return BASE_RAW_QUESTIONS; }
       });
       const [practiceIndex, setPracticeIndex] = useState(() => {
@@ -5940,6 +5986,11 @@
 
       useEffect(() => {
         if (!currentUser) return;
+        try { localStorage.setItem(SK.hiddenQuestionIds, JSON.stringify(hiddenQuestionIds)); } catch (e) {}
+      }, [hiddenQuestionIds, currentUser]);
+
+      useEffect(() => {
+        if (!currentUser) return;
         try { localStorage.setItem(SK.practiceAnswers, JSON.stringify(userAnswers)); } catch (e) {}
       }, [userAnswers, currentUser]);
 
@@ -6226,6 +6277,7 @@
           userMnemonics: userCustomMnemonics,
           customQuestions,
           customChapters,
+          hiddenQuestionIds,
           ...overrides
         };
       };
@@ -6317,13 +6369,22 @@
                   return merged;
                 });
               }
+              if (Array.isArray(cloudData.hiddenQuestionIds)) {
+                setHiddenQuestionIds(prev => {
+                  const merged = Array.from(new Set([...prev, ...cloudData.hiddenQuestionIds].map(Number).filter(Boolean))).sort((a, b) => a - b);
+                  try { localStorage.setItem(SK.hiddenQuestionIds, JSON.stringify(merged)); } catch (e) {}
+                  setPracticeQuestions(curQs => curQs.filter(q => !merged.includes(Number(q.id))));
+                  return merged;
+                });
+              }
               if (Array.isArray(cloudData.customQuestions)) {
                 setCustomQuestions(prev => {
                   const byId = new Map();
                   [...prev, ...cloudData.customQuestions].forEach(q => { if (q && q.id !== undefined) byId.set(Number(q.id), q); });
                   const merged = Array.from(byId.values()).sort((a, b) => a.id - b.id);
                   try { localStorage.setItem(SK.customQuestions, JSON.stringify(merged)); } catch (e) {}
-                  setPracticeQuestions(mergeQuestionBanks(BASE_RAW_QUESTIONS, merged));
+                  const latestHidden = Array.isArray(cloudData.hiddenQuestionIds) ? cloudData.hiddenQuestionIds : hiddenQuestionIds;
+                  setPracticeQuestions(mergeQuestionBanks(BASE_RAW_QUESTIONS, merged, latestHidden));
                   return merged;
                 });
               }
@@ -6391,6 +6452,7 @@
         setUserCustomMnemonics([]);
         setCustomQuestions([]);
         setCustomChapters([]);
+        setHiddenQuestionIds([]);
         setIsQBankOpen(false);
         setPracticeQuestions([...BASE_RAW_QUESTIONS]);
         setPreviewImage(null);
@@ -7599,7 +7661,7 @@
           }
         }, 800);
         return () => clearTimeout(autoSyncTimer);
-      }, [userAnswers, leitnerBoxes, flagged, gamification, practiceIndex, userCustomMnemonics, customQuestions, customChapters, currentUser, syncKey]);
+      }, [userAnswers, leitnerBoxes, flagged, gamification, practiceIndex, userCustomMnemonics, customQuestions, customChapters, hiddenQuestionIds, currentUser, syncKey]);
 
       const handleUpdateNoteText = (qId, text) => {
         if (!currentUserRef.current) return;
@@ -7873,11 +7935,68 @@
 
       const handleDeleteCustomQuestion = (qId) => {
         const nextCustom = customQuestions.filter(q => Number(q.id) !== Number(qId));
-        const nextMerged = mergeQuestionBanks(BASE_RAW_QUESTIONS, nextCustom);
+        const nextMerged = mergeQuestionBanks(BASE_RAW_QUESTIONS, nextCustom, hiddenQuestionIds);
         setCustomQuestions(nextCustom);
         try { localStorage.setItem(SK.customQuestions, JSON.stringify(nextCustom)); } catch (e) {}
         syncPracticeViewWithBank(nextMerged);
         setShuffleToast(`🗑️ Đã xóa câu tự thêm #${qId}.`);
+      };
+
+      const handleDeleteOrHideQuestion = (q) => {
+        if (!q) return;
+        if (allQuestions.length <= 1) {
+          setShuffleToast('⚠️ Cần giữ lại ít nhất 1 câu hỏi trong ngân hàng!');
+          return;
+        }
+        const ok = window.confirm(
+          q.isCustom
+            ? `Bạn có chắc muốn xóa vĩnh viễn câu tự thêm #${q.id} khỏi danh sách ôn thi?`
+            : `Bạn có chắc muốn xóa/ẩn câu #${q.id} khỏi danh sách ôn thi?
+(Bạn vẫn có thể khôi phục lại bất cứ lúc nào trong "+ Câu hỏi → Quản lý")`
+        );
+        if (!ok) return;
+        SoundFX.tick();
+        let nextCustom = customQuestions;
+        let nextHidden = hiddenQuestionIds;
+        if (q.isCustom) {
+          nextCustom = customQuestions.filter(item => Number(item.id) !== Number(q.id));
+          setCustomQuestions(nextCustom);
+          try { localStorage.setItem(SK.customQuestions, JSON.stringify(nextCustom)); } catch (e) {}
+        } else {
+          nextHidden = Array.from(new Set([...hiddenQuestionIds, Number(q.id)])).sort((a, b) => a - b);
+          setHiddenQuestionIds(nextHidden);
+          try { localStorage.setItem(SK.hiddenQuestionIds, JSON.stringify(nextHidden)); } catch (e) {}
+        }
+        const nextMerged = mergeQuestionBanks(BASE_RAW_QUESTIONS, nextCustom, nextHidden);
+        const filteredCurrent = practiceQuestions.filter(item => Number(item.id) !== Number(q.id));
+        if (filteredCurrent.length > 0) {
+          setPracticeQuestions(filteredCurrent);
+          setPracticeIndex(prev => Math.min(prev, filteredCurrent.length - 1));
+        } else {
+          setSelectedChapter('all');
+          setActivePracticeFilter(null);
+          setActiveLabFilter(null);
+          setPracticeQuestions(nextMerged);
+          setPracticeIndex(0);
+        }
+        setShuffleToast(`🗑️ Đã xóa câu #${q.id}${q.isCustom ? '' : ' (vào "+ Câu hỏi → Quản lý" để khôi phục nếu cần)'}`);
+      };
+
+      const handleRestoreHiddenQuestion = (qId) => {
+        const nextHidden = hiddenQuestionIds.filter(id => Number(id) !== Number(qId));
+        const nextMerged = mergeQuestionBanks(BASE_RAW_QUESTIONS, customQuestions, nextHidden);
+        setHiddenQuestionIds(nextHidden);
+        try { localStorage.setItem(SK.hiddenQuestionIds, JSON.stringify(nextHidden)); } catch (e) {}
+        syncPracticeViewWithBank(nextMerged);
+        setShuffleToast(`↺ Đã khôi phục câu #${qId}!`);
+      };
+
+      const handleRestoreAllHiddenQuestions = () => {
+        const nextMerged = mergeQuestionBanks(BASE_RAW_QUESTIONS, customQuestions, []);
+        setHiddenQuestionIds([]);
+        try { localStorage.removeItem(SK.hiddenQuestionIds); } catch (e) {}
+        syncPracticeViewWithBank(nextMerged);
+        setShuffleToast('↺ Đã khôi phục toàn bộ câu hỏi gốc đã ẩn!');
       };
 
       const handleDeleteCustomChapter = (chapId) => {
@@ -7885,7 +8004,7 @@
         if (hasQs && !window.confirm('Chương này đang có câu hỏi tự thêm. Xóa chương và các câu hỏi trong chương?')) return;
         const nextChs = customChapters.filter(c => Number(c.id) !== Number(chapId));
         const nextQs = customQuestions.filter(q => Number(q.chapter) !== Number(chapId));
-        const nextMerged = mergeQuestionBanks(BASE_RAW_QUESTIONS, nextQs);
+        const nextMerged = mergeQuestionBanks(BASE_RAW_QUESTIONS, nextQs, hiddenQuestionIds);
         setCustomChapters(nextChs);
         setCustomQuestions(nextQs);
         try { localStorage.setItem(SK.customChapters, JSON.stringify(nextChs)); } catch (e) {}
@@ -7901,7 +8020,7 @@
         setSelectedChapter('all');
         setActivePracticeFilter(null);
         setActiveLabFilter(null);
-        setPracticeQuestions([...BASE_RAW_QUESTIONS]);
+        setPracticeQuestions(mergeQuestionBanks(BASE_RAW_QUESTIONS, [], hiddenQuestionIds));
         setPracticeIndex(0);
         setShuffleToast('↺ Đã xóa toàn bộ câu tự thêm, về ngân hàng gốc.');
       };
@@ -7911,7 +8030,7 @@
         setSelectedChapter('all');
         setActivePracticeFilter(null);
         setActiveLabFilter(null);
-        const list = mergeQuestionBanks(BASE_RAW_QUESTIONS, customQuestions);
+        const list = mergeQuestionBanks(BASE_RAW_QUESTIONS, customQuestions, hiddenQuestionIds);
         setPracticeQuestions(list);
         const idx = list.findIndex(q => Number(q.id) === Number(qId));
         setPracticeIndex(idx !== -1 ? idx : 0);
@@ -7932,7 +8051,8 @@
           flagged,
           userAnswers,
           customQuestions,
-          customChapters
+          customChapters,
+          hiddenQuestionIds
         }, null, 2));
         const a = document.createElement('a');
         a.setAttribute('href', dataStr);
@@ -7972,10 +8092,16 @@
               setCustomChapters(parsed.customChapters);
               try { localStorage.setItem(SK.customChapters, JSON.stringify(parsed.customChapters)); } catch (e) {}
             }
+            if (Array.isArray(parsed.hiddenQuestionIds)) {
+              const nextHidden = Array.from(new Set(parsed.hiddenQuestionIds.map(Number).filter(Boolean))).sort((a, b) => a - b);
+              setHiddenQuestionIds(nextHidden);
+              try { localStorage.setItem(SK.hiddenQuestionIds, JSON.stringify(nextHidden)); } catch (e) {}
+            }
             if (Array.isArray(parsed.customQuestions)) {
               setCustomQuestions(parsed.customQuestions);
               try { localStorage.setItem(SK.customQuestions, JSON.stringify(parsed.customQuestions)); } catch (e) {}
-              setPracticeQuestions(mergeQuestionBanks(BASE_RAW_QUESTIONS, parsed.customQuestions));
+              const nextH = Array.isArray(parsed.hiddenQuestionIds) ? parsed.hiddenQuestionIds : hiddenQuestionIds;
+              setPracticeQuestions(mergeQuestionBanks(BASE_RAW_QUESTIONS, parsed.customQuestions, nextH));
             }
             if (parsed.syncKey) {
               setSyncKey(parsed.syncKey);
@@ -9127,6 +9253,19 @@
                       <span>{questionCopied ? '✓' : '📋'}</span>
                       <span>{questionCopied ? 'Đã chép' : 'Sao chép'}</span>
                     </button>
+
+                    {mode === 'practice' && currentQ && (
+                      <button
+                        id="delete-question-btn"
+                        type="button"
+                        onClick={() => handleDeleteOrHideQuestion(currentQ)}
+                        title="Xóa câu không cần thiết khỏi danh sách ôn thi (có thể khôi phục trong + Câu hỏi)"
+                        className="flex items-center gap-1 px-2.5 sm:px-3 py-1 rounded-full text-xs font-semibold text-rose-600 dark:text-rose-400 bg-rose-500/10 hover:bg-rose-500/20 border border-rose-500/20 apple-press"
+                      >
+                        <span>🗑️</span>
+                        <span>Xóa câu</span>
+                      </button>
+                    )}
 
                     <button
                       id="flag-toggle-btn"
@@ -10467,12 +10606,15 @@
             allQuestions={allQuestions}
             customQuestions={customQuestions}
             customChapters={customChapters}
+            hiddenQuestionIds={hiddenQuestionIds}
             onAddQuestion={handleAddCustomQuestion}
             onAddChapter={handleAddCustomChapter}
             onImportBank={handleImportBankJson}
             onDeleteCustomQuestion={handleDeleteCustomQuestion}
             onDeleteCustomChapter={handleDeleteCustomChapter}
             onClearCustomQuestions={handleClearCustomQuestions}
+            onRestoreHiddenQuestion={handleRestoreHiddenQuestion}
+            onRestoreAllHiddenQuestions={handleRestoreAllHiddenQuestions}
             onOpenQuestionById={handleOpenQuestionById}
           />
 
